@@ -1,0 +1,78 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../base.css"><script src="../kit.js"></script>
+<style>
+.h1{font-family:var(--serif);font-weight:500;letter-spacing:-.025em;line-height:1.02}
+.it{font-family:var(--serif);font-style:italic;font-weight:400;letter-spacing:-.02em;line-height:1.08}
+.pad{position:absolute;left:84px;right:84px}
+.pills{display:flex;flex-wrap:wrap;gap:22px 20px;margin-top:64px}
+.pill{display:inline-flex;align-items:center;gap:16px;height:96px;padding:0 34px;border-radius:18px;background:#fff;border:3px solid var(--rule);font-weight:800;font-stretch:112%;font-size:40px;letter-spacing:-.01em}
+.pill i{width:18px;height:18px;border-radius:50%;background:var(--buoy);display:block;flex:none}
+.pill.win{background:var(--buoy);border-color:var(--buoy)}
+.pill.win b{background:var(--navy);color:var(--buoy);border-radius:10px;padding:6px 14px}
+.row{display:grid;grid-template-columns:260px 1fr;gap:30px;align-items:center;padding:40px 0;border-top:3px solid var(--rule)}
+.date{font-family:var(--serif);font-weight:500;font-size:96px;line-height:.9;letter-spacing:-.03em}
+.date small{display:block;font-family:var(--sans);font-size:28px;font-weight:800;font-stretch:125%;letter-spacing:.08em;text-transform:uppercase;color:var(--slate);margin-top:12px}
+.nm{font-weight:800;font-stretch:112%;font-size:52px;letter-spacing:-.01em}
+.sub{font-size:33px;line-height:1.4;color:#2d3f4f;margin-top:8px}
+</style></head><body><div id="w"></div>
+<script>
+const N=5;
+document.getElementById('w').innerHTML=`
+<div class="slide bg-navy" data-name="1of5">
+  <img class="abs" src="../assets/cottage-porch-sea-view.jpg" style="left:0;right:0;bottom:0;width:100%;height:640px;object-fit:cover;object-position:50% 60%">
+  <div class="abs" style="left:0;right:0;bottom:0;height:640px;background:linear-gradient(var(--navy) 0%,rgba(21,48,74,.15) 45%,rgba(14,34,54,.55) 100%)"></div>
+  <div class="pad" style="top:110px">
+    <div class="kicker buoy">Launch week results</div>
+    <div class="h1 white" style="font-size:128px;margin-top:26px">Keegix finished #1 on Launchdog.</div>
+    <div class="it buoy" style="font-size:78px;margin-top:30px">Out of 12. We&rsquo;ll take it.</div>
+  </div>
+  ${KX.foot(1,N,true)}
+</div>
+
+<div class="slide" data-name="2of5" style="background:#fff">
+  <div class="pad" style="top:110px">
+    <div class="kicker slate">Where hosts can find us</div>
+    <div class="h1" style="font-size:104px;margin-top:22px">Nine places, one little welcome book.</div>
+    <div class="pills">
+      <span class="pill win"><b>#1</b>Launchdog</span>
+      <span class="pill"><i></i>The Launch Directory</span>
+      <span class="pill"><i></i>Builtbyindies</span>
+      <span class="pill"><i></i>Siteefy</span>
+      <span class="pill"><i></i>SaasTrac</span>
+      <span class="pill"><i></i>SaaSHub</span>
+      <span class="pill"><i></i>AlternativeTo</span>
+      <span class="pill"><i></i>TinyLaunch</span>
+      <span class="pill"><i></i>Peerlist</span>
+    </div>
+  </div>
+  ${KX.foot(2,N)}
+</div>
+
+<div class="slide bg-glass" data-name="3of5">
+  <div class="pad" style="top:110px">
+    <div class="kicker slate">Coming up</div>
+    <div class="h1" style="font-size:104px;margin-top:22px;margin-bottom:56px">Two more launches. Your vote counts.</div>
+    <div class="row"><div class="date">Dec 14<small>Monday</small></div><div><div class="nm">Builtbyindies</div><div class="sub">Launch day. One upvote helps.</div></div></div>
+    <div class="row" style="border-bottom:3px solid var(--rule)"><div class="date">Jan 11<small>Monday</small></div><div><div class="nm">Uneed</div><div class="sub">Needs 10 upvotes that day to stay listed.</div></div></div>
+  </div>
+  ${KX.foot(3,N)}
+</div>
+
+<div class="slide bg-deep" data-name="4of5">
+  <img class="abs" src="../assets/composite-qr-sign-on-wall.jpg" style="left:0;right:0;bottom:0;width:100%;height:700px;object-fit:cover">
+  <div class="abs" style="left:0;right:0;bottom:0;height:700px;background:linear-gradient(var(--navy-deep) 0%,rgba(14,34,54,0) 40%)"></div>
+  <div class="pad" style="top:110px">
+    <div class="h1 white" style="font-size:96px">None of these will answer a guest&rsquo;s 11:47 PM wifi text.</div>
+    <div class="it buoy" style="font-size:76px;margin-top:30px">The sign by the door will. Go back to sleep.</div>
+  </div>
+  ${KX.foot(4,N,true)}
+</div>
+
+<div class="slide bg-buoy" data-name="5of5">
+  <div class="pad" style="top:130px">
+    <div class="h1" style="font-size:118px">Let the house answer the questions.</div>
+    <div style="font-size:40px;margin-top:34px;font-weight:600;line-height:1.35">One guest link and one QR sign. No app. No account. Any phone.</div>
+  </div>
+  <div class="pad" style="top:880px"><span class="btn btn-navy" style="font-size:38px;padding:28px 46px">Free for one property &middot; keegix.com</span></div>
+  ${KX.foot(5,N)}
+</div>`;
+</script></body></html>
