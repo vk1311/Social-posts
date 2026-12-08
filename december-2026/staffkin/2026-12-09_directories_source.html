@@ -1,0 +1,110 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:Outfit;font-weight:400;src:url(outfit-latin-400-normal.woff2)}
+@font-face{font-family:Outfit;font-weight:500;src:url(outfit-latin-500-normal.woff2)}
+@font-face{font-family:Outfit;font-weight:600;src:url(outfit-latin-600-normal.woff2)}
+@font-face{font-family:Outfit;font-weight:700;src:url(outfit-latin-700-normal.woff2)}
+:root{--indigo:#2E2A6B;--peri:#7B8CF5;--peri-l:#A9B5FF;--paper:#F5F6FC;--ink:#23213F;--mist:#EEF0FD;--muted:#5F5C85;--line:#E1E3F2}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Outfit,sans-serif;background:#111}
+.slide{position:relative;width:1080px;height:1350px;overflow:hidden;background:var(--paper);color:var(--ink)}
+.dark{background:var(--indigo);color:#fff}
+.mist{background:var(--mist)}
+.pad{position:absolute;left:90px;right:90px;top:110px}
+.kick{font-weight:700;font-size:28px;letter-spacing:.12em;text-transform:uppercase;color:var(--peri)}
+.dark .kick{color:var(--peri-l)}
+.h{font-weight:700;font-size:104px;line-height:1.02;letter-spacing:-.035em;margin-top:26px;color:var(--indigo)}
+.dark .h{color:#fff}
+.h em{font-style:normal;color:var(--peri)}
+.dark .h em{color:var(--peri-l)}
+.sub{font-size:42px;line-height:1.35;margin-top:34px;color:var(--muted)}
+.dark .sub{color:rgba(255,255,255,.85)}
+.rings{position:absolute;right:-90px;bottom:-130px;width:640px;opacity:.14}
+.foot{position:absolute;left:90px;right:90px;bottom:62px;display:flex;justify-content:space-between;align-items:center;font-size:30px;font-weight:500}
+.logo{display:flex;align-items:center;gap:12px;font-weight:600;font-size:34px;letter-spacing:-.01em}
+.logo img{height:30px}
+.dark .foot .n{color:var(--peri-l)} .foot .n{color:var(--muted)}
+.pills{display:flex;flex-wrap:wrap;gap:18px 16px;margin-top:56px}
+.pill{display:inline-flex;align-items:center;gap:14px;height:84px;padding:0 28px;border-radius:16px;background:#fff;border:3px solid var(--line);font-weight:600;font-size:36px;color:var(--indigo)}
+.pill i{width:16px;height:16px;border-radius:50%;background:var(--peri);display:block}
+.pill.win{background:var(--indigo);border-color:var(--indigo);color:#fff}
+.pill.win b{background:var(--peri);color:var(--indigo);border-radius:9px;padding:4px 12px}
+.row{display:grid;grid-template-columns:300px 1fr;gap:30px;align-items:center;padding:44px 0;border-top:3px solid #D4D8F2}
+.date{font-weight:700;font-size:64px;line-height:1;letter-spacing:-.03em;color:var(--indigo)}
+.date small{display:block;font-size:26px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-top:12px}
+.nm{font-weight:700;font-size:52px;color:var(--indigo)}
+.ds{font-size:34px;line-height:1.35;color:var(--muted);margin-top:6px}
+.btn{display:inline-block;margin-top:70px;background:var(--indigo);color:#fff;font-weight:600;font-size:40px;padding:30px 48px;border-radius:18px}
+.tile{display:inline-flex;align-items:center;gap:16px;height:96px;padding:0 26px 0 14px;border-radius:16px;background:#fff;border:3px solid var(--line)}
+.tile img{width:64px;height:64px;border-radius:12px;object-fit:contain;display:block}
+.tile span{display:flex;flex-direction:column;line-height:1.02;font-weight:700;font-size:34px;color:var(--indigo)}
+.tile small{font-size:16px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.tile.win{background:var(--indigo);border-color:var(--indigo)}
+.tile.win span{color:#fff}.tile.win small{color:var(--peri-l)}
+.pills{gap:16px 14px!important;margin-top:48px!important}
+.tile,.tile.win{background:none!important;border:0!important;padding:0!important}.tile.win span{color:var(--indigo)}.tile.win small{color:var(--peri)}
+.pills{gap:30px 44px!important}
+</style></head><body>
+
+<div class="slide dark" data-name="1of5">
+  <svg class="rings" viewBox="3 8 34 24"><circle cx="15" cy="20" r="10" fill="none" stroke="#fff" stroke-width="4"/><circle cx="25" cy="20" r="10" fill="none" stroke="#7B8CF5" stroke-width="4"/></svg>
+  <div class="pad">
+    <div class="kick">Launch notes</div>
+    <div class="h">651 tools launched on TinyLaunch. <em>Staffkin came 16th.</em></div>
+    <div class="sub">And this week, it&rsquo;s live on Indie Need.</div>
+  </div>
+  <div class="foot"><div class="logo"><svg viewBox="3 8 34 24" style="height:30px"><circle cx="15" cy="20" r="10" fill="none" stroke="#fff" stroke-width="4"/><circle cx="25" cy="20" r="10" fill="none" stroke="#7B8CF5" stroke-width="4"/></svg>staffkin</div><span class="n">1 / 5</span></div>
+</div>
+
+<div class="slide" data-name="2of5">
+  <div class="pad">
+    <div class="kick">Where small employers can find us</div>
+    <div class="h" style="font-size:92px">Fourteen places. <em>One hiring kit.</em></div>
+    <div class="pills">
+      <span class="tile win"><img src="dirs/tinylaunch.png"><span><small>#16 of 651</small>TinyLaunch</span></span>
+      <span class="tile"><img src="dirs/g2.svg"><span><small>Reviews on</small>G2</span></span>
+      <span class="tile"><img src="dirs/capterra.png"><span><small>Listed on</small>Capterra</span></span>
+      <span class="tile"><img src="dirs/getapp.png"><span><small>Listed on</small>GetApp</span></span>
+      <span class="tile"><img src="dirs/shrm.png"><span><small>Listed on</small>SHRM Vendors</span></span>
+      <span class="tile"><img src="dirs/saashub.png"><span><small>Listed on</small>SaaSHub</span></span>
+      <span class="tile"><img src="dirs/sourceforge.svg"><span><small>Listed on</small>SourceForge</span></span>
+      <span class="tile"><img src="dirs/indieneed.png"><span><small>Live on</small>Indie Need</span></span>
+      <span class="tile"><img src="dirs/startupbase.png"><span><small>Listed on</small>StartupBase</span></span>
+      <span class="tile"><img src="dirs/startupfame.png"><span><small>Featured on</small>Startup Fame</span></span>
+      <span class="tile"><img src="dirs/twelvetools.png"><span><small>Featured on</small>Twelve Tools</span></span>
+      <span class="tile"><img src="dirs/launchscaler.png"><span><small>Launched on</small>LaunchScaler</span></span>
+      <span class="tile"><img src="dirs/siteefy.png"><span><small>Listed on</small>Siteefy</span></span>
+      <span class="tile"><img src="dirs/aitoolseekers.svg"><span><small>Listed on</small>AI Tool Seekers</span></span>
+    </div>
+  </div>
+  <div class="foot"><div class="logo" style="color:var(--indigo)"><img src="staffkin-mark.svg">staffkin</div><span class="n">2 / 5</span></div>
+</div>
+
+<div class="slide mist" data-name="3of5">
+  <div class="pad">
+    <div class="kick">Coming up</div>
+    <div class="h" style="font-size:92px;margin-bottom:60px">Two launch boards. <em>A review helps.</em></div>
+    <div class="row"><div class="date">Dec 8&ndash;14<small>This week</small></div><div><div class="nm">Indie Need</div><div class="ds">On the launch board for seven days. Leave a review if you&rsquo;ve tried it.</div></div></div>
+    <div class="row" style="border-bottom:3px solid #D4D8F2"><div class="date">Feb 6<small>2027</small></div><div><div class="nm">StartupBase</div><div class="ds">Scheduled launch day.</div></div></div>
+  </div>
+  <div class="foot"><div class="logo" style="color:var(--indigo)"><img src="staffkin-mark.svg">staffkin</div><span class="n">3 / 5</span></div>
+</div>
+
+<div class="slide dark" data-name="4of5">
+  <svg class="rings" viewBox="3 8 34 24" style="right:auto;left:-160px"><circle cx="15" cy="20" r="10" fill="none" stroke="#fff" stroke-width="4"/><circle cx="25" cy="20" r="10" fill="none" stroke="#7B8CF5" stroke-width="4"/></svg>
+  <div class="pad">
+    <div class="h" style="font-size:92px;margin-top:0">None of these will sit through your third interview of the day.</div>
+    <div class="h" style="font-size:92px;margin-top:40px"><em>But your questions, scores and references will be in one file when you do.</em></div>
+  </div>
+  <div class="foot"><div class="logo"><svg viewBox="3 8 34 24" style="height:30px"><circle cx="15" cy="20" r="10" fill="none" stroke="#fff" stroke-width="4"/><circle cx="25" cy="20" r="10" fill="none" stroke="#7B8CF5" stroke-width="4"/></svg>staffkin</div><span class="n">4 / 5</span></div>
+</div>
+
+<div class="slide" data-name="5of5" style="background:var(--peri)">
+  <div class="pad">
+    <div class="h" style="font-size:112px;margin-top:20px">AI does the paperwork. <span style="color:#fff">People make the hire.</span></div>
+    <div class="sub" style="color:var(--indigo)">Free plan: 1 open job, 5 candidates, the full question library.</div>
+    <span class="btn">Start free &middot; staffkin.com</span>
+  </div>
+  <div class="foot"><div class="logo" style="color:var(--indigo)"><svg viewBox="3 8 34 24" style="height:30px"><circle cx="15" cy="20" r="10" fill="none" stroke="#2E2A6B" stroke-width="4"/><circle cx="25" cy="20" r="10" fill="none" stroke="#fff" stroke-width="4"/></svg>staffkin</div><span class="n" style="color:var(--indigo)">5 / 5</span></div>
+</div>
+</body></html>

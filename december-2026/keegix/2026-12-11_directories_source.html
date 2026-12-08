@@ -13,6 +13,15 @@
 .date small{display:block;font-family:var(--sans);font-size:28px;font-weight:800;font-stretch:125%;letter-spacing:.08em;text-transform:uppercase;color:var(--slate);margin-top:12px}
 .nm{font-weight:800;font-stretch:112%;font-size:52px;letter-spacing:-.01em}
 .sub{font-size:33px;line-height:1.4;color:#2d3f4f;margin-top:8px}
+.tile{display:inline-flex;align-items:center;gap:18px;height:104px;padding:0 30px 0 16px;border-radius:18px;background:#fff;border:3px solid var(--rule)}
+.tile img{width:68px;height:68px;border-radius:14px;object-fit:contain;display:block}
+.tile span{display:flex;flex-direction:column;line-height:1.02;font-weight:800;font-stretch:112%;font-size:38px;letter-spacing:-.01em}
+.tile small{font-size:17px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--slate);font-stretch:118%}
+.tile.win{background:var(--buoy);border-color:var(--buoy)}
+.tile.win small{color:var(--navy)}
+.pills{gap:20px 18px!important;margin-top:56px!important}
+.tile,.tile.win{background:none!important;border:0!important;padding:0!important}.tile.win small{color:var(--navy);background:var(--buoy);padding:2px 8px;border-radius:5px;align-self:flex-start}
+.pills{gap:30px 44px!important}
 </style></head><body><div id="w"></div>
 <script>
 const N=5;
@@ -33,15 +42,15 @@ document.getElementById('w').innerHTML=`
     <div class="kicker slate">Where hosts can find us</div>
     <div class="h1" style="font-size:104px;margin-top:22px">Nine places, one little welcome book.</div>
     <div class="pills">
-      <span class="pill win"><b>#1</b>Launchdog</span>
-      <span class="pill"><i></i>The Launch Directory</span>
-      <span class="pill"><i></i>Builtbyindies</span>
-      <span class="pill"><i></i>Siteefy</span>
-      <span class="pill"><i></i>SaasTrac</span>
-      <span class="pill"><i></i>SaaSHub</span>
-      <span class="pill"><i></i>AlternativeTo</span>
-      <span class="pill"><i></i>TinyLaunch</span>
-      <span class="pill"><i></i>Peerlist</span>
+      <span class="tile win"><img src="../assets/dirs/launchdog.png"><span><small>#1 of the week</small>Launchdog</span></span>
+      <span class="tile"><img src="../assets/dirs/launchdirectory.png"><span><small>Listed on</small>The Launch Directory</span></span>
+      <span class="tile"><img src="../assets/dirs/builtbyindies.png"><span><small>Launching on</small>Builtbyindies</span></span>
+      <span class="tile"><img src="../assets/dirs/siteefy.png"><span><small>Listed on</small>Siteefy</span></span>
+      <span class="tile"><img src="../assets/dirs/saastrac.png"><span><small>Listed on</small>SaasTrac</span></span>
+      <span class="tile"><img src="../assets/dirs/saashub.png"><span><small>Listed on</small>SaaSHub</span></span>
+      <span class="tile"><img src="../assets/dirs/alternativeto.svg"><span><small>Listed on</small>AlternativeTo</span></span>
+      <span class="tile"><img src="../assets/dirs/tinylaunch.png"><span><small>Launched on</small>TinyLaunch</span></span>
+      <span class="tile"><img src="../assets/dirs/peerlist.svg"><span><small>Project on</small>Peerlist</span></span>
     </div>
   </div>
   ${KX.foot(2,N)}
