@@ -151,6 +151,7 @@ def make(product, slug, pick, wav, root, out_dir, scripts_dir):
         subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", mixed, "-af",
                         f"loudnorm=I=-16:TP=-2:LRA=11:measured_I={m['input_i']}:measured_TP={m['input_tp']}:measured_LRA={m['input_lra']}:"
                         f"measured_thresh={m['input_thresh']}:offset={m['target_offset']}:linear=true,alimiter=limit=0.7:level=false", "-ar", "48000", norm], check=True)
+        norm = top_up(norm, td)
         # picture
         inputs = ["-loop", "1", "-t", f"{total:.3f}", "-i", f"{td}/base.png",
                   "-ss", f"{t0:.3f}", "-t", f"{clip_len:.3f}", "-i", video,
@@ -199,6 +200,19 @@ Voiceover is AI-generated.
 """)
     print(slug, f"{total:.1f}s", os.path.getsize(out), fin["input_i"])
 
+
+def top_up(wav, td, target=-16.0):
+    """Peaky voices (am_puck) leave linear loudnorm short of the target: add the missing gain under the
+    same limiter, a few passes at most, until within 0.5 dB."""
+    for n in range(4):
+        gain = target - float(build.loudness(wav)["input_i"])
+        if gain < 0.5:
+            break
+        out = os.path.join(td, f"topped{n}.wav")
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", wav, "-af", f"volume={gain:.2f}dB,alimiter=limit=0.7:level=false",
+                        "-ar", "48000", out], check=True)
+        wav = out
+    return wav
 
 if __name__ == "__main__":
     product, picks_file, *rest = sys.argv[1:]
