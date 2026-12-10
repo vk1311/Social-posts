@@ -1,0 +1,191 @@
+{
+ "sign-in": {
+  "rows": [
+   1,
+   5
+  ],
+  "headline": "No password to forget.",
+  "post": "Sign in with a code from your email. You stay signed in for 30 days.",
+  "end": "kr1-closing-the-cottage#5"
+ },
+ "first-property": {
+  "rows": [
+   1,
+   4
+  ],
+  "headline": "Your first welcome book, in minutes.",
+  "post": "The usual sections are ready. Fill in check-in first, save, and your guest page is live.",
+  "end": "kr1-closing-the-cottage#5"
+ },
+ "editor-tour": {
+  "rows": [
+   1,
+   5
+  ],
+  "headline": "Everything for your guests, on one page.",
+  "post": "Your guest link, QR sign, sections and printouts, all in one place.",
+  "end": "kr1-closing-the-cottage#5"
+ },
+ "wifi": {
+  "rows": [
+   1,
+   4
+  ],
+  "headline": "No more \"what's the wifi?\"",
+  "post": "Guests copy the password, or join with one scan.",
+  "end": "kr1-closing-the-cottage#5"
+ },
+ "show-hide-sections": {
+  "rows": [
+   1,
+   4
+  ],
+  "headline": "Only what your guests need.",
+  "post": "Fill in what matters, hide the rest. Hidden sections stay saved.",
+  "end": "kr1-closing-the-cottage#5"
+ },
+ "add-section": {
+  "rows": [
+   1,
+   4
+  ],
+  "headline": "The hot tub gets its own section.",
+  "post": "Add anything that's special about your place.",
+  "end": "kr1-closing-the-cottage#5"
+ },
+ "reorder-sections": {
+  "rows": [
+   1,
+   4
+  ],
+  "headline": "Checkout steps, right at the top.",
+  "post": "Put the most useful sections first, so guests find them fast.",
+  "end": "kr1-closing-the-cottage#5"
+ },
+ "photos": {
+  "rows": [
+   1,
+   4
+  ],
+  "headline": "Show them where the lockbox is.",
+  "post": "A photo saves a lot of words, and a lot of texts.",
+  "end": "kr1-closing-the-cottage#5"
+ },
+ "guest-password": {
+  "rows": [
+   1,
+   5
+  ],
+  "headline": "A welcome book only your guests can open.",
+  "post": "Add a password and send it in your booking messages.",
+  "end": "kr1-closing-the-cottage#5"
+ },
+ "share-link": {
+  "rows": [
+   1,
+   4
+  ],
+  "headline": "One link that never changes.",
+  "post": "Edit as much as you like. The link you shared keeps working.",
+  "end": "kr1-closing-the-cottage#5"
+ },
+ "guest-view": {
+  "rows": [
+   1,
+   5
+  ],
+  "headline": "Every guest gets the same answers.",
+  "post": "Your guests open a page in their browser. No app, no account, no texting you.",
+  "end": "kr1-closing-the-cottage#5"
+ },
+ "qr-sign": {
+  "rows": [
+   1,
+   3
+  ],
+  "headline": "A sign by the door does the answering.",
+  "post": "Print it for the door or the fridge. Guests scan it with their camera.",
+  "end": "kr1-closing-the-cottage#5"
+ },
+ "qr-styles": {
+  "rows": [
+   1,
+   5
+  ],
+  "headline": "A QR sign that suits your place.",
+  "post": "Pick a style and match it to your colours.",
+  "end": "kr1-closing-the-cottage#5"
+ },
+ "printable-copies": {
+  "rows": [
+   1,
+   4
+  ],
+  "headline": "Your cleaner will thank you.",
+  "post": "A printable guide for no-signal spots, and a one-page checkout card for the counter.",
+  "end": "kr1-closing-the-cottage#5"
+ },
+ "guest-messages": {
+  "rows": [
+   1,
+   3
+  ],
+  "headline": "Messages, already written.",
+  "post": "Before arrival, arrival day and the night before checkout. Copy, paste, done.",
+  "end": "kr1-closing-the-cottage#5"
+ },
+ "colours": {
+  "rows": [
+   1,
+   4
+  ],
+  "headline": "Your page, your colours.",
+  "post": "Pick an accent and a background so your guest page matches your place.",
+  "end": "kr1-closing-the-cottage#5"
+ },
+ "page-logo": {
+  "rows": [
+   1,
+   3
+  ],
+  "headline": "Your logo on the guest page.",
+  "post": "Guests see your logo at the top, above the property name.",
+  "end": "kr1-closing-the-cottage#5"
+ },
+ "second-language": {
+  "rows": [
+   1,
+   4
+  ],
+  "headline": "Welcome guests in two languages.",
+  "post": "Guests switch language with one tap. Wifi and photos stay the same.",
+  "end": "kr1-closing-the-cottage#5"
+ },
+ "spreadsheet": {
+  "rows": [
+   1,
+   4
+  ],
+  "headline": "Many properties, one spreadsheet.",
+  "post": "Update up to 100 properties at once. Check first, then save.",
+  "end": "kr1-closing-the-cottage#5"
+ },
+ "api-key": {
+  "rows": [
+   1,
+   5
+  ],
+  "headline": "Connect your booking system.",
+  "post": "For property managers: an API key for your own tools. Revoke it any time.",
+  "end": "kr1-closing-the-cottage#5"
+ },
+ "delete-property": {
+  "rows": [
+   1,
+   3
+  ],
+  "headline": "Selling the cottage?",
+  "post": "Delete a property and its guest page goes with it.",
+  "end": "kr1-closing-the-cottage#5"
+ }
+}

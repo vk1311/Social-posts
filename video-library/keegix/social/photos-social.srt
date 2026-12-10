@@ -1,0 +1,20 @@
+1
+00:00:00,150 --> 00:00:02,130
+Click Add photo under check-in.
+
+2
+00:00:03,950 --> 00:00:06,350
+Pick a photo. It uploads straight away.
+
+3
+00:00:08,150 --> 00:00:10,110
+The X on a photo removes it.
+
+4
+00:00:11,950 --> 00:00:14,720
+Guests see the photo right in the check-in
+section.
+
+5
+00:00:18,900 --> 00:00:20,740
+Put it in your Keegix guide.

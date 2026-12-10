@@ -1,0 +1,9 @@
+1
+00:00:00,150 --> 00:00:10,300
+Here's a finished walk-through, item by item: pass, fail or not applicable. A failed
+item becomes a corrective action, so nothing falls through the cracks.
+
+2
+00:00:19,500 --> 00:00:23,190
+Ready for the inspector. Any day.
+staffkin.com.

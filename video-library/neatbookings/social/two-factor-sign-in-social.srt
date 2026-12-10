@@ -1,0 +1,26 @@
+1
+00:00:00,150 --> 00:00:01,490
+Press Turn on.
+
+2
+00:00:03,150 --> 00:00:06,170
+Scan the QR code with your authenticator
+app.
+
+3
+00:00:07,150 --> 00:00:09,340
+Type the 6-digit code it shows.
+
+4
+00:00:10,350 --> 00:00:12,050
+Press Turn on to confirm.
+
+5
+00:00:13,350 --> 00:00:16,270
+From now on, we ask for a code when you
+sign in.
+
+6
+00:00:19,100 --> 00:00:23,520
+Your time deserves better than a free
+trial. neatbookings.com.

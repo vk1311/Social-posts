@@ -1,0 +1,25 @@
+1
+00:00:00,150 --> 00:00:02,430
+Vos invités voient la page en français.
+
+2
+00:00:03,350 --> 00:00:05,610
+Ils choisissent un type de rendez-vous.
+
+3
+00:00:06,750 --> 00:00:08,430
+Puis un jour et une heure.
+
+4
+00:00:11,750 --> 00:00:13,410
+Leur nom et leur courriel.
+
+5
+00:00:15,350 --> 00:00:18,420
+Et c'est réservé. Le courriel arrive en
+français.
+
+6
+00:00:20,900 --> 00:00:25,320
+Your time deserves better than a free
+trial. neatbookings.com.

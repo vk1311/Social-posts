@@ -1,0 +1,29 @@
+1
+00:00:00,150 --> 00:00:03,190
+Here's how HR handles new hires and
+sign-offs.
+
+2
+00:00:04,150 --> 00:00:09,640
+Everyone's here, with what's in progress at the top:
+onboarding, exits and anything overdue.
+
+3
+00:00:14,150 --> 00:00:28,730
+Hiring someone? Add them once: name, work email, first day, job, site and supervisor. Pick the new-hire packet, and
+onboarding starts on its own. Payroll is told to collect the tax forms, so you never handle them here.
+
+4
+00:00:52,150 --> 00:01:03,140
+Every task has an owner and a due date. HR, the supervisor, payroll, safety, and the
+new hire each see their own part. Nobody has to remember what comes next.
+
+5
+00:01:13,150 --> 00:01:24,960
+New policy? Pick the document, choose sign or acknowledge, select everyone, and send. Then the
+tracker shows who's done and who's still waiting. No chasing signatures down the hall.
+
+6
+00:01:37,150 --> 00:01:40,640
+Paperwork that chases itself.
+staffkin.com.

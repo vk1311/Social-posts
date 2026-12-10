@@ -1,0 +1,9 @@
+1
+00:00:00,150 --> 00:00:08,290
+Now make your own: a tool sign-out. Give it a title and one line of
+instructions. Staff fill it in, and their manager approves.
+
+2
+00:00:19,500 --> 00:00:23,580
+No more printing, chasing and filing.
+staffkin.com.

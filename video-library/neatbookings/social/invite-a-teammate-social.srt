@@ -1,0 +1,25 @@
+1
+00:00:00,150 --> 00:00:02,550
+Everyone on your team is under People.
+
+2
+00:00:03,550 --> 00:00:06,190
+Type their email under Email to invite.
+
+3
+00:00:06,950 --> 00:00:08,460
+Press Send invite.
+
+4
+00:00:09,950 --> 00:00:12,330
+They get an email with a link to join.
+
+5
+00:00:14,550 --> 00:00:17,910
+Each person gets their own login, hours
+and link.
+
+6
+00:00:20,100 --> 00:00:24,520
+Your time deserves better than a free
+trial. neatbookings.com.

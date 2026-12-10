@@ -1,0 +1,22 @@
+1
+00:00:00,150 --> 00:00:03,120
+Keegix has no password. Start with your
+email.
+
+2
+00:00:04,350 --> 00:00:06,210
+Click Email me a sign-in link.
+
+3
+00:00:08,150 --> 00:00:12,060
+We email you a link and an 8-digit code.
+Use either one.
+
+4
+00:00:12,060 --> 00:00:13,730
+Type the code from the email,
+
+5
+00:00:15,150 --> 00:00:18,780
+and click Sign in. You stay signed in here
+for thirty days.

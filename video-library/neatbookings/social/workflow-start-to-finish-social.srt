@@ -1,0 +1,23 @@
+1
+00:00:00,150 --> 00:00:01,510
+Pick what it does.
+
+2
+00:00:03,350 --> 00:00:06,030
+Pick meeting types, or none for all of
+them.
+
+3
+00:00:06,150 --> 00:00:08,900
+Write it. Variables fill in for each
+booking.
+
+4
+00:00:11,950 --> 00:00:14,890
+Press Create workflow. It runs from now
+on.
+
+5
+00:00:19,500 --> 00:00:23,920
+Your time deserves better than a free
+trial. neatbookings.com.

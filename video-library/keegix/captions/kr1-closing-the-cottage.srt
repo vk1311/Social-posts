@@ -1,0 +1,19 @@
+1
+00:00:00,150 --> 00:00:02,290
+Shutting the cottage down for winter?
+
+2
+00:00:03,150 --> 00:00:04,610
+Where the water shuts off.
+
+3
+00:00:06,150 --> 00:00:07,760
+Your minimum temperature.
+
+4
+00:00:08,150 --> 00:00:10,230
+Who clears the drive, and their number.
+
+5
+00:00:11,150 --> 00:00:12,890
+Put it in your Keegix guide.

@@ -1,0 +1,2883 @@
+{
+ "api-keys.md": {
+  "lines": 5,
+  "overflows": [],
+  "speech_end": 19.0,
+  "lufs": -16.52,
+  "true_peak": -2.02,
+  "size": 276938,
+  "video_seconds": 21.6,
+  "placed": [
+   {
+    "n": 1,
+    "at": 0.95,
+    "dur": 2.77
+   },
+   {
+    "n": 2,
+    "at": 4.95,
+    "dur": 1.88
+   },
+   {
+    "n": 3,
+    "at": 8.35,
+    "dur": 2.13
+   },
+   {
+    "n": 4,
+    "at": 12.75,
+    "dur": 2.13
+   },
+   {
+    "n": 5,
+    "at": 16.55,
+    "dur": 2.45
+   }
+  ],
+  "qa": {
+   "ok": true,
+   "low": []
+  }
+ },
+ "book-a-meeting.md": {
+  "lines": 5,
+  "overflows": [],
+  "speech_end": 17.61,
+  "lufs": -16.4,
+  "true_peak": -1.95,
+  "size": 232672,
+  "video_seconds": 19.72,
+  "placed": [
+   {
+    "n": 1,
+    "at": 0.75,
+    "dur": 2.5
+   },
+   {
+    "n": 2,
+    "at": 3.55,
+    "dur": 2.47
+   },
+   {
+    "n": 3,
+    "at": 7.75,
+    "dur": 1.69
+   },
+   {
+    "n": 4,
+    "at": 10.55,
+    "dur": 1.45
+   },
+   {
+    "n": 5,
+    "at": 14.15,
+    "dur": 3.46
+   }
+  ],
+  "qa": {
+   "ok": true,
+   "low": []
+  }
+ },
+ "bookings-filters-and-export.md": {
+  "lines": 6,
+  "overflows": [],
+  "speech_end": 20.49,
+  "lufs": -16.47,
+  "true_peak": -2.22,
+  "size": 272278,
+  "video_seconds": 22.84,
+  "placed": [
+   {
+    "n": 1,
+    "at": 1.15,
+    "dur": 3.48
+   },
+   {
+    "n": 2,
+    "at": 5.35,
+    "dur": 2.07
+   },
+   {
+    "n": 3,
+    "at": 7.62,
+    "dur": 1.73
+   },
+   {
+    "n": 4,
+    "at": 10.35,
+    "dur": 2.43
+   },
+   {
+    "n": 5,
+    "at": 13.35,
+    "dur": 1.07
+   },
+   {
+    "n": 6,
+    "at": 17.55,
+    "dur": 2.94
+   }
+  ],
+  "qa": {
+   "ok": true,
+   "low": []
+  }
+ },
+ "buffers-and-minimum-notice.md": {
+  "lines": 7,
+  "overflows": [],
+  "speech_end": 21.94,
+  "lufs": -16.32,
+  "true_peak": -1.57,
+  "size": 338358,
+  "video_seconds": 25.04,
+  "placed": [
+   {
+    "n": 1,
+    "at": 1.15,
+    "dur": 1.39
+   },
+   {
+    "n": 2,
+    "at": 4.35,
+    "dur": 2.47
+   },
+   {
+    "n": 3,
+    "at": 7.55,
+    "dur": 2.92
+   },
+   {
+    "n": 4,
+    "at": 10.67,
+    "dur": 2.07
+   },
+   {
+    "n": 5,
+    "at": 13.75,
+    "dur": 2.58
+   },
+   {
+    "n": 6,
+    "at": 16.75,
+    "dur": 3.54
+   },
+   {
+    "n": 7,
+    "at": 20.75,
+    "dur": 1.19
+   }
+  ],
+  "qa": {
+   "ok": true,
+   "low": []
+  }
+ },
+ "calendly-import.md": {
+  "lines": 5,
+  "overflows": [],
+  "speech_end": 16.76,
+  "lufs": -16.51,
+  "true_peak": -1.49,
+  "size": 269439,
+  "video_seconds": 19.12,
+  "placed": [
+   {
+    "n": 1,
+    "at": 0.95,
+    "dur": 2.18
+   },
+   {
+    "n": 2,
+    "at": 4.35,
+    "dur": 2.77
+   },
+   {
+    "n": 3,
+    "at": 7.35,
+    "dur": 2.56
+   },
+   {
+    "n": 4,
+    "at": 10.75,
+    "dur": 2.13
+   },
+   {
+    "n": 5,
+    "at": 13.75,
+    "dur": 3.01
+   }
+  ],
+  "qa": {
+   "ok": true,
+   "low": []
+  }
+ },
+ "collective-event.md": {
+  "lines": 6,
+  "overflows": [],
+  "speech_end": 20.45,
+  "lufs": -16.43,
+  "true_peak": -1.54,
+  "size": 298972,
+  "video_seconds": 23.6,
+  "placed": [
+   {
+    "n": 1,
+    "at": 0.95,
+    "dur": 2.58
+   },
+   {
+    "n": 2,
+    "at": 3.75,
+    "dur": 1.32
+   },
+   {
+    "n": 3,
+    "at": 6.75,
+    "dur": 1.56
+   },
+   {
+    "n": 4,
+    "at": 10.15,
+    "dur": 1.19
+   },
+   {
+    "n": 5,
+    "at": 13.75,
+    "dur": 2.62
+   },
+   {
+    "n": 6,
+    "at": 18.55,
+    "dur": 1.9
+   }
+  ],
+  "qa": {
+   "ok": true,
+   "low": []
+  }
+ },
+ "confirmation-message-and-redirect.md": {
+  "lines": 5,
+  "overflows": [],
+  "speech_end": 16.51,
+  "lufs": -16.45,
+  "true_peak": -2.29,
+  "size": 333861,
+  "video_seconds": 24.32,
+  "placed": [
+   {
+    "n": 1,
+    "at": 0.95,
+    "dur": 2.73
+   },
+   {
+    "n": 2,
+    "at": 3.88,
+    "dur": 2.58
+   },
+   {
+    "n": 3,
+    "at": 8.15,
+    "dur": 2.01
+   },
+   {
+    "n": 4,
+    "at": 11.35,
+    "dur": 1.19
+   },
+   {
+    "n": 5,
+    "at": 14.55,
+    "dur": 1.96
+   }
+  ],
+  "qa": {
+   "ok": true,
+   "low": []
+  }
+ },
+ "custom-booking-questions.md": {
+  "lines": 6,
+  "overflows": [],
+  "speech_end": 28.29,
+  "lufs": -16.34,
+  "true_peak": -1.04,
+  "size": 367924,
+  "video_seconds": 30.28,
+  "placed": [
+   {
+    "n": 1,
+    "at": 0.95,
+    "dur": 2.6
+   },
+   {
+    "n": 2,
+    "at": 4.55,
+    "dur": 2.52
+   },
+   {
+    "n": 3,
+    "at": 8.75,
+    "dur": 2.73
+   },
+   {
+    "n": 4,
+    "at": 13.15,
+    "dur": 1.64
+   },
+   {
+    "n": 5,
+    "at": 22.15,
+    "dur": 2.28
+   },
+   {
+    "n": 6,
+    "at": 25.75,
+    "dur": 2.54
+   }
+  ],
+  "qa": {
+   "ok": true,
+   "low": []
+  }
+ },
+ "date-overrides.md": {
+  "lines": 5,
+  "overflows": [],
+  "speech_end": 18.83,
+  "lufs": -16.43,
+  "true_peak": -1.93,
+  "size": 254392,
+  "video_seconds": 22.12,
+  "placed": [
+   {
+    "n": 1,
+    "at": 1.15,
+    "dur": 2.6
+   },
+   {
+    "n": 2,
+    "at": 5.55,
+    "dur": 1.05
+   },
+   {
+    "n": 3,
+    "at": 8.55,
+    "dur": 2.01
+   },
+   {
+    "n": 4,
+    "at": 13.15,
+    "dur": 1.28
+   },
+   {
+    "n": 5,
+    "at": 16.55,
+    "dur": 2.28
+   }
+  ],
+  "qa": {
+   "ok": true,
+   "low": []
+  }
+ },
+ "email-templates.md": {
+  "lines": 6,
+  "overflows": [],
+  "speech_end": 23.14,
+  "lufs": -16.36,
+  "true_peak": -2.05,
+  "size": 297903,
+  "video_seconds": 25.56,
+  "placed": [
+   {
+    "n": 1,
+    "at": 1.15,
+    "dur": 1.47
+   },
+   {
+    "n": 2,
+    "at": 4.35,
+    "dur": 2.35
+   },
+   {
+    "n": 3,
+    "at": 7.55,
+    "dur": 1.71
+   },
+   {
+    "n": 4,
+    "at": 13.15,
+    "dur": 1.94
+   },
+   {
+    "n": 5,
+    "at": 16.55,
+    "dur": 1.22
+   },
+   {
+    "n": 6,
+    "at": 20.35,
+    "dur": 2.79
+   }
+  ],
+  "qa": {
+   "ok": true,
+   "low": []
+  }
+ },
+ "embed-snippet.md": {
+  "lines": 6,
+  "overflows": [],
+  "speech_end": 20.77,
+  "lufs": -16.48,
+  "true_peak": -2.14,
+  "size": 306277,
+  "video_seconds": 23.04,
+  "placed": [
+   {
+    "n": 1,
+    "at": 1.15,
+    "dur": 1.51
+   },
+   {
+    "n": 2,
+    "at": 4.35,
+    "dur": 2.37
+   },
+   {
+    "n": 3,
+    "at": 7.55,
+    "dur": 3.37
+   },
+   {
+    "n": 4,
+    "at": 11.12,
+    "dur": 1.71
+   },
+   {
+    "n": 5,
+    "at": 13.95,
+    "dur": 1.41
+   },
+   {
+    "n": 6,
+    "at": 18.15,
+    "dur": 2.62
+   }
+  ],
+  "qa": {
+   "ok": true,
+   "low": []
+  }
+ },
+ "find-and-copy-your-booking-link.md": {
+  "lines": 4,
+  "overflows": [],
+  "speech_end": 15.0,
+  "lufs": -16.37,
+  "true_peak": -1.94,
+  "size": 235954,
+  "video_seconds": 18.64,
+  "placed": [
+   {
+    "n": 1,
+    "at": 1.15,
+    "dur": 2.6
+   },
+   {
+    "n": 2,
+    "at": 5.15,
+    "dur": 2.22
+   },
+   {
+    "n": 3,
+    "at": 8.55,
+    "dur": 2.88
+   },
+   {
+    "n": 4,
+    "at": 12.95,
+    "dur": 2.05
+   }
+  ],
+  "qa": {
+   "ok": true,
+   "low": []
+  }
+ },
+ "follow-up-and-rating.md": {
+  "lines": 6,
+  "overflows": [],
+  "speech_end": 21.21,
+  "lufs": -16.67,
+  "true_peak": -2.06,
+  "size": 308644,
+  "video_seconds": 25.12,
+  "placed": [
+   {
+    "n": 1,
+    "at": 1.15,
+    "dur": 2.41
+   },
+   {
+    "n": 2,
+    "at": 5.15,
+    "dur": 1.19
+   },
+   {
+    "n": 3,
+    "at": 8.35,
+    "dur": 2.41
+   },
+   {
+    "n": 4,
+    "at": 11.55,
+    "dur": 1.96
+   },
+   {
+    "n": 5,
+    "at": 14.55,
+    "dur": 1.22
+   },
+   {
+    "n": 6,
+    "at": 18.95,
+    "dur": 2.26
+   }
+  ],
+  "qa": {
+   "ok": true,
+   "low": []
+  }
+ },
+ "guest-book-a-seat.md": {
+  "lines": 4,
+  "overflows": [],
+  "speech_end": 12.45,
+  "lufs": -16.77,
+  "true_peak": -2.2,
+  "size": 167684,
+  "video_seconds": 14.24,
+  "placed": [
+   {
+    "n": 1,
+    "at": 0.15,
+    "dur": 2.3
+   },
+   {
+    "n": 2,
+    "at": 3.15,
+    "dur": 1.9
+   },
+   {
+    "n": 3,
+    "at": 6.95,
+    "dur": 2.01
+   },
+   {
+    "n": 4,
+    "at": 9.55,
+    "dur": 2.9
+   }
+  ],
+  "qa": {
+   "ok": true,
+   "low": []
+  }
+ },
+ "guest-book-recurring.md": {
+  "lines": 4,
+  "overflows": [],
+  "speech_end": 13.83,
+  "lufs": -16.54,
+  "true_peak": -2.01,
+  "size": 176462,
+  "video_seconds": 16.08,
+  "placed": [
+   {
+    "n": 1,
+    "at": 0.75,
+    "dur": 2.5
+   },
+   {
+    "n": 2,
+    "at": 3.55,
+    "dur": 1.43
+   },
+   {
+    "n": 3,
+    "at": 7.35,
+    "dur": 2.15
+   },
+   {
+    "n": 4,
+    "at": 11.55,
+    "dur": 2.28
+   }
+  ],
+  "qa": {
+   "ok": true,
+   "low": []
+  }
+ },
+ "guest-pick-a-duration.md": {
+  "lines": 4,
+  "overflows": [],
+  "speech_end": 12.62,
+  "lufs": -16.24,
+  "true_peak": -1.82,
+  "size": 159240,
+  "video_seconds": 17.08,
+  "placed": [
+   {
+    "n": 1,
+    "at": 0.75,
+    "dur": 2.11
+   },
+   {
+    "n": 2,
+    "at": 3.55,
+    "dur": 1.64
+   },
+   {
+    "n": 3,
+    "at": 6.95,
+    "dur": 2.3
+   },
+   {
+    "n": 4,
+    "at": 11.15,
+    "dur": 1.47
+   }
+  ],
+  "qa": {
+   "ok": true,
+   "low": []
+  }
+ },
+ "guest-pick-a-location.md": {
+  "lines": 4,
+  "overflows": [],
+  "speech_end": 13.75,
+  "lufs": -16.34,
+  "true_peak": -1.65,
+  "size": 160698,
+  "video_seconds": 16.96,
+  "placed": [
+   {
+    "n": 1,
+    "at": 0.75,
+    "dur": 1.83
+   },
+   {
+    "n": 2,
+    "at": 3.55,
+    "dur": 1.39
+   },
+   {
+    "n": 3,
+    "at": 6.75,
+    "dur": 1.54
+   },
+   {
+    "n": 4,
+    "at": 11.15,
+    "dur": 2.6
+   }
+  ],
+  "qa": {
+   "ok": true,
+   "low": []
+  }
+ },
+ "guest-reschedule.md": {
+  "lines": 5,
+  "overflows": [],
+  "speech_end": 17.56,
+  "lufs": -16.26,
+  "true_peak": -1.45,
+  "size": 217296,
+  "video_seconds": 20.32,
+  "placed": [
+   {
+    "n": 1,
+    "at": 0.95,
+    "dur": 2.6
+   },
+   {
+    "n": 2,
+    "at": 3.75,
+    "dur": 1.94
+   },
+   {
+    "n": 3,
+    "at": 6.95,
+    "dur": 1.98
+   },
+   {
+    "n": 4,
+    "at": 10.75,
+    "dur": 2.9
+   },
+   {
+    "n": 5,
+    "at": 13.95,
+    "dur": 3.61
+   }
+  ],
+  "qa": {
+   "ok": true,
+   "low": []
+  }
+ },
+ "help-centre-search.md": {
+  "lines": 5,
+  "overflows": [],
+  "speech_end": 18.52,
+  "lufs": -16.64,
+  "true_peak": -2.66,
+  "size": 257538,
+  "video_seconds": 21.76,
+  "placed": [
+   {
+    "n": 1,
+    "at": 0.15,
+    "dur": 2.71
+   },
+   {
+    "n": 2,
+    "at": 3.95,
+    "dur": 2.15
+   },
+   {
+    "n": 3,
+    "at": 8.75,
+    "dur": 1.54
+   },
+   {
+    "n": 4,
+    "at": 12.55,
+    "dur": 2.65
+   },
+   {
+    "n": 5,
+    "at": 15.75,
+    "dur": 2.77
+   }
+  ],
+  "qa": {
+   "ok": true,
+   "low": []
+  }
+ },
+ "hidden-and-single-use-links.md": {
+  "lines": 5,
+  "overflows": [],
+  "speech_end": 18.97,
+  "lufs": -16.43,
+  "true_peak": -2.2,
+  "size": 356898,
+  "video_seconds": 24.36,
+  "placed": [
+   {
+    "n": 1,
+    "at": 1.15,
+    "dur": 2.13
+   },
+   {
+    "n": 2,
+    "at": 3.95,
+    "dur": 2.43
+   },
+   {
+    "n": 3,
+    "at": 8.55,
+    "dur": 2.11
+   },
+   {
+    "n": 4,
+    "at": 12.95,
+    "dur": 2.45
+   },
+   {
+    "n": 5,
+    "at": 17.35,
+    "dur": 1.62
+   }
+  ],
+  "qa": {
+   "ok": true,
+   "low": []
+  }
+ },
+ "insights-and-csv-export.md": {
+  "lines": 6,
+  "overflows": [],
+  "speech_end": 21.86,
+  "lufs": -16.6,
+  "true_peak": -2.21,
+  "size": 273677,
+  "video_seconds": 24.32,
+  "placed": [
+   {
+    "n": 1,
+    "at": 1.15,
+    "dur": 1.19
+   },
+   {
+    "n": 2,
+    "at": 4.35,
+    "dur": 3.24
+   },
+   {
+    "n": 3,
+    "at": 7.95,
+    "dur": 2.22
+   },
+   {
+    "n": 4,
+    "at": 11.35,
+    "dur": 1.86
+   },
+   {
+    "n": 5,
+    "at": 14.95,
+    "dur": 1.54
+   },
+   {
+    "n": 6,
+    "at": 18.55,
+    "dur": 3.31
+   }
+  ],
+  "qa": {
+   "ok": true,
+   "low": []
+  }
+ },
+ "invite-a-teammate.md": {
+  "lines": 6,
+  "overflows": [],
+  "speech_end": 21.66,
+  "lufs": -16.43,
+  "true_peak": -1.68,
+  "size": 293585,
+  "video_seconds": 23.52,
+  "placed": [
+   {
+    "n": 1,
+    "at": 1.15,
+    "dur": 1.56
+   },
+   {
+    "n": 2,
+    "at": 4.15,
+    "dur": 2.15
+   },
+   {
+    "n": 3,
+    "at": 7.55,
+    "dur": 2.39
+   },
+   {
+    "n": 4,
+    "at": 10.95,
+    "dur": 1.26
+   },
+   {
+    "n": 5,
+    "at": 13.95,
+    "dur": 2.13
+   },
+   {
+    "n": 6,
+    "at": 18.55,
+    "dur": 3.11
+   }
+  ],
+  "qa": {
+   "ok": true,
+   "low": []
+  }
+ },
+ "limits-and-booking-window.md": {
+  "lines": 6,
+  "overflows": [],
+  "speech_end": 19.34,
+  "lufs": -16.56,
+  "true_peak": -1.79,
+  "size": 292338,
+  "video_seconds": 21.4,
+  "placed": [
+   {
+    "n": 1,
+    "at": 0.95,
+    "dur": 1.39
+   },
+   {
+    "n": 2,
+    "at": 3.95,
+    "dur": 2.77
+   },
+   {
+    "n": 3,
+    "at": 7.35,
+    "dur": 2.26
+   },
+   {
+    "n": 4,
+    "at": 10.55,
+    "dur": 2.22
+   },
+   {
+    "n": 5,
+    "at": 13.75,
+    "dur": 1.58
+   },
+   {
+    "n": 6,
+    "at": 16.95,
+    "dur": 2.39
+   }
+  ],
+  "qa": {
+   "ok": true,
+   "low": []
+  }
+ },
+ "make-your-first-meeting-type.md": {
+  "lines": 9,
+  "overflows": [],
+  "speech_end": 27.02,
+  "lufs": -16.29,
+  "true_peak": -2.1,
+  "size": 383958,
+  "video_seconds": 30.16,
+  "placed": [
+   {
+    "n": 1,
+    "at": 1.15,
+    "dur": 1.37
+   },
+   {
+    "n": 2,
+    "at": 4.15,
+    "dur": 1.37
+   },
+   {
+    "n": 3,
+    "at": 6.75,
+    "dur": 2.52
+   },
+   {
+    "n": 4,
+    "at": 9.47,
+    "dur": 1.0
+   },
+   {
+    "n": 5,
+    "at": 11.75,
+    "dur": 1.71
+   },
+   {
+    "n": 6,
+    "at": 14.75,
+    "dur": 1.32
+   },
+   {
+    "n": 7,
+    "at": 17.35,
+    "dur": 2.37
+   },
+   {
+    "n": 8,
+    "at": 20.75,
+    "dur": 2.03
+   },
+   {
+    "n": 9,
+    "at": 24.55,
+    "dur": 2.47
+   }
+  ],
+  "qa": {
+   "ok": true,
+   "low": []
+  }
+ },
+ "managed-event-type.md": {
+  "lines": 5,
+  "overflows": [],
+  "speech_end": 16.98,
+  "lufs": -16.29,
+  "true_peak": -2.19,
+  "size": 296213,
+  "video_seconds": 20.76,
+  "placed": [
+   {
+    "n": 1,
+    "at": 0.95,
+    "dur": 2.52
+   },
+   {
+    "n": 2,
+    "at": 3.75,
+    "dur": 2.33
+   },
+   {
+    "n": 3,
+    "at": 7.15,
+    "dur": 2.09
+   },
+   {
+    "n": 4,
+    "at": 10.35,
+    "dur": 2.92
+   },
+   {
+    "n": 5,
+    "at": 14.55,
+    "dur": 2.43
+   }
+  ],
+  "qa": {
+   "ok": true,
+   "low": []
+  }
+ },
+ "multiple-schedules.md": {
+  "lines": 6,
+  "overflows": [],
+  "speech_end": 21.81,
+  "lufs": -16.42,
+  "true_peak": -2.25,
+  "size": 352802,
+  "video_seconds": 23.28,
+  "placed": [
+   {
+    "n": 1,
+    "at": 1.15,
+    "dur": 2.62
+   },
+   {
+    "n": 2,
+    "at": 4.75,
+    "dur": 2.22
+   },
+   {
+    "n": 3,
+    "at": 7.75,
+    "dur": 2.5
+   },
+   {
+    "n": 4,
+    "at": 11.15,
+    "dur": 1.09
+   },
+   {
+    "n": 5,
+    "at": 14.35,
+    "dur": 2.47
+   },
+   {
+    "n": 6,
+    "at": 18.55,
+    "dur": 3.26
+   }
+  ],
+  "qa": {
+   "ok": true,
+   "low": []
+  }
+ },
+ "out-of-office.md": {
+  "lines": 6,
+  "overflows": [],
+  "speech_end": 22.5,
+  "lufs": -16.36,
+  "true_peak": -2.07,
+  "size": 296470,
+  "video_seconds": 25.44,
+  "placed": [
+   {
+    "n": 1,
+    "at": 1.15,
+    "dur": 1.92
+   },
+   {
+    "n": 2,
+    "at": 5.15,
+    "dur": 1.92
+   },
+   {
+    "n": 3,
+    "at": 8.35,
+    "dur": 1.43
+   },
+   {
+    "n": 4,
+    "at": 12.15,
+    "dur": 2.33
+   },
+   {
+    "n": 5,
+    "at": 15.15,
+    "dur": 1.28
+   },
+   {
+    "n": 6,
+    "at": 20.15,
+    "dur": 2.35
+   }
+  ],
+  "qa": {
+   "ok": true,
+   "low": []
+  }
+ },
+ "private-events.md": {
+  "lines": 5,
+  "overflows": [],
+  "speech_end": 17.81,
+  "lufs": -16.39,
+  "true_peak": -2.04,
+  "size": 253355,
+  "video_seconds": 21.52,
+  "placed": [
+   {
+    "n": 1,
+    "at": 1.15,
+    "dur": 2.13
+   },
+   {
+    "n": 2,
+    "at": 4.95,
+    "dur": 1.98
+   },
+   {
+    "n": 3,
+    "at": 8.15,
+    "dur": 1.92
+   },
+   {
+    "n": 4,
+    "at": 11.35,
+    "dur": 2.07
+   },
+   {
+    "n": 5,
+    "at": 14.95,
+    "dur": 2.86
+   }
+  ],
+  "qa": {
+   "ok": true,
+   "low": []
+  }
+ },
+ "qr-code-page.md": {
+  "lines": 4,
+  "overflows": [],
+  "speech_end": 13.01,
+  "lufs": -16.48,
+  "true_peak": -2.32,
+  "size": 199154,
+  "video_seconds": 14.64,
+  "placed": [
+   {
+    "n": 1,
+    "at": 0.95,
+    "dur": 1.9
+   },
+   {
+    "n": 2,
+    "at": 4.35,
+    "dur": 2.43
+   },
+   {
+    "n": 3,
+    "at": 7.55,
+    "dur": 2.18
+   },
+   {
+    "n": 4,
+    "at": 11.15,
+    "dur": 1.86
+   }
+  ],
+  "qa": {
+   "ok": true,
+   "low": []
+  }
+ },
+ "reminders.md": {
+  "lines": 6,
+  "overflows": [],
+  "speech_end": 20.94,
+  "lufs": -16.32,
+  "true_peak": -1.85,
+  "size": 322949,
+  "video_seconds": 23.36,
+  "placed": [
+   {
+    "n": 1,
+    "at": 1.15,
+    "dur": 1.75
+   },
+   {
+    "n": 2,
+    "at": 4.15,
+    "dur": 3.05
+   },
+   {
+    "n": 3,
+    "at": 7.75,
+    "dur": 1.24
+   },
+   {
+    "n": 4,
+    "at": 11.15,
+    "dur": 1.19
+   },
+   {
+    "n": 5,
+    "at": 14.35,
+    "dur": 2.43
+   },
+   {
+    "n": 6,
+    "at": 18.15,
+    "dur": 2.79
+   }
+  ],
+  "qa": {
+   "ok": true,
+   "low": []
+  }
+ },
+ "requires-confirmation.md": {
+  "lines": 8,
+  "overflows": [],
+  "speech_end": 36.36,
+  "lufs": -16.64,
+  "true_peak": -1.41,
+  "size": 508202,
+  "video_seconds": 37.6,
+  "placed": [
+   {
+    "n": 1,
+    "at": 1.75,
+    "dur": 2.41
+   },
+   {
+    "n": 2,
+    "at": 5.55,
+    "dur": 2.45
+   },
+   {
+    "n": 3,
+    "at": 8.95,
+    "dur": 3.01
+   },
+   {
+    "n": 4,
+    "at": 17.35,
+    "dur": 2.82
+   },
+   {
+    "n": 5,
+    "at": 21.55,
+    "dur": 1.75
+   },
+   {
+    "n": 6,
+    "at": 24.55,
+    "dur": 2.03
+   },
+   {
+    "n": 7,
+    "at": 28.75,
+    "dur": 2.58
+   },
+   {
+    "n": 8,
+    "at": 32.95,
+    "dur": 3.41
+   }
+  ],
+  "qa": {
+   "ok": true,
+   "low": []
+  }
+ },
+ "roles.md": {
+  "lines": 6,
+  "overflows": [],
+  "speech_end": 21.69,
+  "lufs": -16.76,
+  "true_peak": -1.02,
+  "size": 294818,
+  "video_seconds": 23.88,
+  "placed": [
+   {
+    "n": 1,
+    "at": 1.15,
+    "dur": 1.56
+   },
+   {
+    "n": 2,
+    "at": 4.15,
+    "dur": 2.35
+   },
+   {
+    "n": 3,
+    "at": 7.95,
+    "dur": 1.88
+   },
+   {
+    "n": 4,
+    "at": 11.35,
+    "dur": 1.05
+   },
+   {
+    "n": 5,
+    "at": 14.15,
+    "dur": 3.35
+   },
+   {
+    "n": 6,
+    "at": 18.75,
+    "dur": 2.94
+   }
+  ],
+  "qa": {
+   "ok": true,
+   "low": []
+  }
+ },
+ "round-robin-with-weighting.md": {
+  "lines": 8,
+  "overflows": [],
+  "speech_end": 24.34,
+  "lufs": -16.38,
+  "true_peak": -2.27,
+  "size": 405855,
+  "video_seconds": 27.28,
+  "placed": [
+   {
+    "n": 1,
+    "at": 0.95,
+    "dur": 2.58
+   },
+   {
+    "n": 2,
+    "at": 3.75,
+    "dur": 2.45
+   },
+   {
+    "n": 3,
+    "at": 7.15,
+    "dur": 2.22
+   },
+   {
+    "n": 4,
+    "at": 10.75,
+    "dur": 1.56
+   },
+   {
+    "n": 5,
+    "at": 13.75,
+    "dur": 1.41
+   },
+   {
+    "n": 6,
+    "at": 16.75,
+    "dur": 1.69
+   },
+   {
+    "n": 7,
+    "at": 19.95,
+    "dur": 2.3
+   },
+   {
+    "n": 8,
+    "at": 23.15,
+    "dur": 1.19
+   }
+  ],
+  "qa": {
+   "ok": true,
+   "low": []
+  }
+ },
+ "routing-form.md": {
+  "lines": 8,
+  "overflows": [],
+  "speech_end": 28.96,
+  "lufs": -16.6,
+  "true_peak": -2.03,
+  "size": 431398,
+  "video_seconds": 32.88,
+  "placed": [
+   {
+    "n": 1,
+    "at": 1.15,
+    "dur": 2.82
+   },
+   {
+    "n": 2,
+    "at": 5.75,
+    "dur": 2.07
+   },
+   {
+    "n": 3,
+    "at": 10.35,
+    "dur": 1.0
+   },
+   {
+    "n": 4,
+    "at": 12.75,
+    "dur": 2.03
+   },
+   {
+    "n": 5,
+    "at": 16.95,
+    "dur": 2.3
+   },
+   {
+    "n": 6,
+    "at": 20.35,
+    "dur": 3.09
+   },
+   {
+    "n": 7,
+    "at": 23.64,
+    "dur": 1.92
+   },
+   {
+    "n": 8,
+    "at": 26.55,
+    "dur": 2.41
+   }
+  ],
+  "qa": {
+   "ok": true,
+   "low": []
+  }
+ },
+ "set-your-hours.md": {
+  "lines": 6,
+  "overflows": [],
+  "speech_end": 21.43,
+  "lufs": -16.74,
+  "true_peak": -1.08,
+  "size": 277546,
+  "video_seconds": 23.32,
+  "placed": [
+   {
+    "n": 1,
+    "at": 1.15,
+    "dur": 1.62
+   },
+   {
+    "n": 2,
+    "at": 4.55,
+    "dur": 1.19
+   },
+   {
+    "n": 3,
+    "at": 7.55,
+    "dur": 1.41
+   },
+   {
+    "n": 4,
+    "at": 10.95,
+    "dur": 2.69
+   },
+   {
+    "n": 5,
+    "at": 15.35,
+    "dur": 2.03
+   },
+   {
+    "n": 6,
+    "at": 18.55,
+    "dur": 2.88
+   }
+  ],
+  "qa": {
+   "ok": true,
+   "low": []
+  }
+ },
+ "sign-up-and-first-login.md": {
+  "lines": 7,
+  "overflows": [],
+  "speech_end": 19.78,
+  "lufs": -16.32,
+  "true_peak": -1.83,
+  "size": 280881,
+  "video_seconds": 22.92,
+  "placed": [
+   {
+    "n": 1,
+    "at": 0.75,
+    "dur": 2.41
+   },
+   {
+    "n": 2,
+    "at": 3.36,
+    "dur": 2.41
+   },
+   {
+    "n": 3,
+    "at": 6.95,
+    "dur": 1.19
+   },
+   {
+    "n": 4,
+    "at": 10.15,
+    "dur": 2.33
+   },
+   {
+    "n": 5,
+    "at": 12.68,
+    "dur": 1.45
+   },
+   {
+    "n": 6,
+    "at": 15.15,
+    "dur": 2.18
+   },
+   {
+    "n": 7,
+    "at": 17.95,
+    "dur": 1.83
+   }
+  ],
+  "qa": {
+   "ok": true,
+   "low": []
+  }
+ },
+ "subscribe-feed.md": {
+  "lines": 5,
+  "overflows": [],
+  "speech_end": 19.39,
+  "lufs": -16.46,
+  "true_peak": -2.05,
+  "size": 274324,
+  "video_seconds": 22.36,
+  "placed": [
+   {
+    "n": 1,
+    "at": 1.15,
+    "dur": 1.92
+   },
+   {
+    "n": 2,
+    "at": 5.55,
+    "dur": 2.9
+   },
+   {
+    "n": 3,
+    "at": 9.55,
+    "dur": 2.35
+   },
+   {
+    "n": 4,
+    "at": 13.35,
+    "dur": 1.9
+   },
+   {
+    "n": 5,
+    "at": 17.15,
+    "dur": 2.24
+   }
+  ],
+  "qa": {
+   "ok": true,
+   "low": []
+  }
+ },
+ "team-page.md": {
+  "lines": 6,
+  "overflows": [],
+  "speech_end": 21.06,
+  "lufs": -16.61,
+  "true_peak": -1.85,
+  "size": 292079,
+  "video_seconds": 23.04,
+  "placed": [
+   {
+    "n": 1,
+    "at": 1.15,
+    "dur": 3.16
+   },
+   {
+    "n": 2,
+    "at": 4.95,
+    "dur": 1.32
+   },
+   {
+    "n": 3,
+    "at": 7.95,
+    "dur": 1.51
+   },
+   {
+    "n": 4,
+    "at": 11.75,
+    "dur": 1.43
+   },
+   {
+    "n": 5,
+    "at": 14.75,
+    "dur": 1.62
+   },
+   {
+    "n": 6,
+    "at": 18.35,
+    "dur": 2.71
+   }
+  ],
+  "qa": {
+   "ok": true,
+   "low": []
+  }
+ },
+ "tour.md": {
+  "lines": 13,
+  "overflows": [],
+  "speech_end": 67.47,
+  "lufs": -16.43,
+  "true_peak": -1.68,
+  "size": 806408,
+  "video_seconds": 69.4,
+  "placed": [
+   {
+    "n": 1,
+    "at": 1.15,
+    "dur": 2.35
+   },
+   {
+    "n": 2,
+    "at": 6.55,
+    "dur": 1.86
+   },
+   {
+    "n": 3,
+    "at": 11.35,
+    "dur": 2.28
+   },
+   {
+    "n": 4,
+    "at": 17.15,
+    "dur": 3.18
+   },
+   {
+    "n": 5,
+    "at": 21.95,
+    "dur": 1.28
+   },
+   {
+    "n": 6,
+    "at": 26.35,
+    "dur": 2.43
+   },
+   {
+    "n": 7,
+    "at": 31.95,
+    "dur": 2.2
+   },
+   {
+    "n": 8,
+    "at": 37.75,
+    "dur": 2.99
+   },
+   {
+    "n": 9,
+    "at": 43.75,
+    "dur": 2.71
+   },
+   {
+    "n": 10,
+    "at": 48.95,
+    "dur": 2.58
+   },
+   {
+    "n": 11,
+    "at": 53.55,
+    "dur": 1.58
+   },
+   {
+    "n": 12,
+    "at": 58.95,
+    "dur": 2.94
+   },
+   {
+    "n": 13,
+    "at": 63.35,
+    "dur": 4.12
+   }
+  ],
+  "qa": {
+   "ok": true,
+   "low": []
+  }
+ },
+ "travel-time-zone.md": {
+  "lines": 6,
+  "overflows": [],
+  "speech_end": 22.0,
+  "lufs": -16.41,
+  "true_peak": -1.93,
+  "size": 287198,
+  "video_seconds": 24.56,
+  "placed": [
+   {
+    "n": 1,
+    "at": 1.15,
+    "dur": 1.86
+   },
+   {
+    "n": 2,
+    "at": 5.35,
+    "dur": 1.81
+   },
+   {
+    "n": 3,
+    "at": 8.75,
+    "dur": 1.43
+   },
+   {
+    "n": 4,
+    "at": 11.95,
+    "dur": 1.11
+   },
+   {
+    "n": 5,
+    "at": 15.15,
+    "dur": 2.67
+   },
+   {
+    "n": 6,
+    "at": 19.55,
+    "dur": 2.45
+   }
+  ],
+  "qa": {
+   "ok": true,
+   "low": []
+  }
+ },
+ "two-factor-sign-in.md": {
+  "lines": 6,
+  "overflows": [],
+  "speech_end": 20.82,
+  "lufs": -16.44,
+  "true_peak": -2.17,
+  "size": 313564,
+  "video_seconds": 23.32,
+  "placed": [
+   {
+    "n": 1,
+    "at": 0.95,
+    "dur": 2.56
+   },
+   {
+    "n": 2,
+    "at": 4.95,
+    "dur": 1.09
+   },
+   {
+    "n": 3,
+    "at": 7.95,
+    "dur": 2.77
+   },
+   {
+    "n": 4,
+    "at": 11.95,
+    "dur": 1.94
+   },
+   {
+    "n": 5,
+    "at": 15.15,
+    "dur": 1.45
+   },
+   {
+    "n": 6,
+    "at": 18.15,
+    "dur": 2.67
+   }
+  ],
+  "qa": {
+   "ok": true,
+   "low": []
+  }
+ },
+ "webhooks-send-test.md": {
+  "lines": 7,
+  "overflows": [],
+  "speech_end": 24.36,
+  "lufs": -16.47,
+  "true_peak": -2.01,
+  "size": 345793,
+  "video_seconds": 27.04,
+  "placed": [
+   {
+    "n": 1,
+    "at": 1.15,
+    "dur": 2.18
+   },
+   {
+    "n": 2,
+    "at": 4.95,
+    "dur": 1.79
+   },
+   {
+    "n": 3,
+    "at": 8.55,
+    "dur": 2.69
+   },
+   {
+    "n": 4,
+    "at": 11.75,
+    "dur": 1.3
+   },
+   {
+    "n": 5,
+    "at": 14.95,
+    "dur": 1.26
+   },
+   {
+    "n": 6,
+    "at": 17.95,
+    "dur": 1.92
+   },
+   {
+    "n": 7,
+    "at": 21.95,
+    "dur": 2.41
+   }
+  ],
+  "qa": {
+   "ok": true,
+   "low": []
+  }
+ },
+ "week-calendar-and-filters.md": {
+  "lines": 7,
+  "overflows": [],
+  "speech_end": 23.11,
+  "lufs": -16.5,
+  "true_peak": -1.89,
+  "size": 307579,
+  "video_seconds": 26.96,
+  "placed": [
+   {
+    "n": 1,
+    "at": 1.15,
+    "dur": 1.71
+   },
+   {
+    "n": 2,
+    "at": 4.75,
+    "dur": 2.09
+   },
+   {
+    "n": 3,
+    "at": 8.15,
+    "dur": 1.71
+   },
+   {
+    "n": 4,
+    "at": 11.35,
+    "dur": 1.32
+   },
+   {
+    "n": 5,
+    "at": 14.55,
+    "dur": 2.07
+   },
+   {
+    "n": 6,
+    "at": 18.15,
+    "dur": 1.64
+   },
+   {
+    "n": 7,
+    "at": 21.55,
+    "dur": 1.56
+   }
+  ],
+  "qa": {
+   "ok": true,
+   "low": []
+  }
+ },
+ "workflow-start-to-finish.md": {
+  "lines": 7,
+  "overflows": [],
+  "speech_end": 26.24,
+  "lufs": -16.4,
+  "true_peak": -1.47,
+  "size": 362286,
+  "video_seconds": 30.64,
+  "placed": [
+   {
+    "n": 1,
+    "at": 1.15,
+    "dur": 2.39
+   },
+   {
+    "n": 2,
+    "at": 4.75,
+    "dur": 1.0
+   },
+   {
+    "n": 3,
+    "at": 7.75,
+    "dur": 2.39
+   },
+   {
+    "n": 4,
+    "at": 11.75,
+    "dur": 1.11
+   },
+   {
+    "n": 5,
+    "at": 14.95,
+    "dur": 2.43
+   },
+   {
+    "n": 6,
+    "at": 17.75,
+    "dur": 2.5
+   },
+   {
+    "n": 7,
+    "at": 23.55,
+    "dur": 2.69
+   }
+  ],
+  "qa": {
+   "ok": true,
+   "low": []
+  }
+ },
+ "app-in-french.md": {
+  "lines": 6,
+  "overflows": [],
+  "speech_end": 21.14,
+  "lufs": -16.56,
+  "true_peak": -2.81,
+  "size": 353022,
+  "video_seconds": 24.48,
+  "placed": [
+   {
+    "n": 1,
+    "at": 1.15,
+    "dur": 2.47
+   },
+   {
+    "n": 2,
+    "at": 5.35,
+    "dur": 1.13
+   },
+   {
+    "n": 3,
+    "at": 8.55,
+    "dur": 2.86
+   },
+   {
+    "n": 4,
+    "at": 12.35,
+    "dur": 2.09
+   },
+   {
+    "n": 5,
+    "at": 16.15,
+    "dur": 2.6
+   },
+   {
+    "n": 6,
+    "at": 19.75,
+    "dur": 1.39
+   }
+  ],
+  "qa": {
+   "ok": true,
+   "low": []
+  }
+ },
+ "booking-page-look.md": {
+  "lines": 5,
+  "overflows": [],
+  "speech_end": 18.05,
+  "lufs": -16.61,
+  "true_peak": -2.69,
+  "size": 247089,
+  "video_seconds": 20.2,
+  "placed": [
+   {
+    "n": 1,
+    "at": 1.15,
+    "dur": 2.99
+   },
+   {
+    "n": 2,
+    "at": 4.75,
+    "dur": 2.82
+   },
+   {
+    "n": 3,
+    "at": 8.35,
+    "dur": 0.81
+   },
+   {
+    "n": 4,
+    "at": 11.75,
+    "dur": 1.41
+   },
+   {
+    "n": 5,
+    "at": 15.55,
+    "dur": 2.5
+   }
+  ],
+  "qa": {
+   "ok": true,
+   "low": []
+  }
+ },
+ "brand-colour-and-qr.md": {
+  "lines": 6,
+  "overflows": [],
+  "speech_end": 22.37,
+  "lufs": -16.67,
+  "true_peak": -2.79,
+  "size": 277117,
+  "video_seconds": 24.8,
+  "placed": [
+   {
+    "n": 1,
+    "at": 0.95,
+    "dur": 1.56
+   },
+   {
+    "n": 2,
+    "at": 4.35,
+    "dur": 2.03
+   },
+   {
+    "n": 3,
+    "at": 8.55,
+    "dur": 1.64
+   },
+   {
+    "n": 4,
+    "at": 12.15,
+    "dur": 1.45
+   },
+   {
+    "n": 5,
+    "at": 15.75,
+    "dur": 2.09
+   },
+   {
+    "n": 6,
+    "at": 19.55,
+    "dur": 2.82
+   }
+  ],
+  "qa": {
+   "ok": true,
+   "low": []
+  }
+ },
+ "cancellation-notice.md": {
+  "lines": 6,
+  "overflows": [],
+  "speech_end": 20.12,
+  "lufs": -16.57,
+  "true_peak": -2.73,
+  "size": 313993,
+  "video_seconds": 22.36,
+  "placed": [
+   {
+    "n": 1,
+    "at": 0.95,
+    "dur": 1.39
+   },
+   {
+    "n": 2,
+    "at": 4.35,
+    "dur": 2.13
+   },
+   {
+    "n": 3,
+    "at": 6.95,
+    "dur": 3.16
+   },
+   {
+    "n": 4,
+    "at": 10.95,
+    "dur": 1.19
+   },
+   {
+    "n": 5,
+    "at": 14.35,
+    "dur": 3.07
+   },
+   {
+    "n": 6,
+    "at": 17.62,
+    "dur": 2.5
+   }
+  ],
+  "qa": {
+   "ok": true,
+   "low": []
+  }
+ },
+ "change-your-link.md": {
+  "lines": 5,
+  "overflows": [],
+  "speech_end": 18.03,
+  "lufs": -16.62,
+  "true_peak": -2.27,
+  "size": 234716,
+  "video_seconds": 20.76,
+  "placed": [
+   {
+    "n": 1,
+    "at": 1.15,
+    "dur": 1.09
+   },
+   {
+    "n": 2,
+    "at": 4.15,
+    "dur": 1.37
+   },
+   {
+    "n": 3,
+    "at": 8.55,
+    "dur": 0.81
+   },
+   {
+    "n": 4,
+    "at": 12.15,
+    "dur": 3.16
+   },
+   {
+    "n": 5,
+    "at": 15.75,
+    "dur": 2.28
+   }
+  ],
+  "qa": {
+   "ok": true,
+   "low": []
+  }
+ },
+ "check-a-guests-email.md": {
+  "lines": 5,
+  "overflows": [],
+  "speech_end": 17.33,
+  "lufs": -16.62,
+  "true_peak": -2.56,
+  "size": 219139,
+  "video_seconds": 20.08,
+  "placed": [
+   {
+    "n": 1,
+    "at": 1.15,
+    "dur": 1.69
+   },
+   {
+    "n": 2,
+    "at": 5.35,
+    "dur": 1.11
+   },
+   {
+    "n": 3,
+    "at": 7.95,
+    "dur": 2.01
+   },
+   {
+    "n": 4,
+    "at": 12.15,
+    "dur": 2.28
+   },
+   {
+    "n": 5,
+    "at": 15.15,
+    "dur": 2.18
+   }
+  ],
+  "qa": {
+   "ok": true,
+   "low": []
+  }
+ },
+ "day-as-a-coach.md": {
+  "lines": 7,
+  "overflows": [],
+  "speech_end": 30.35,
+  "lufs": -16.59,
+  "true_peak": -2.66,
+  "size": 360888,
+  "video_seconds": 35.4,
+  "placed": [
+   {
+    "n": 1,
+    "at": 1.15,
+    "dur": 1.19
+   },
+   {
+    "n": 2,
+    "at": 5.55,
+    "dur": 2.73
+   },
+   {
+    "n": 3,
+    "at": 9.35,
+    "dur": 2.2
+   },
+   {
+    "n": 4,
+    "at": 14.55,
+    "dur": 2.28
+   },
+   {
+    "n": 5,
+    "at": 19.95,
+    "dur": 2.52
+   },
+   {
+    "n": 6,
+    "at": 23.75,
+    "dur": 1.47
+   },
+   {
+    "n": 7,
+    "at": 27.75,
+    "dur": 2.6
+   }
+  ],
+  "qa": {
+   "ok": true,
+   "low": []
+  }
+ },
+ "day-at-a-clinic.md": {
+  "lines": 8,
+  "overflows": [],
+  "speech_end": 33.45,
+  "lufs": -16.41,
+  "true_peak": -2.81,
+  "size": 426686,
+  "video_seconds": 38.44,
+  "placed": [
+   {
+    "n": 1,
+    "at": 0.95,
+    "dur": 1.19
+   },
+   {
+    "n": 2,
+    "at": 5.35,
+    "dur": 2.01
+   },
+   {
+    "n": 3,
+    "at": 9.15,
+    "dur": 2.18
+   },
+   {
+    "n": 4,
+    "at": 14.35,
+    "dur": 1.98
+   },
+   {
+    "n": 5,
+    "at": 19.95,
+    "dur": 3.43
+   },
+   {
+    "n": 6,
+    "at": 23.95,
+    "dur": 2.5
+   },
+   {
+    "n": 7,
+    "at": 26.75,
+    "dur": 1.77
+   },
+   {
+    "n": 8,
+    "at": 30.95,
+    "dur": 2.5
+   }
+  ],
+  "qa": {
+   "ok": true,
+   "low": []
+  }
+ },
+ "day-at-a-salon.md": {
+  "lines": 8,
+  "overflows": [],
+  "speech_end": 32.73,
+  "lufs": -16.61,
+  "true_peak": -2.71,
+  "size": 436399,
+  "video_seconds": 38.6,
+  "placed": [
+   {
+    "n": 1,
+    "at": 1.15,
+    "dur": 1.26
+   },
+   {
+    "n": 2,
+    "at": 5.75,
+    "dur": 2.09
+   },
+   {
+    "n": 3,
+    "at": 8.35,
+    "dur": 3.07
+   },
+   {
+    "n": 4,
+    "at": 13.75,
+    "dur": 1.79
+   },
+   {
+    "n": 5,
+    "at": 19.15,
+    "dur": 2.92
+   },
+   {
+    "n": 6,
+    "at": 23.55,
+    "dur": 3.05
+   },
+   {
+    "n": 7,
+    "at": 27.35,
+    "dur": 2.47
+   },
+   {
+    "n": 8,
+    "at": 31.15,
+    "dur": 1.58
+   }
+  ],
+  "qa": {
+   "ok": true,
+   "low": []
+  }
+ },
+ "download-your-data.md": {
+  "lines": 4,
+  "overflows": [],
+  "speech_end": 15.1,
+  "lufs": -16.62,
+  "true_peak": -2.68,
+  "size": 242357,
+  "video_seconds": 17.8,
+  "placed": [
+   {
+    "n": 1,
+    "at": 0.95,
+    "dur": 2.28
+   },
+   {
+    "n": 2,
+    "at": 4.75,
+    "dur": 3.03
+   },
+   {
+    "n": 3,
+    "at": 8.95,
+    "dur": 2.69
+   },
+   {
+    "n": 4,
+    "at": 11.84,
+    "dur": 3.26
+   }
+  ],
+  "qa": {
+   "ok": true,
+   "low": []
+  }
+ },
+ "fix-timezone.md": {
+  "lines": 5,
+  "overflows": [],
+  "speech_end": 19.55,
+  "lufs": -16.59,
+  "true_peak": -2.74,
+  "size": 243707,
+  "video_seconds": 21.56,
+  "placed": [
+   {
+    "n": 1,
+    "at": 0.95,
+    "dur": 1.75
+   },
+   {
+    "n": 2,
+    "at": 4.35,
+    "dur": 1.26
+   },
+   {
+    "n": 3,
+    "at": 9.15,
+    "dur": 1.41
+   },
+   {
+    "n": 4,
+    "at": 12.95,
+    "dur": 2.41
+   },
+   {
+    "n": 5,
+    "at": 16.95,
+    "dur": 2.6
+   }
+  ],
+  "qa": {
+   "ok": true,
+   "low": []
+  }
+ },
+ "guest-book-in-french.md": {
+  "lines": 5,
+  "overflows": [],
+  "speech_end": 18.17,
+  "lufs": -16.58,
+  "true_peak": -2.77,
+  "size": 201867,
+  "video_seconds": 20.44,
+  "placed": [
+   {
+    "n": 1,
+    "at": 0.15,
+    "dur": 2.03
+   },
+   {
+    "n": 2,
+    "at": 3.35,
+    "dur": 2.01
+   },
+   {
+    "n": 3,
+    "at": 6.75,
+    "dur": 1.43
+   },
+   {
+    "n": 4,
+    "at": 11.75,
+    "dur": 1.41
+   },
+   {
+    "n": 5,
+    "at": 15.35,
+    "dur": 2.82
+   }
+  ],
+  "qa": {
+   "ok": true,
+   "low": [],
+   "note": "Checked with the multilingual speech model in French: all 5 lines heard as written."
+  }
+ },
+ "import-a-file.md": {
+  "lines": 7,
+  "overflows": [],
+  "speech_end": 24.48,
+  "lufs": -16.59,
+  "true_peak": -2.75,
+  "size": 407358,
+  "video_seconds": 26.92,
+  "placed": [
+   {
+    "n": 1,
+    "at": 0.95,
+    "dur": 2.3
+   },
+   {
+    "n": 2,
+    "at": 4.15,
+    "dur": 1.47
+   },
+   {
+    "n": 3,
+    "at": 8.15,
+    "dur": 1.98
+   },
+   {
+    "n": 4,
+    "at": 10.95,
+    "dur": 2.45
+   },
+   {
+    "n": 5,
+    "at": 14.95,
+    "dur": 2.97
+   },
+   {
+    "n": 6,
+    "at": 18.35,
+    "dur": 3.69
+   },
+   {
+    "n": 7,
+    "at": 22.24,
+    "dur": 2.24
+   }
+  ],
+  "qa": {
+   "ok": true,
+   "low": []
+  }
+ },
+ "instant-alerts.md": {
+  "lines": 6,
+  "overflows": [],
+  "speech_end": 23.74,
+  "lufs": -16.56,
+  "true_peak": -2.35,
+  "size": 298513,
+  "video_seconds": 24.64,
+  "placed": [
+   {
+    "n": 1,
+    "at": 1.15,
+    "dur": 2.84
+   },
+   {
+    "n": 2,
+    "at": 4.75,
+    "dur": 1.96
+   },
+   {
+    "n": 3,
+    "at": 8.95,
+    "dur": 1.6
+   },
+   {
+    "n": 4,
+    "at": 12.55,
+    "dur": 1.86
+   },
+   {
+    "n": 5,
+    "at": 16.35,
+    "dur": 2.41
+   },
+   {
+    "n": 6,
+    "at": 20.35,
+    "dur": 3.39
+   }
+  ],
+  "qa": {
+   "ok": true,
+   "low": []
+  }
+ },
+ "mark-a-no-show.md": {
+  "lines": 5,
+  "overflows": [],
+  "speech_end": 18.28,
+  "lufs": -16.47,
+  "true_peak": -2.62,
+  "size": 216161,
+  "video_seconds": 20.92,
+  "placed": [
+   {
+    "n": 1,
+    "at": 0.95,
+    "dur": 1.75
+   },
+   {
+    "n": 2,
+    "at": 4.55,
+    "dur": 1.54
+   },
+   {
+    "n": 3,
+    "at": 8.15,
+    "dur": 1.09
+   },
+   {
+    "n": 4,
+    "at": 11.95,
+    "dur": 2.01
+   },
+   {
+    "n": 5,
+    "at": 15.95,
+    "dur": 2.33
+   }
+  ],
+  "qa": {
+   "ok": true,
+   "low": []
+  }
+ },
+ "set-a-password.md": {
+  "lines": 5,
+  "overflows": [],
+  "speech_end": 16.49,
+  "lufs": -16.46,
+  "true_peak": -2.74,
+  "size": 268579,
+  "video_seconds": 19.8,
+  "placed": [
+   {
+    "n": 1,
+    "at": 0.95,
+    "dur": 3.29
+   },
+   {
+    "n": 2,
+    "at": 4.44,
+    "dur": 1.81
+   },
+   {
+    "n": 3,
+    "at": 6.75,
+    "dur": 2.45
+   },
+   {
+    "n": 4,
+    "at": 9.95,
+    "dur": 1.15
+   },
+   {
+    "n": 5,
+    "at": 13.95,
+    "dur": 2.54
+   }
+  ],
+  "qa": {
+   "ok": true,
+   "low": []
+  }
+ },
+ "team-calendar.md": {
+  "lines": 5,
+  "overflows": [],
+  "speech_end": 17.88,
+  "lufs": -16.43,
+  "true_peak": -2.22,
+  "size": 208005,
+  "video_seconds": 20.56,
+  "placed": [
+   {
+    "n": 1,
+    "at": 0.95,
+    "dur": 1.11
+   },
+   {
+    "n": 2,
+    "at": 4.55,
+    "dur": 1.47
+   },
+   {
+    "n": 3,
+    "at": 7.95,
+    "dur": 1.71
+   },
+   {
+    "n": 4,
+    "at": 11.95,
+    "dur": 1.3
+   },
+   {
+    "n": 5,
+    "at": 16.15,
+    "dur": 1.73
+   }
+  ],
+  "qa": {
+   "ok": true,
+   "low": []
+  }
+ },
+ "team-setup-start-to-finish.md": {
+  "lines": 8,
+  "overflows": [],
+  "speech_end": 30.97,
+  "lufs": -16.44,
+  "true_peak": -2.27,
+  "size": 383354,
+  "video_seconds": 33.96,
+  "placed": [
+   {
+    "n": 1,
+    "at": 0.95,
+    "dur": 1.56
+   },
+   {
+    "n": 2,
+    "at": 4.15,
+    "dur": 1.9
+   },
+   {
+    "n": 3,
+    "at": 9.75,
+    "dur": 1.54
+   },
+   {
+    "n": 4,
+    "at": 13.55,
+    "dur": 1.83
+   },
+   {
+    "n": 5,
+    "at": 17.35,
+    "dur": 2.01
+   },
+   {
+    "n": 6,
+    "at": 20.95,
+    "dur": 2.15
+   },
+   {
+    "n": 7,
+    "at": 24.75,
+    "dur": 1.24
+   },
+   {
+    "n": 8,
+    "at": 28.75,
+    "dur": 2.22
+   }
+  ],
+  "qa": {
+   "ok": true,
+   "low": []
+  }
+ },
+ "today-view.md": {
+  "lines": 7,
+  "overflows": [],
+  "speech_end": 25.52,
+  "lufs": -16.56,
+  "true_peak": -2.53,
+  "size": 307813,
+  "video_seconds": 26.92,
+  "placed": [
+   {
+    "n": 1,
+    "at": 1.15,
+    "dur": 1.56
+   },
+   {
+    "n": 2,
+    "at": 4.55,
+    "dur": 1.9
+   },
+   {
+    "n": 3,
+    "at": 7.55,
+    "dur": 1.45
+   },
+   {
+    "n": 4,
+    "at": 11.35,
+    "dur": 3.31
+   },
+   {
+    "n": 5,
+    "at": 15.55,
+    "dur": 2.26
+   },
+   {
+    "n": 6,
+    "at": 19.15,
+    "dur": 1.43
+   },
+   {
+    "n": 7,
+    "at": 23.15,
+    "dur": 2.37
+   }
+  ],
+  "qa": {
+   "ok": true,
+   "low": []
+  }
+ },
+ "use-a-template.md": {
+  "lines": 9,
+  "overflows": [],
+  "speech_end": 31.98,
+  "lufs": -16.62,
+  "true_peak": -2.4,
+  "size": 470181,
+  "video_seconds": 34.8,
+  "placed": [
+   {
+    "n": 1,
+    "at": 0.75,
+    "dur": 2.47
+   },
+   {
+    "n": 2,
+    "at": 3.95,
+    "dur": 1.32
+   },
+   {
+    "n": 3,
+    "at": 7.75,
+    "dur": 2.18
+   },
+   {
+    "n": 4,
+    "at": 11.15,
+    "dur": 2.43
+   },
+   {
+    "n": 5,
+    "at": 14.35,
+    "dur": 3.37
+   },
+   {
+    "n": 6,
+    "at": 17.92,
+    "dur": 1.92
+   },
+   {
+    "n": 7,
+    "at": 20.95,
+    "dur": 1.39
+   },
+   {
+    "n": 8,
+    "at": 25.75,
+    "dur": 1.83
+   },
+   {
+    "n": 9,
+    "at": 29.55,
+    "dur": 2.43
+   }
+  ],
+  "qa": {
+   "ok": true,
+   "low": []
+  }
+ }
+}

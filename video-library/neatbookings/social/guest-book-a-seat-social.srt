@@ -1,0 +1,21 @@
+1
+00:00:00,150 --> 00:00:02,700
+Group sessions fill up one spot at a time.
+
+2
+00:00:03,150 --> 00:00:05,300
+Guests see how many spots are left.
+
+3
+00:00:06,950 --> 00:00:09,210
+They pick a time and book their spot.
+
+4
+00:00:09,550 --> 00:00:12,700
+Nobody in the group sees anyone else's
+details.
+
+5
+00:00:14,700 --> 00:00:19,120
+Your time deserves better than a free
+trial. neatbookings.com.

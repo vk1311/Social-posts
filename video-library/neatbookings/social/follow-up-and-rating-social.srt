@@ -1,0 +1,25 @@
+1
+00:00:00,150 --> 00:00:01,590
+Save changes.
+
+2
+00:00:03,350 --> 00:00:06,010
+An hour after, guests get a short
+thank-you.
+
+3
+00:00:06,550 --> 00:00:08,760
+They tap a number from 1 to 5.
+
+4
+00:00:09,550 --> 00:00:11,020
+And can add a note.
+
+5
+00:00:13,950 --> 00:00:16,460
+You see it on the booking and in Insights.
+
+6
+00:00:20,700 --> 00:00:25,120
+Your time deserves better than a free
+trial. neatbookings.com.

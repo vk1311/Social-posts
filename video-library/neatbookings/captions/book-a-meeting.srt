@@ -1,0 +1,22 @@
+1
+00:00:00,750 --> 00:00:03,450
+Guests open your link and pick a meeting
+type.
+
+2
+00:00:03,550 --> 00:00:06,220
+Then a day and a time, in their own
+timezone.
+
+3
+00:00:07,750 --> 00:00:09,640
+They add their name and email.
+
+4
+00:00:10,550 --> 00:00:12,200
+Press Book it. That's all.
+
+5
+00:00:14,150 --> 00:00:17,810
+A confirmation and calendar invite go to
+their inbox.

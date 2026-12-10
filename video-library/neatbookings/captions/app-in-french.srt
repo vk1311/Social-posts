@@ -1,0 +1,25 @@
+1
+00:00:01,150 --> 00:00:03,820
+Find English and Français under the menu.
+
+2
+00:00:05,350 --> 00:00:06,680
+Pick Français.
+
+3
+00:00:08,550 --> 00:00:11,610
+Every page and email to you is now in
+French.
+
+4
+00:00:12,350 --> 00:00:14,640
+Your hours, settings and help too.
+
+5
+00:00:16,150 --> 00:00:18,950
+It's saved to your account, on every
+device.
+
+6
+00:00:19,750 --> 00:00:21,340
+Switch back any time.

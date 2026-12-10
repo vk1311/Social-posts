@@ -1,0 +1,20 @@
+1
+00:00:00,950 --> 00:00:02,900
+Times are shown in your timezone.
+
+2
+00:00:04,350 --> 00:00:05,810
+Check it under Hours.
+
+3
+00:00:09,150 --> 00:00:10,760
+Pick the right one and save.
+
+4
+00:00:12,950 --> 00:00:15,560
+Away for a while? Add a trip instead.
+
+5
+00:00:16,950 --> 00:00:19,750
+Guests always see times in their own
+timezone.

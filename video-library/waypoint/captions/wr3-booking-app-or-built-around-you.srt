@@ -1,0 +1,17 @@
+1
+00:00:00,150 --> 00:00:02,630
+A booking app, or booking built around
+you?
+
+2
+00:00:03,150 --> 00:00:06,020
+In a booking app, every job is a time
+slot.
+
+3
+00:00:06,150 --> 00:00:08,570
+Built around you: visit, quote, crew.
+
+4
+00:00:09,150 --> 00:00:10,800
+That's what Waypoint builds.

@@ -1,0 +1,31 @@
+1
+00:00:00,150 --> 00:00:02,950
+From your website to the route. No
+retyping.
+
+2
+00:00:03,500 --> 00:00:06,200
+A customer fills in the form on your
+website.
+
+3
+00:00:06,250 --> 00:00:09,240
+Address, service, notes. Typed once, by
+them.
+
+4
+00:00:10,050 --> 00:00:12,620
+It lands on your route, address already on
+it.
+
+5
+00:00:12,750 --> 00:00:15,300
+Every driver sees it on the next run.
+
+6
+00:00:15,650 --> 00:00:17,880
+A request becomes a stop on the route.
+
+7
+00:00:18,550 --> 00:00:21,180
+Waypoint. Workflows, built to order.

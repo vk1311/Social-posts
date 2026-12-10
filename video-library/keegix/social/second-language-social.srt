@@ -1,0 +1,20 @@
+1
+00:00:00,150 --> 00:00:02,090
+This page has a French version.
+
+2
+00:00:04,750 --> 00:00:07,070
+Guests pick their language with one tap.
+
+3
+00:00:09,350 --> 00:00:10,580
+Tap Français.
+
+4
+00:00:13,750 --> 00:00:17,480
+Wi-Fi and photos stay the same. Only the
+words change.
+
+5
+00:00:19,700 --> 00:00:21,540
+Put it in your Keegix guide.

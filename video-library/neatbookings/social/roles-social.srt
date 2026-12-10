@@ -1,0 +1,27 @@
+1
+00:00:00,150 --> 00:00:02,750
+Each person's role shows next to their
+name.
+
+2
+00:00:03,950 --> 00:00:06,080
+The owner can make someone an Admin.
+
+3
+00:00:07,350 --> 00:00:08,650
+Press Change.
+
+4
+00:00:10,150 --> 00:00:13,750
+Admins run settings, workflows and every
+meeting type.
+
+5
+00:00:14,750 --> 00:00:17,940
+Members run their own meetings, hours and
+bookings.
+
+6
+00:00:20,300 --> 00:00:24,720
+Your time deserves better than a free
+trial. neatbookings.com.

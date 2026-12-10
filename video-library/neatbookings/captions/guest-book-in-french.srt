@@ -1,0 +1,20 @@
+1
+00:00:00,150 --> 00:00:02,380
+Vos invités voient la page en français.
+
+2
+00:00:03,350 --> 00:00:05,560
+Ils choisissent un type de rendez-vous.
+
+3
+00:00:06,750 --> 00:00:08,380
+Puis un jour et une heure.
+
+4
+00:00:11,750 --> 00:00:13,360
+Leur nom et leur courriel.
+
+5
+00:00:15,350 --> 00:00:18,370
+Et c'est réservé. Le courriel arrive en
+français.

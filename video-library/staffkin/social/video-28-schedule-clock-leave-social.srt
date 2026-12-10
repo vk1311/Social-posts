@@ -1,0 +1,9 @@
+1
+00:00:00,150 --> 00:00:08,740
+Clock in / out works from the phone too. Tap Punch in when you start and
+Punch out when you finish. Punches are matched to the posted shift.
+
+2
+00:00:18,500 --> 00:00:22,300
+No more calling in to check a shift.
+staffkin.com.

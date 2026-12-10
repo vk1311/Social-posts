@@ -1,0 +1,29 @@
+1
+00:00:00,150 --> 00:00:02,720
+Here's how safety reports work in
+Staffkin.
+
+2
+00:00:04,150 --> 00:00:20,480
+Anyone can report, even a near miss where nobody got hurt. Say what it was, where it happened, what you saw, and what was done right
+away. Then give your own view of the risk: how serious it was, and how likely it is to happen again. One tap sends it to safety.
+
+3
+00:00:40,150 --> 00:00:47,200
+The safety coordinator sees every report in one list, banded
+by risk, with the ones that need sign-off marked.
+
+4
+00:00:54,150 --> 00:01:04,250
+The reporter's rating and the reviewer's sit side by side. Tap the five-by-five
+matrix to set the final band, and the whole team sees the same answer.
+
+5
+00:01:08,150 --> 00:01:18,890
+Then find the root cause. The fishbone asks what part people, methods, equipment and the work
+site played. Turn what you find into fixes, each with an owner and a due date.
+
+6
+00:01:27,150 --> 00:01:31,190
+Everyone home safe. Fewer loose ends.
+staffkin.com.

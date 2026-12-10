@@ -1,0 +1,25 @@
+1
+00:00:00,150 --> 00:00:02,750
+Pick the email, like Booking confirmed.
+
+2
+00:00:03,350 --> 00:00:05,310
+Change the heading and message.
+
+3
+00:00:08,950 --> 00:00:11,140
+Variables fill in for each guest.
+
+4
+00:00:12,350 --> 00:00:13,820
+Press Save wording.
+
+5
+00:00:16,150 --> 00:00:19,190
+The time, place and change link are added
+for you.
+
+6
+00:00:21,900 --> 00:00:26,320
+Your time deserves better than a free
+trial. neatbookings.com.

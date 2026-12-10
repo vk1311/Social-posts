@@ -1,0 +1,21 @@
+1
+00:00:00,150 --> 00:00:01,530
+Click Add section.
+
+2
+00:00:03,350 --> 00:00:06,200
+A new section appears at the end. Give it
+a title,
+
+3
+00:00:07,350 --> 00:00:08,770
+and write the details.
+
+4
+00:00:12,950 --> 00:00:17,420
+Sections you add can be deleted. The usual
+ones can only be hidden.
+
+5
+00:00:18,070 --> 00:00:19,910
+Put it in your Keegix guide.

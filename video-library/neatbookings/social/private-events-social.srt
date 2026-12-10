@@ -1,0 +1,25 @@
+1
+00:00:00,150 --> 00:00:02,530
+Open Calendar and press + New event.
+
+2
+00:00:03,950 --> 00:00:06,180
+Give it a name. Only you see it.
+
+3
+00:00:07,150 --> 00:00:09,320
+Pick a type, a date and a time.
+
+4
+00:00:10,350 --> 00:00:12,670
+Keep Block bookings at this time ticked.
+
+5
+00:00:13,950 --> 00:00:17,060
+Add to calendar. Guests only see that
+you're busy.
+
+6
+00:00:21,100 --> 00:00:25,520
+Your time deserves better than a free
+trial. neatbookings.com.

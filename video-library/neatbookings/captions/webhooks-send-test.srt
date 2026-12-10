@@ -1,0 +1,28 @@
+1
+00:00:01,150 --> 00:00:03,530
+Open Developers and find Webhooks.
+
+2
+00:00:04,950 --> 00:00:06,940
+Paste the address under Send to.
+
+3
+00:00:08,550 --> 00:00:11,440
+Pick Flat for Zapier, Make and
+spreadsheets.
+
+4
+00:00:11,750 --> 00:00:13,250
+Tick when it should fire.
+
+5
+00:00:14,950 --> 00:00:16,410
+Press Add webhook.
+
+6
+00:00:17,950 --> 00:00:20,070
+Open it and press Send a test.
+
+7
+00:00:21,950 --> 00:00:24,560
+Every request is signed with your secret.

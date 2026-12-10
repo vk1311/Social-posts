@@ -1,0 +1,16 @@
+1
+00:00:00,150 --> 00:00:03,370
+Find Logo on your guest page, and click
+Add logo.
+
+2
+00:00:03,950 --> 00:00:06,080
+Pick an image under one megabyte.
+
+3
+00:00:08,150 --> 00:00:10,230
+Guests see it at the top of your page.
+
+4
+00:00:13,500 --> 00:00:15,340
+Put it in your Keegix guide.

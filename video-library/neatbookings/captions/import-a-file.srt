@@ -1,0 +1,29 @@
+1
+00:00:00,950 --> 00:00:03,450
+Open Switch from another tool in the menu.
+
+2
+00:00:04,150 --> 00:00:05,820
+Pick where your bookings are now.
+
+3
+00:00:08,150 --> 00:00:10,330
+Follow the steps to export a file.
+
+4
+00:00:10,950 --> 00:00:13,600
+Choose the file. It's read on your device.
+
+5
+00:00:14,950 --> 00:00:18,120
+We match the columns for you. Fix any that
+look wrong.
+
+6
+00:00:18,350 --> 00:00:22,240
+Check what comes over. Past and cancelled
+ones stay behind.
+
+7
+00:00:22,240 --> 00:00:24,680
+Bring them over. Your week carries on.

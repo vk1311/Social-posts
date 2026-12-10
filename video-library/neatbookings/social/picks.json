@@ -1,0 +1,578 @@
+{
+ "api-keys": {
+  "rows": [
+   1,
+   5
+  ],
+  "headline": "API keys.",
+  "post": "Hook your own tools up to your bookings. Make a key, copy it once, switch it off any time.",
+  "end": "tour#13"
+ },
+ "book-a-meeting": {
+  "rows": [
+   1,
+   5
+  ],
+  "headline": "What your guests see when they book.",
+  "post": "Your guests pick a time in their own timezone, add a name and email, and they're booked. No back-and-forth.",
+  "end": "tour#13"
+ },
+ "bookings-filters-and-export": {
+  "rows": [
+   1,
+   6
+  ],
+  "headline": "Find and export bookings.",
+  "post": "Every booking in one list. Search it, filter it, and download exactly what you see.",
+  "end": "tour#13"
+ },
+ "buffers-and-minimum-notice": {
+  "rows": [
+   2,
+   7
+  ],
+  "headline": "Gaps, start times and minimum notice.",
+  "post": "Breathing room between meetings, and no surprise bookings ten minutes from now.",
+  "end": "tour#13"
+ },
+ "calendly-import": {
+  "rows": [
+   1,
+   5
+  ],
+  "headline": "Switch from Calendly.",
+  "post": "Switching over? Bring your meeting types across in one go, and keep your link name.",
+  "end": "tour#13"
+ },
+ "collective-event": {
+  "rows": [
+   2,
+   6
+  ],
+  "headline": "Meet together: everyone attends.",
+  "post": "Need everyone in the room? Guests only see times when all of you are free.",
+  "end": "tour#13"
+ },
+ "confirmation-message-and-redirect": {
+  "rows": [
+   2,
+   5
+  ],
+  "headline": "Confirmation message and redirect.",
+  "post": "Say what happens next the moment someone books, in your own words.",
+  "end": "tour#13"
+ },
+ "custom-booking-questions": {
+  "rows": [
+   3,
+   6
+  ],
+  "headline": "Ask your guests questions.",
+  "post": "Ask what you need to know before the meeting, not during it.",
+  "end": "tour#13"
+ },
+ "date-overrides": {
+  "rows": [
+   1,
+   5
+  ],
+  "headline": "Change one date.",
+  "post": "Closing early on Friday? Change one date, and your usual week stays as it is.",
+  "end": "tour#13"
+ },
+ "email-templates": {
+  "rows": [
+   2,
+   6
+  ],
+  "headline": "Put emails in your own words.",
+  "post": "Booking emails in your own words, with the time, place and change link added for you.",
+  "end": "tour#13"
+ },
+ "embed-snippet": {
+  "rows": [
+   1,
+   6
+  ],
+  "headline": "Put booking on your website.",
+  "post": "Let people book you from your own website. Copy the code, paste it in.",
+  "end": "tour#13"
+ },
+ "find-and-copy-your-booking-link": {
+  "rows": [
+   1,
+   4
+  ],
+  "headline": "Find and copy your booking link.",
+  "post": "One link for everything you offer. Copy it, paste it anywhere.",
+  "end": "tour#13"
+ },
+ "follow-up-and-rating": {
+  "rows": [
+   2,
+   6
+  ],
+  "headline": "Thank-you notes and ratings.",
+  "post": "A short thank-you an hour after, and a one-to-five rating you can actually read.",
+  "end": "tour#13"
+ },
+ "guest-book-a-seat": {
+  "rows": [
+   1,
+   4
+  ],
+  "headline": "Book a spot in a group session.",
+  "post": "Group sessions that fill up one spot at a time, with nobody seeing anyone else's details.",
+  "end": "tour#13"
+ },
+ "guest-book-recurring": {
+  "rows": [
+   1,
+   4
+  ],
+  "headline": "Book a run of sessions in one go.",
+  "post": "Regulars book the whole run of sessions in one go.",
+  "end": "tour#13"
+ },
+ "guest-pick-a-duration": {
+  "rows": [
+   1,
+   4
+  ],
+  "headline": "Guests pick how long.",
+  "post": "Thirty minutes or an hour? Guests pick, and the free times follow.",
+  "end": "tour#13"
+ },
+ "guest-pick-a-location": {
+  "rows": [
+   1,
+   4
+  ],
+  "headline": "Guests pick where to meet.",
+  "post": "In person, by phone or online. Guests pick, and the right details land in their inbox.",
+  "end": "tour#13"
+ },
+ "guest-reschedule": {
+  "rows": [
+   1,
+   5
+  ],
+  "headline": "How guests change or cancel.",
+  "post": "Guests move or cancel on their own, and the time frees up for someone else. Your phone stays quiet.",
+  "end": "tour#13"
+ },
+ "help-centre-search": {
+  "rows": [
+   1,
+   5
+  ],
+  "headline": "Help, in plain words.",
+  "post": "Short answers with the exact buttons to press. Still stuck? A real person reads every message.",
+  "end": "tour#13"
+ },
+ "hidden-and-single-use-links": {
+  "rows": [
+   2,
+   5
+  ],
+  "headline": "Hidden meeting types and one-time links.",
+  "post": "Private meeting types and one-time links, for the times you don't want a public slot.",
+  "end": "tour#13"
+ },
+ "insights-and-csv-export": {
+  "rows": [
+   2,
+   6
+  ],
+  "headline": "Insights.",
+  "post": "See your busiest days and what gets booked most.",
+  "end": "tour#13"
+ },
+ "invite-a-teammate": {
+  "rows": [
+   2,
+   6
+  ],
+  "headline": "Invite a teammate.",
+  "post": "Bring the team in. Everyone gets their own login, hours and link.",
+  "end": "tour#13"
+ },
+ "limits-and-booking-window": {
+  "rows": [
+   1,
+   6
+  ],
+  "headline": "Booking limits and how far ahead.",
+  "post": "Cap how much you're booked, so a full day stays a full day.",
+  "end": "tour#13"
+ },
+ "make-your-first-meeting-type": {
+  "rows": [
+   4,
+   9
+  ],
+  "headline": "Make your first meeting type.",
+  "post": "Your first meeting type takes about as long as reading this. Then it's on your booking page.",
+  "end": "tour#13"
+ },
+ "managed-event-type": {
+  "rows": [
+   1,
+   5
+  ],
+  "headline": "Team templates.",
+  "post": "Set a meeting type up once, and every teammate offers the same one.",
+  "end": "tour#13"
+ },
+ "multiple-schedules": {
+  "rows": [
+   1,
+   6
+  ],
+  "headline": "More than one set of hours.",
+  "post": "Evenings for some meetings, days for the rest. One account.",
+  "end": "tour#13"
+ },
+ "out-of-office": {
+  "rows": [
+   2,
+   6
+  ],
+  "headline": "Add time off.",
+  "post": "Away for a week? Guests see your note, and who to book instead.",
+  "end": "tour#13"
+ },
+ "private-events": {
+  "rows": [
+   1,
+   5
+  ],
+  "headline": "Add private events.",
+  "post": "Block time for yourself. Guests only see that you're busy.",
+  "end": "tour#13"
+ },
+ "qr-code-page": {
+  "rows": [
+   1,
+   4
+  ],
+  "headline": "Print a QR code for your counter.",
+  "post": "A QR code on the counter. People point their camera and book.",
+  "end": "tour#13"
+ },
+ "reminders": {
+  "rows": [
+   1,
+   6
+  ],
+  "headline": "Reminders.",
+  "post": "A reminder with a change button, so people move the meeting instead of not showing up.",
+  "end": "tour#13"
+ },
+ "requires-confirmation": {
+  "rows": [
+   4,
+   8
+  ],
+  "headline": "Approve bookings first.",
+  "post": "Want to say yes first? Requests wait for you, and the time is held.",
+  "end": "tour#13"
+ },
+ "roles": {
+  "rows": [
+   2,
+   6
+  ],
+  "headline": "Owners, admins and members.",
+  "post": "Owners, admins and members, each with the right keys.",
+  "end": "tour#13"
+ },
+ "round-robin-with-weighting": {
+  "rows": [
+   3,
+   8
+  ],
+  "headline": "Share meetings across your team.",
+  "post": "Share meetings across the team, fairly, with whoever's free and least busy going next.",
+  "end": "tour#13"
+ },
+ "routing-form": {
+  "rows": [
+   4,
+   8
+  ],
+  "headline": "Routing forms.",
+  "post": "A few questions up front, and people land on the right meeting.",
+  "end": "tour#13"
+ },
+ "set-your-hours": {
+  "rows": [
+   1,
+   6
+  ],
+  "headline": "Set your hours.",
+  "post": "Say when you take bookings. Nobody books you outside those hours.",
+  "end": "tour#13"
+ },
+ "sign-up-and-first-login": {
+  "rows": [
+   1,
+   7
+  ],
+  "headline": "Sign up and set up in a minute.",
+  "post": "Tell us what you do, and your first meeting types are made for you.",
+  "end": "tour#13"
+ },
+ "subscribe-feed": {
+  "rows": [
+   1,
+   5
+  ],
+  "headline": "See your bookings in any calendar.",
+  "post": "Your bookings in the calendar you already use.",
+  "end": "tour#13"
+ },
+ "team-page": {
+  "rows": [
+   1,
+   6
+  ],
+  "headline": "Your team booking page.",
+  "post": "One page for the whole team, with a card for each person.",
+  "end": "tour#13"
+ },
+ "tour": {
+  "rows": [
+   5,
+   8
+  ],
+  "headline": "A quick tour of NeatBookings.",
+  "post": "Set your hours, share one link, and let people book. That's the whole idea.",
+  "end": "13"
+ },
+ "travel-time-zone": {
+  "rows": [
+   2,
+   6
+  ],
+  "headline": "Travelling? Change your timezone for a while.",
+  "post": "Travelling? Your nine-to-five follows the clock where you are.",
+  "end": "tour#13"
+ },
+ "two-factor-sign-in": {
+  "rows": [
+   2,
+   6
+  ],
+  "headline": "Two-step sign-in.",
+  "post": "A code from your phone when you sign in. Turn it on in a minute.",
+  "end": "tour#13"
+ },
+ "webhooks-send-test": {
+  "rows": [
+   2,
+   7
+  ],
+  "headline": "Webhooks.",
+  "post": "Send each booking to your other tools the moment it happens.",
+  "end": "tour#13"
+ },
+ "week-calendar-and-filters": {
+  "rows": [
+   2,
+   7
+  ],
+  "headline": "Your week calendar.",
+  "post": "Your week at a glance, each meeting type in its own colour.",
+  "end": "tour#13"
+ },
+ "workflow-start-to-finish": {
+  "rows": [
+   4,
+   7
+  ],
+  "headline": "Make a workflow.",
+  "post": "Write a follow-up once, and it goes out on its own from now on.",
+  "end": "tour#13"
+ },
+ "app-in-french": {
+  "rows": [
+   1,
+   5
+  ],
+  "headline": "NeatBookings, en français.",
+  "post": "Switch the whole app to French in one tap. Your pages, your emails, your help, all of it.",
+  "end": "tour#13"
+ },
+ "booking-page-look": {
+  "rows": [
+   1,
+   5
+  ],
+  "headline": "Light, dark, or match their phone.",
+  "post": "Your booking page can follow your guest's own phone settings. One less thing to think about.",
+  "end": "tour#13"
+ },
+ "brand-colour-and-qr": {
+  "rows": [
+   1,
+   5
+  ],
+  "headline": "Your colour, your logo, your QR code.",
+  "post": "Add your colour and logo once. Your booking page and your counter QR code both pick it up.",
+  "end": "tour#13"
+ },
+ "cancellation-notice": {
+  "rows": [
+   1,
+   6
+  ],
+  "headline": "Late cancellations, handled kindly.",
+  "post": "Choose how late guests can cancel or move on their own. After that, they're asked to get in touch.",
+  "end": "tour#13"
+ },
+ "change-your-link": {
+  "rows": [
+   1,
+   5
+  ],
+  "headline": "Change your link. Keep every old one.",
+  "post": "Pick a link that fits. The old one keeps working, so nothing you've shared breaks.",
+  "end": "tour#13"
+ },
+ "check-a-guests-email": {
+  "rows": [
+   1,
+   5
+  ],
+  "headline": "They didn't get the email?",
+  "post": "A quick check for a typo, a nudge to look in spam, or send the details yourself.",
+  "end": "tour#13"
+ },
+ "day-as-a-coach": {
+  "rows": [
+   1,
+   4
+  ],
+  "headline": "A day as a coach.",
+  "post": "Calls booked, questions answered before they start, thank-yous sent after. More time coaching.",
+  "end": "tour#13"
+ },
+ "day-at-a-clinic": {
+  "rows": [
+   1,
+   4
+  ],
+  "headline": "A quieter front desk.",
+  "post": "Patients book and move their own visits. Reminders go out a day before. Fewer empty slots.",
+  "end": "tour#13"
+ },
+ "day-at-a-salon": {
+  "rows": [
+   1,
+   5
+  ],
+  "headline": "Evenings are yours again.",
+  "post": "Clients book from your link or the QR on the mirror. Reminders go out on their own.",
+  "end": "tour#13"
+ },
+ "download-your-data": {
+  "rows": [
+   1,
+   4
+  ],
+  "headline": "Your data, whenever you want it.",
+  "post": "Everything in one file, or just your bookings as a spreadsheet. It's yours.",
+  "end": "tour#13"
+ },
+ "fix-timezone": {
+  "rows": [
+   1,
+   5
+  ],
+  "headline": "Times that are always right.",
+  "post": "Set your timezone once, add a trip when you travel. Guests always see their own time.",
+  "end": "tour#13"
+ },
+ "guest-book-in-french": {
+  "rows": [
+   1,
+   5
+  ],
+  "headline": "Vos clients réservent en français.",
+  "post": "Your guests can book in French, and their confirmation email arrives in French too.",
+  "end": "tour#13"
+ },
+ "import-a-file": {
+  "rows": [
+   1,
+   6
+  ],
+  "headline": "Switching is one file.",
+  "post": "Bring your bookings over from the tool you use now. Your week carries on.",
+  "end": "tour#13"
+ },
+ "instant-alerts": {
+  "rows": [
+   1,
+   5
+  ],
+  "headline": "Know the moment someone books.",
+  "post": "Alerts on your phone or computer for new bookings and changes. You choose what you hear about.",
+  "end": "tour#13"
+ },
+ "mark-a-no-show": {
+  "rows": [
+   1,
+   5
+  ],
+  "headline": "No-shows, counted.",
+  "post": "One press marks it, and Insights keeps count. Pressed it by mistake? Undo.",
+  "end": "tour#13"
+ },
+ "set-a-password": {
+  "rows": [
+   1,
+   5
+  ],
+  "headline": "Links, or a password. Your choice.",
+  "post": "Email links always work. Add a password if you'd rather type one.",
+  "end": "tour#13"
+ },
+ "team-calendar": {
+  "rows": [
+   1,
+   5
+  ],
+  "headline": "The whole team's week, at a glance.",
+  "post": "Your week, everyone's week, or one person's. Next week is one tap away.",
+  "end": "tour#13"
+ },
+ "team-setup-start-to-finish": {
+  "rows": [
+   1,
+   5
+  ],
+  "headline": "Set up your team in a minute.",
+  "post": "Invite people, give them roles, share meetings fairly. Everyone's bookings, one calendar.",
+  "end": "tour#13"
+ },
+ "today-view": {
+  "rows": [
+   1,
+   6
+  ],
+  "headline": "Your day, in order.",
+  "post": "Today shows every meeting in order, with one tap to join, call or email.",
+  "end": "tour#13"
+ },
+ "use-a-template": {
+  "rows": [
+   1,
+   6
+  ],
+  "headline": "Ready-made for your kind of work.",
+  "post": "Pick a template for your business. Meeting types, questions and reminders, already set up.",
+  "end": "tour#13"
+ }
+}

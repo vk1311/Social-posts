@@ -1,0 +1,502 @@
+{
+ "estimator.md": {
+  "lines": 4,
+  "overflows": [],
+  "speech_end": 15.16,
+  "lufs": -16.62,
+  "true_peak": -2.48,
+  "size": 296237,
+  "video_seconds": 17.04,
+  "placed": [
+   {
+    "n": 1,
+    "at": 0.15,
+    "dur": 3.58
+   },
+   {
+    "n": 2,
+    "at": 4.15,
+    "dur": 2.84
+   },
+   {
+    "n": 3,
+    "at": 8.15,
+    "dur": 2.3
+   },
+   {
+    "n": 4,
+    "at": 11.15,
+    "dur": 4.01
+   }
+  ],
+  "qa": {
+   "ok": true,
+   "low": []
+  }
+ },
+ "invoicing-demo.md": {
+  "lines": 6,
+  "overflows": [],
+  "speech_end": 38.37,
+  "lufs": -16.84,
+  "true_peak": -2.4,
+  "size": 1521421,
+  "video_seconds": 38.83,
+  "placed": [
+   {
+    "n": 1,
+    "at": 0.15,
+    "dur": 2.97
+   },
+   {
+    "n": 2,
+    "at": 3.32,
+    "dur": 2.3
+   },
+   {
+    "n": 3,
+    "at": 16.15,
+    "dur": 2.52
+   },
+   {
+    "n": 4,
+    "at": 22.15,
+    "dur": 2.28
+   },
+   {
+    "n": 5,
+    "at": 28.15,
+    "dur": 2.18
+   },
+   {
+    "n": 6,
+    "at": 35.15,
+    "dur": 3.22
+   }
+  ],
+  "qa": {
+   "ok": true,
+   "low": []
+  }
+ },
+ "wr3-booking-app-or-built-around-you.md": {
+  "lines": 4,
+  "overflows": [],
+  "speech_end": 10.6,
+  "lufs": -17.09,
+  "true_peak": -2.65,
+  "size": 570526,
+  "video_seconds": 11.6,
+  "placed": [
+   {
+    "n": 1,
+    "at": 0.15,
+    "dur": 2.28
+   },
+   {
+    "n": 2,
+    "at": 3.15,
+    "dur": 2.67
+   },
+   {
+    "n": 3,
+    "at": 6.15,
+    "dur": 2.22
+   },
+   {
+    "n": 4,
+    "at": 9.15,
+    "dur": 1.45
+   }
+  ],
+  "qa": {
+   "ok": true,
+   "low": []
+  }
+ },
+ "wr4-snow-route.md": {
+  "lines": 4,
+  "overflows": [],
+  "speech_end": 10.52,
+  "lufs": -17.11,
+  "true_peak": -2.5,
+  "size": 541288,
+  "video_seconds": 11.6,
+  "placed": [
+   {
+    "n": 1,
+    "at": 0.15,
+    "dur": 1.49
+   },
+   {
+    "n": 2,
+    "at": 3.15,
+    "dur": 2.75
+   },
+   {
+    "n": 3,
+    "at": 6.15,
+    "dur": 2.47
+   },
+   {
+    "n": 4,
+    "at": 9.15,
+    "dur": 1.37
+   }
+  ],
+  "qa": {
+   "ok": true,
+   "low": []
+  }
+ },
+ "wr5-ai-drafts-you-decide.md": {
+  "lines": 4,
+  "overflows": [],
+  "speech_end": 10.95,
+  "lufs": -16.69,
+  "true_peak": -2.68,
+  "size": 498119,
+  "video_seconds": 11.4,
+  "placed": [
+   {
+    "n": 1,
+    "at": 0.15,
+    "dur": 0.87
+   },
+   {
+    "n": 2,
+    "at": 3.15,
+    "dur": 2.56
+   },
+   {
+    "n": 3,
+    "at": 6.15,
+    "dur": 1.56
+   },
+   {
+    "n": 4,
+    "at": 8.65,
+    "dur": 2.3
+   }
+  ],
+  "qa": {
+   "ok": true,
+   "low": []
+  }
+ },
+ "wr1-spreadsheet-or-tool.md": {
+  "lines": 4,
+  "overflows": [],
+  "speech_end": 11.41,
+  "lufs": -16.77,
+  "true_peak": -2.48,
+  "size": 702939,
+  "video_seconds": 12.0,
+  "placed": [
+   {
+    "n": 1,
+    "at": 0.15,
+    "dur": 2.5
+   },
+   {
+    "n": 2,
+    "at": 3.15,
+    "dur": 2.28
+   },
+   {
+    "n": 3,
+    "at": 6.15,
+    "dur": 2.79
+   },
+   {
+    "n": 4,
+    "at": 9.15,
+    "dur": 2.26
+   }
+  ],
+  "qa": {
+   "ok": true,
+   "low": []
+  }
+ },
+ "wr2-contact-or-request-form.md": {
+  "lines": 4,
+  "overflows": [],
+  "speech_end": 11.52,
+  "lufs": -16.8,
+  "true_peak": -2.46,
+  "size": 626274,
+  "video_seconds": 12.0,
+  "placed": [
+   {
+    "n": 1,
+    "at": 0.15,
+    "dur": 2.69
+   },
+   {
+    "n": 2,
+    "at": 3.15,
+    "dur": 1.94
+   },
+   {
+    "n": 3,
+    "at": 6.15,
+    "dur": 2.5
+   },
+   {
+    "n": 4,
+    "at": 9.15,
+    "dur": 2.37
+   }
+  ],
+  "qa": {
+   "ok": true,
+   "low": []
+  }
+ },
+ "r1-quote-signed.md": {
+  "lines": 7,
+  "overflows": [],
+  "speech_end": 20.98,
+  "lufs": -16.86,
+  "true_peak": -2.39,
+  "size": 3522315,
+  "video_seconds": 21.5,
+  "placed": [
+   {
+    "n": 1,
+    "at": 0.15,
+    "dur": 2.47
+   },
+   {
+    "n": 2,
+    "at": 3.5,
+    "dur": 1.51
+   },
+   {
+    "n": 3,
+    "at": 5.35,
+    "dur": 1.71
+   },
+   {
+    "n": 4,
+    "at": 8.15,
+    "dur": 2.05
+   },
+   {
+    "n": 5,
+    "at": 11.15,
+    "dur": 2.75
+   },
+   {
+    "n": 6,
+    "at": 15.65,
+    "dur": 2.39
+   },
+   {
+    "n": 7,
+    "at": 18.55,
+    "dur": 2.43
+   }
+  ],
+  "qa": {
+   "ok": true,
+   "low": []
+  }
+ },
+ "r2-missed-call.md": {
+  "lines": 7,
+  "overflows": [],
+  "speech_end": 20.98,
+  "lufs": -16.95,
+  "true_peak": -2.63,
+  "size": 3094462,
+  "video_seconds": 21.5,
+  "placed": [
+   {
+    "n": 1,
+    "at": 0.15,
+    "dur": 1.32
+   },
+   {
+    "n": 2,
+    "at": 3.5,
+    "dur": 1.81
+   },
+   {
+    "n": 3,
+    "at": 6.05,
+    "dur": 2.35
+   },
+   {
+    "n": 4,
+    "at": 8.95,
+    "dur": 1.54
+   },
+   {
+    "n": 5,
+    "at": 10.95,
+    "dur": 2.62
+   },
+   {
+    "n": 6,
+    "at": 15.65,
+    "dur": 2.67
+   },
+   {
+    "n": 7,
+    "at": 18.55,
+    "dur": 2.43
+   }
+  ],
+  "qa": {
+   "ok": true,
+   "low": []
+  }
+ },
+ "r3-mark-paid.md": {
+  "lines": 7,
+  "overflows": [],
+  "speech_end": 20.98,
+  "lufs": -17.27,
+  "true_peak": -2.56,
+  "size": 3445352,
+  "video_seconds": 21.5,
+  "placed": [
+   {
+    "n": 1,
+    "at": 0.15,
+    "dur": 0.87
+   },
+   {
+    "n": 2,
+    "at": 3.15,
+    "dur": 2.45
+   },
+   {
+    "n": 3,
+    "at": 5.8,
+    "dur": 2.11
+   },
+   {
+    "n": 4,
+    "at": 8.55,
+    "dur": 2.2
+   },
+   {
+    "n": 5,
+    "at": 11.05,
+    "dur": 1.86
+   },
+   {
+    "n": 6,
+    "at": 15.65,
+    "dur": 1.6
+   },
+   {
+    "n": 7,
+    "at": 18.55,
+    "dur": 2.43
+   }
+  ],
+  "qa": {
+   "ok": true,
+   "low": []
+  }
+ },
+ "r4-request-to-route.md": {
+  "lines": 7,
+  "overflows": [],
+  "speech_end": 20.98,
+  "lufs": -16.77,
+  "true_peak": -2.58,
+  "size": 3295062,
+  "video_seconds": 21.5,
+  "placed": [
+   {
+    "n": 1,
+    "at": 0.15,
+    "dur": 2.6
+   },
+   {
+    "n": 2,
+    "at": 3.5,
+    "dur": 2.5
+   },
+   {
+    "n": 3,
+    "at": 6.25,
+    "dur": 2.79
+   },
+   {
+    "n": 4,
+    "at": 10.05,
+    "dur": 2.37
+   },
+   {
+    "n": 5,
+    "at": 12.75,
+    "dur": 2.35
+   },
+   {
+    "n": 6,
+    "at": 15.65,
+    "dur": 2.03
+   },
+   {
+    "n": 7,
+    "at": 18.55,
+    "dur": 2.43
+   }
+  ],
+  "qa": {
+   "ok": true,
+   "low": []
+  }
+ },
+ "ops-ad.md": {
+  "lines": 6,
+  "overflows": [],
+  "speech_end": 22.75,
+  "lufs": -16.98,
+  "true_peak": -2.61,
+  "size": 3888485,
+  "video_seconds": 25.05,
+  "placed": [
+   {
+    "n": 1,
+    "at": 0.15,
+    "dur": 2.13
+   },
+   {
+    "n": 2,
+    "at": 3.15,
+    "dur": 1.75
+   },
+   {
+    "n": 3,
+    "at": 6.15,
+    "dur": 4.67
+   },
+   {
+    "n": 4,
+    "at": 11.15,
+    "dur": 1.71
+   },
+   {
+    "n": 5,
+    "at": 17.15,
+    "dur": 2.77
+   },
+   {
+    "n": 6,
+    "at": 20.15,
+    "dur": 2.6
+   }
+  ],
+  "qa": {
+   "ok": true,
+   "low": []
+  }
+ }
+}

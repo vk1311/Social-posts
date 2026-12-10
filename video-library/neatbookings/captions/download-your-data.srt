@@ -1,0 +1,18 @@
+1
+00:00:00,950 --> 00:00:03,430
+Open Settings and scroll to Your data.
+
+2
+00:00:04,750 --> 00:00:07,980
+Download my data gets everything in one
+file.
+
+3
+00:00:08,950 --> 00:00:11,840
+Bookings, meeting types, hours and
+answers.
+
+4
+00:00:11,840 --> 00:00:15,300
+Need just bookings? Bookings has Download
+CSV.

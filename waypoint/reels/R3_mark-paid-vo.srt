@@ -1,0 +1,27 @@
+1
+00:00:00,150 --> 00:00:01,220
+Mark it paid.
+
+2
+00:00:03,150 --> 00:00:05,800
+The e-Transfer's in. Open the invoice.
+
+3
+00:00:05,800 --> 00:00:08,110
+Tap Mark paid. Pick how they paid.
+
+4
+00:00:08,550 --> 00:00:10,950
+The receipt builds itself, and sends.
+
+5
+00:00:11,050 --> 00:00:13,110
+They have proof. You have the date.
+
+6
+00:00:15,650 --> 00:00:17,450
+No second email to write.
+
+7
+00:00:18,550 --> 00:00:21,180
+Waypoint. Workflows, built to order.

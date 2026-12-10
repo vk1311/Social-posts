@@ -1,0 +1,21 @@
+1
+00:00:00,150 --> 00:00:02,510
+Offer a few lengths on one meeting type.
+
+2
+00:00:02,950 --> 00:00:04,840
+Guests choose under How long?
+
+3
+00:00:06,350 --> 00:00:08,900
+Free times update for the length they
+pick.
+
+4
+00:00:10,550 --> 00:00:12,270
+Then they book as usual.
+
+5
+00:00:16,900 --> 00:00:21,320
+Your time deserves better than a free
+trial. neatbookings.com.

@@ -1,0 +1,29 @@
+1
+00:00:00,150 --> 00:00:03,510
+Your brand on Staffkin, and how its legal
+rules work.
+
+2
+00:00:04,150 --> 00:00:13,120
+Your logo and colours go on every form, report and careers page. Add your
+logo, pick your main colour, and add your address line, then save.
+
+3
+00:00:26,150 --> 00:00:33,580
+You'll see UNVERIFIED in red around Staffkin. It means a legal
+number hasn't been confirmed by your company yet.
+
+4
+00:00:33,580 --> 00:00:47,370
+Every legal number Staffkin uses comes from this page. UNVERIFIED means no one at your company has checked it yet.
+Each rule links to the official source, with a note on what to check, and shows the value Staffkin uses.
+
+5
+00:00:51,150 --> 00:01:00,080
+If it's right for you, mark it verified. If it's different, edit the value.
+If the law changes, add a new period so your history stays right.
+
+6
+00:01:02,150 --> 00:01:06,570
+Look professional, and stay on the right
+side of the law. staffkin.com.

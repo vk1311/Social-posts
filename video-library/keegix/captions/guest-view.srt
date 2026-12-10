@@ -1,0 +1,21 @@
+1
+00:00:00,150 --> 00:00:03,210
+Guests open your link or scan the sign. No
+app.
+
+2
+00:00:03,350 --> 00:00:05,280
+The menu jumps to any section.
+
+3
+00:00:07,150 --> 00:00:09,420
+Wi-Fi is easy to copy or join.
+
+4
+00:00:11,150 --> 00:00:13,250
+Phone numbers and links can be tapped.
+
+5
+00:00:15,150 --> 00:00:18,420
+Every guest gets the same answers, without
+texting you.

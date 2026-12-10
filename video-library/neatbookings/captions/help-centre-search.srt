@@ -1,0 +1,22 @@
+1
+00:00:00,150 --> 00:00:03,060
+Open the Help Centre from the menu or the
+footer.
+
+2
+00:00:03,950 --> 00:00:06,300
+Type what you need, like “reminders”.
+
+3
+00:00:08,750 --> 00:00:10,490
+Pick the answer that fits.
+
+4
+00:00:12,550 --> 00:00:15,400
+Short steps, with the exact buttons to
+press.
+
+5
+00:00:15,750 --> 00:00:18,720
+Still stuck? Tell us if it helped, or
+write to us.

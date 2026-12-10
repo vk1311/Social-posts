@@ -1,0 +1,30 @@
+1
+00:00:01,150 --> 00:00:02,740
+Open a meeting type.
+
+2
+00:00:04,350 --> 00:00:07,020
+Free time before keeps you from rushing
+in.
+
+3
+00:00:07,550 --> 00:00:10,670
+Free time after leaves room for notes or
+travel.
+
+4
+00:00:10,670 --> 00:00:12,940
+Choose how often start times appear.
+
+5
+00:00:13,750 --> 00:00:16,530
+Minimum notice stops last-minute bookings.
+
+6
+00:00:16,750 --> 00:00:20,490
+Tap ? for a quick reminder of what each
+one does.
+
+7
+00:00:20,750 --> 00:00:22,140
+Save changes.

@@ -1,0 +1,20 @@
+1
+00:00:00,950 --> 00:00:03,920
+Open Developers and find API keys.
+
+2
+00:00:04,950 --> 00:00:07,030
+Give it a name and press Make a key.
+
+3
+00:00:08,350 --> 00:00:10,680
+Copy it now. We only show it once.
+
+4
+00:00:12,750 --> 00:00:15,080
+Revoke switches a key off straight away.
+
+5
+00:00:16,550 --> 00:00:19,200
+The developer docs list everything it can
+do.

@@ -1,0 +1,34 @@
+1
+00:00:01,150 --> 00:00:02,610
+A day at a salon.
+
+2
+00:00:05,750 --> 00:00:08,040
+Morning: the day is already planned.
+
+3
+00:00:08,350 --> 00:00:11,620
+Clients book from your link or the QR code
+on the mirror.
+
+4
+00:00:13,750 --> 00:00:15,740
+Name and email, and they're in.
+
+5
+00:00:19,150 --> 00:00:22,270
+It's on the shared calendar, with each
+stylist's chair.
+
+6
+00:00:23,550 --> 00:00:26,800
+Reminders go out on their own. Fewer empty
+chairs.
+
+7
+00:00:27,350 --> 00:00:30,020
+Someone didn't show? Mark it and move on.
+
+8
+00:00:31,150 --> 00:00:32,930
+Evenings are yours again.

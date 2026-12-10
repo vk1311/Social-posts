@@ -1,0 +1,33 @@
+1
+00:00:00,950 --> 00:00:03,730
+Open a meeting type and find Who takes it.
+
+2
+00:00:03,750 --> 00:00:06,400
+Pick Share it: whoever is free and least
+busy.
+
+3
+00:00:07,150 --> 00:00:09,570
+Tick the teammates who take these
+meetings.
+
+4
+00:00:10,750 --> 00:00:12,510
+Open Fine-tune sharing.
+
+5
+00:00:13,750 --> 00:00:15,360
+Choose who goes next.
+
+6
+00:00:16,750 --> 00:00:18,640
+High priority goes first.
+
+7
+00:00:19,950 --> 00:00:22,450
+A share of 2 takes about twice as many.
+
+8
+00:00:23,150 --> 00:00:24,540
+Save changes.

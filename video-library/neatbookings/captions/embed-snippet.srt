@@ -1,0 +1,25 @@
+1
+00:00:01,150 --> 00:00:02,860
+Open Add to your website.
+
+2
+00:00:04,350 --> 00:00:06,920
+Pick your whole page or one meeting type.
+
+3
+00:00:07,550 --> 00:00:11,120
+Pick a style: on the page, a floating
+button or a pop-up.
+
+4
+00:00:11,120 --> 00:00:13,030
+Set the button text and colour.
+
+5
+00:00:13,950 --> 00:00:15,560
+Press Try it to see it.
+
+6
+00:00:18,150 --> 00:00:20,970
+Press Copy code, and paste it into your
+site.

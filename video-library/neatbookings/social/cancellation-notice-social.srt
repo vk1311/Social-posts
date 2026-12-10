@@ -1,0 +1,30 @@
+1
+00:00:00,150 --> 00:00:01,790
+Open a meeting type.
+
+2
+00:00:03,550 --> 00:00:05,930
+Find Changes and cancellations.
+
+3
+00:00:06,150 --> 00:00:09,560
+Choose how late guests can cancel or move
+on their own.
+
+4
+00:00:10,150 --> 00:00:11,590
+Save changes.
+
+5
+00:00:13,550 --> 00:00:16,870
+After that, the guest's page asks them to
+contact you.
+
+6
+00:00:16,820 --> 00:00:19,570
+You can still cancel or move it any time.
+
+7
+00:00:22,100 --> 00:00:26,520
+Your time deserves better than a free
+trial. neatbookings.com.

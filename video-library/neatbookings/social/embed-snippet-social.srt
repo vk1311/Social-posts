@@ -1,0 +1,30 @@
+1
+00:00:00,150 --> 00:00:01,910
+Open Add to your website.
+
+2
+00:00:03,350 --> 00:00:05,970
+Pick your whole page or one meeting type.
+
+3
+00:00:06,550 --> 00:00:10,170
+Pick a style: on the page, a floating
+button or a pop-up.
+
+4
+00:00:10,120 --> 00:00:12,080
+Set the button text and colour.
+
+5
+00:00:12,950 --> 00:00:14,610
+Press Try it to see it.
+
+6
+00:00:17,150 --> 00:00:20,020
+Press Copy code, and paste it into your
+site.
+
+7
+00:00:22,500 --> 00:00:26,920
+Your time deserves better than a free
+trial. neatbookings.com.

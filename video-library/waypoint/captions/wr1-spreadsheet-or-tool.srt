@@ -1,0 +1,17 @@
+1
+00:00:00,150 --> 00:00:02,850
+A spreadsheet, or a tool built for your
+shop?
+
+2
+00:00:03,150 --> 00:00:05,630
+The spreadsheet is free, and already open.
+
+3
+00:00:06,150 --> 00:00:09,140
+Built for your shop, the quote becomes the
+invoice.
+
+4
+00:00:09,150 --> 00:00:11,610
+Waypoint builds it around how you work.

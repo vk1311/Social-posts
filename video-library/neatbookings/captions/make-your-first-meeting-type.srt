@@ -1,0 +1,36 @@
+1
+00:00:01,150 --> 00:00:02,720
+Open Meeting types.
+
+2
+00:00:04,150 --> 00:00:05,720
+Press New meeting type.
+
+3
+00:00:06,750 --> 00:00:09,470
+Give it a name. The link fills itself in.
+
+4
+00:00:09,470 --> 00:00:10,670
+Pick the length.
+
+5
+00:00:11,750 --> 00:00:13,660
+Tell people what to expect.
+
+6
+00:00:14,750 --> 00:00:16,270
+Choose where it happens.
+
+7
+00:00:17,350 --> 00:00:19,920
+Create it. It's on your booking page now.
+
+8
+00:00:20,750 --> 00:00:22,980
+Duplicate copies one in a second.
+
+9
+00:00:24,550 --> 00:00:27,220
+Drag the handle to change the order guests
+see.

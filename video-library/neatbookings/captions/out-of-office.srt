@@ -1,0 +1,24 @@
+1
+00:00:01,150 --> 00:00:03,270
+Open Hours and find Time off.
+
+2
+00:00:05,150 --> 00:00:07,270
+Set your first and last day away.
+
+3
+00:00:08,350 --> 00:00:09,980
+Leave a note for guests.
+
+4
+00:00:12,150 --> 00:00:14,680
+On a team, send guests to someone else.
+
+5
+00:00:15,150 --> 00:00:16,630
+Press Add time off.
+
+6
+00:00:20,150 --> 00:00:22,700
+Guests see your note and who to book
+instead.

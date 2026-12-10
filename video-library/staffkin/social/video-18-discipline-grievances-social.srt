@@ -1,0 +1,9 @@
+1
+00:00:00,150 --> 00:00:08,950
+Only owners and HR can see the discipline log, and every time it's
+opened, that's recorded. Pick the employee and see what's active.
+
+2
+00:00:10,500 --> 00:00:14,470
+Fair, written down, easy to find.
+staffkin.com.
