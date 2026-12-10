@@ -1,0 +1,20 @@
+1
+00:00:00,150 --> 00:00:02,790
+This is your guest link. It never changes.
+
+2
+00:00:04,350 --> 00:00:05,650
+Click Copy link.
+
+3
+00:00:08,150 --> 00:00:10,280
+Paste it into your booking messages.
+
+4
+00:00:11,150 --> 00:00:14,110
+Open guest view shows the page as guests
+see it.
+
+5
+00:00:17,500 --> 00:00:19,340
+Put it in your Keegix guide.

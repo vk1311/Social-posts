@@ -1,0 +1,17 @@
+1
+00:00:00,150 --> 00:00:03,050
+At the bottom of the editor: Delete this
+property.
+
+2
+00:00:04,150 --> 00:00:07,430
+It removes the link, every section and
+every photo.
+
+3
+00:00:07,750 --> 00:00:09,900
+Click Delete property, and confirm.
+
+4
+00:00:15,300 --> 00:00:17,140
+Put it in your Keegix guide.

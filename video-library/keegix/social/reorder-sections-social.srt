@@ -1,0 +1,21 @@
+1
+00:00:00,150 --> 00:00:03,020
+Each section has arrows to move it up or
+down.
+
+2
+00:00:03,750 --> 00:00:08,160
+Move the checkout list up, so guests find
+it fast on their last morning.
+
+3
+00:00:10,550 --> 00:00:12,170
+Click Save changes.
+
+4
+00:00:15,750 --> 00:00:17,830
+Guests see the sections in this order.
+
+5
+00:00:22,700 --> 00:00:24,540
+Put it in your Keegix guide.

@@ -1,0 +1,19 @@
+1
+00:00:00,150 --> 00:00:02,340
+Under Colours, pick an accent colour,
+
+2
+00:00:03,950 --> 00:00:05,440
+and a background colour.
+
+3
+00:00:07,550 --> 00:00:09,170
+Click Save changes.
+
+4
+00:00:12,950 --> 00:00:15,210
+Your guest page now matches your place.
+
+5
+00:00:18,100 --> 00:00:19,940
+Put it in your Keegix guide.

@@ -1,0 +1,21 @@
+1
+00:00:00,150 --> 00:00:03,490
+Each section has a box. Type what guests
+need to know.
+
+2
+00:00:05,150 --> 00:00:08,170
+Not using one? Untick Show this section to
+guests.
+
+3
+00:00:09,150 --> 00:00:11,020
+Hidden sections stay saved.
+
+4
+00:00:11,950 --> 00:00:13,570
+Click Save changes.
+
+5
+00:00:17,500 --> 00:00:19,340
+Put it in your Keegix guide.

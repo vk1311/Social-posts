@@ -1,0 +1,22 @@
+1
+00:00:00,150 --> 00:00:03,770
+Lots of properties? Find Manage many
+properties at once.
+
+2
+00:00:04,350 --> 00:00:07,160
+Start from the template: one row per
+property.
+
+3
+00:00:08,350 --> 00:00:10,540
+Choose your filled-in CSV file.
+
+4
+00:00:12,350 --> 00:00:14,820
+Click Check the file. Nothing is saved
+yet.
+
+5
+00:00:18,300 --> 00:00:20,140
+Put it in your Keegix guide.

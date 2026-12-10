@@ -1,0 +1,16 @@
+1
+00:00:00,150 --> 00:00:02,000
+Click Download QR sign.
+
+2
+00:00:03,950 --> 00:00:05,930
+Print it for the door or the fridge.
+
+3
+00:00:07,750 --> 00:00:10,970
+Want it as a picture? Use Download QR
+image.
+
+4
+00:00:14,700 --> 00:00:16,540
+Put it in your Keegix guide.

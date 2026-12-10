@@ -1,0 +1,24 @@
+1
+00:00:00,150 --> 00:00:02,530
+Under API keys, give the key a name.
+
+2
+00:00:04,150 --> 00:00:05,490
+Click Create key.
+
+3
+00:00:08,150 --> 00:00:10,340
+Copy it now. It's shown only once.
+
+4
+00:00:12,550 --> 00:00:13,910
+Click I've saved it.
+
+5
+00:00:16,350 --> 00:00:19,330
+Your keys are listed here. Revoke one any
+time.
+
+6
+00:00:22,500 --> 00:00:24,340
+Put it in your Keegix guide.
