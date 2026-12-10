@@ -1,0 +1,26 @@
+1
+00:00:00,150 --> 00:00:02,920
+Open the meeting type everyone should
+offer.
+
+2
+00:00:02,950 --> 00:00:05,530
+Under Who takes it, pick Team template.
+
+3
+00:00:06,350 --> 00:00:08,690
+Tick the teammates who should get a copy.
+
+4
+00:00:09,550 --> 00:00:12,720
+Save changes. Every copy updates with it.
+
+5
+00:00:13,750 --> 00:00:16,430
+Each teammate now offers it on their own
+page.
+
+6
+00:00:20,500 --> 00:00:24,920
+Your time deserves better than a free
+trial. neatbookings.com.

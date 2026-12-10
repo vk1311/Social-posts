@@ -1,0 +1,26 @@
+1
+00:00:00,150 --> 00:00:03,640
+Pick a period. Each number compares with
+the one before.
+
+2
+00:00:03,750 --> 00:00:06,220
+On a team, see everyone or just you.
+
+3
+00:00:07,150 --> 00:00:09,260
+See your busiest days and times.
+
+4
+00:00:10,750 --> 00:00:12,540
+And what gets booked most.
+
+5
+00:00:14,350 --> 00:00:17,910
+For a spreadsheet, use Download CSV on
+Bookings.
+
+6
+00:00:20,700 --> 00:00:25,120
+Your time deserves better than a free
+trial. neatbookings.com.

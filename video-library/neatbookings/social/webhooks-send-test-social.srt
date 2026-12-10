@@ -1,0 +1,29 @@
+1
+00:00:00,150 --> 00:00:02,190
+Paste the address under Send to.
+
+2
+00:00:03,750 --> 00:00:06,690
+Pick Flat for Zapier, Make and
+spreadsheets.
+
+3
+00:00:06,950 --> 00:00:08,500
+Tick when it should fire.
+
+4
+00:00:10,150 --> 00:00:11,660
+Press Add webhook.
+
+5
+00:00:13,150 --> 00:00:15,320
+Open it and press Send a test.
+
+6
+00:00:17,150 --> 00:00:19,810
+Every request is signed with your secret.
+
+7
+00:00:22,700 --> 00:00:27,120
+Your time deserves better than a free
+trial. neatbookings.com.

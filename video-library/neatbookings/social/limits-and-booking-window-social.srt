@@ -1,0 +1,28 @@
+1
+00:00:00,150 --> 00:00:01,790
+Open a meeting type.
+
+2
+00:00:03,150 --> 00:00:06,170
+How far ahead: keep a rolling window open.
+
+3
+00:00:06,550 --> 00:00:09,060
+Or only take bookings between two dates.
+
+4
+00:00:09,750 --> 00:00:12,220
+Cap bookings per day, week or month.
+
+5
+00:00:12,950 --> 00:00:14,780
+Or cap the hours you're booked.
+
+6
+00:00:16,150 --> 00:00:18,790
+Save. Full days simply show no times.
+
+7
+00:00:21,100 --> 00:00:25,520
+Your time deserves better than a free
+trial. neatbookings.com.

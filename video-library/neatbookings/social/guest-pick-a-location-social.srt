@@ -1,0 +1,21 @@
+1
+00:00:00,150 --> 00:00:02,230
+Offer more than one place to meet.
+
+2
+00:00:02,950 --> 00:00:04,590
+Guests choose under Where?
+
+3
+00:00:06,150 --> 00:00:07,940
+Then pick a time and book.
+
+4
+00:00:10,550 --> 00:00:13,400
+The right details land in their
+confirmation.
+
+5
+00:00:16,900 --> 00:00:21,320
+Your time deserves better than a free
+trial. neatbookings.com.

@@ -1,0 +1,26 @@
+1
+00:00:00,150 --> 00:00:02,580
+Open Switch from Calendly in the menu.
+
+2
+00:00:03,550 --> 00:00:06,570
+In Calendly, make a personal access token.
+
+3
+00:00:06,550 --> 00:00:09,360
+Paste it here. We use it once and don't
+keep it.
+
+4
+00:00:09,950 --> 00:00:12,330
+Keep your Calendly name for your new link.
+
+5
+00:00:12,950 --> 00:00:16,210
+Press Bring everything across. Then swap
+your link.
+
+6
+00:00:18,900 --> 00:00:23,320
+Your time deserves better than a free
+trial. neatbookings.com.

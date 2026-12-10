@@ -1,0 +1,26 @@
+1
+00:00:00,150 --> 00:00:02,210
+Set your first and last day there.
+
+2
+00:00:03,550 --> 00:00:05,230
+Pick the timezone there.
+
+3
+00:00:06,750 --> 00:00:08,110
+Press Add trip.
+
+4
+00:00:09,950 --> 00:00:12,870
+Your 9 to 5 follows the clock where you
+are.
+
+5
+00:00:14,350 --> 00:00:17,050
+Guests still see times in their own
+timezone.
+
+6
+00:00:19,900 --> 00:00:24,320
+Your time deserves better than a free
+trial. neatbookings.com.

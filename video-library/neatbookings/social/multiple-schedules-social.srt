@@ -1,0 +1,31 @@
+1
+00:00:00,150 --> 00:00:03,020
+Open Hours and press + Another set of
+hours.
+
+2
+00:00:03,750 --> 00:00:06,220
+Name it, like Evenings, and press Add.
+
+3
+00:00:06,750 --> 00:00:09,500
+It starts as a copy. Change the times.
+
+4
+00:00:10,150 --> 00:00:11,490
+Save hours.
+
+5
+00:00:13,350 --> 00:00:16,070
+On a meeting type, pick it under Which
+hours.
+
+6
+00:00:17,550 --> 00:00:21,060
+Save changes. That type now books evenings
+only.
+
+7
+00:00:22,700 --> 00:00:27,120
+Your time deserves better than a free
+trial. neatbookings.com.

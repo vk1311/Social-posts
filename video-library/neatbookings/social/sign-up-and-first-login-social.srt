@@ -1,0 +1,32 @@
+1
+00:00:00,150 --> 00:00:02,810
+Press Start free on neatbookings.com.
+
+2
+00:00:02,760 --> 00:00:05,420
+Type your email. A password works too.
+
+3
+00:00:06,350 --> 00:00:07,790
+Create your account.
+
+4
+00:00:09,550 --> 00:00:12,130
+What kind of work do you do? Type a word.
+
+5
+00:00:12,080 --> 00:00:13,780
+Pick the closest match.
+
+6
+00:00:14,550 --> 00:00:16,980
+Pick the job that sounds most like you.
+
+7
+00:00:17,350 --> 00:00:19,430
+Your meeting types are made for you.
+
+8
+00:00:22,900 --> 00:00:27,320
+Your time deserves better than a free
+trial. neatbookings.com.

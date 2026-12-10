@@ -1,0 +1,23 @@
+1
+00:00:00,150 --> 00:00:03,130
+Make it required if you need an answer,
+then save.
+
+2
+00:00:04,550 --> 00:00:06,440
+Guests answer it when they book.
+
+3
+00:00:13,550 --> 00:00:16,080
+They can bring others along with + Add a
+guest.
+
+4
+00:00:17,150 --> 00:00:19,940
+Answers show on the booking and in your
+email.
+
+5
+00:00:22,100 --> 00:00:26,520
+Your time deserves better than a free
+trial. neatbookings.com.

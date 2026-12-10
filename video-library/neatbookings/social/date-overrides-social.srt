@@ -1,0 +1,25 @@
+1
+00:00:00,150 --> 00:00:03,000
+Open Hours and find Days that are
+different.
+
+2
+00:00:04,550 --> 00:00:05,850
+Pick the date.
+
+3
+00:00:07,550 --> 00:00:09,810
+Off all day, or different hours.
+
+4
+00:00:12,150 --> 00:00:13,680
+Press Save this date.
+
+5
+00:00:15,550 --> 00:00:18,080
+That date wins over your usual hours.
+
+6
+00:00:21,700 --> 00:00:26,120
+Your time deserves better than a free
+trial. neatbookings.com.

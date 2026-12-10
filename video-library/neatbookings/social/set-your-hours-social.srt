@@ -1,0 +1,30 @@
+1
+00:00:00,150 --> 00:00:02,020
+Open Hours in the menu.
+
+2
+00:00:03,550 --> 00:00:04,990
+Check your timezone.
+
+3
+00:00:06,550 --> 00:00:08,210
+Tick the days you work.
+
+4
+00:00:09,950 --> 00:00:12,890
+Add a block to split a day, like a lunch
+break.
+
+5
+00:00:14,350 --> 00:00:16,630
+Copy Monday to the rest of the week.
+
+6
+00:00:17,550 --> 00:00:20,680
+Save. People can only book you inside
+these hours.
+
+7
+00:00:22,900 --> 00:00:27,320
+Your time deserves better than a free
+trial. neatbookings.com.

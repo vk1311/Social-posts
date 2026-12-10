@@ -1,0 +1,26 @@
+1
+00:00:00,150 --> 00:00:01,490
+Open Settings.
+
+2
+00:00:03,150 --> 00:00:04,770
+Type the link you'd like.
+
+3
+00:00:07,550 --> 00:00:08,610
+Save.
+
+4
+00:00:11,150 --> 00:00:14,560
+Your old link keeps working and sends
+people to the new one.
+
+5
+00:00:14,750 --> 00:00:17,280
+Share the new link from the top of any
+page.
+
+6
+00:00:20,300 --> 00:00:24,720
+Your time deserves better than a free
+trial. neatbookings.com.

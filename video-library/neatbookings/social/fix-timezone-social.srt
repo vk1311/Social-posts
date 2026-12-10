@@ -1,0 +1,25 @@
+1
+00:00:00,150 --> 00:00:02,150
+Times are shown in your timezone.
+
+2
+00:00:03,550 --> 00:00:05,060
+Check it under Hours.
+
+3
+00:00:08,350 --> 00:00:10,010
+Pick the right one and save.
+
+4
+00:00:12,150 --> 00:00:14,810
+Away for a while? Add a trip instead.
+
+5
+00:00:16,150 --> 00:00:19,000
+Guests always see times in their own
+timezone.
+
+6
+00:00:21,300 --> 00:00:25,720
+Your time deserves better than a free
+trial. neatbookings.com.

@@ -1,0 +1,26 @@
+1
+00:00:00,150 --> 00:00:03,000
+Every email has a Change or cancel button.
+
+2
+00:00:02,950 --> 00:00:05,140
+To move it, press Change the time.
+
+3
+00:00:06,150 --> 00:00:08,380
+Pick a new time and press Move here.
+
+4
+00:00:09,950 --> 00:00:13,100
+To cancel, open the same link and press
+Cancel.
+
+5
+00:00:13,150 --> 00:00:17,010
+Add a reason if they like. The time frees
+up for someone else.
+
+6
+00:00:20,100 --> 00:00:24,520
+Your time deserves better than a free
+trial. neatbookings.com.

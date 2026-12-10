@@ -1,0 +1,27 @@
+1
+00:00:00,150 --> 00:00:03,220
+Requests wait in Bookings, under
+Unconfirmed.
+
+2
+00:00:04,350 --> 00:00:06,350
+To say yes, press Accept.
+
+3
+00:00:07,350 --> 00:00:09,630
+To say no, open the request.
+
+4
+00:00:11,550 --> 00:00:14,380
+Add a reason if you like, then press
+Decline.
+
+5
+00:00:15,750 --> 00:00:19,410
+Declined: the time is freed and the guest
+is told why.
+
+6
+00:00:20,900 --> 00:00:25,320
+Your time deserves better than a free
+trial. neatbookings.com.

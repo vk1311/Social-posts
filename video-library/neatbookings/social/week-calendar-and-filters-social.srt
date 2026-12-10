@@ -1,0 +1,28 @@
+1
+00:00:00,150 --> 00:00:02,490
+Each meeting type has its own colour.
+
+2
+00:00:03,550 --> 00:00:05,510
+Use the arrows to move a week.
+
+3
+00:00:06,750 --> 00:00:08,320
+Today brings you back.
+
+4
+00:00:09,950 --> 00:00:12,270
+On a team, see everyone at once.
+
+5
+00:00:13,550 --> 00:00:15,440
+Or just one teammate's week.
+
+6
+00:00:16,950 --> 00:00:18,760
+Click a booking to open it.
+
+7
+00:00:22,900 --> 00:00:27,320
+Your time deserves better than a free
+trial. neatbookings.com.

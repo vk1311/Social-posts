@@ -1,0 +1,21 @@
+1
+00:00:00,150 --> 00:00:02,900
+Repeat bookings let regulars book ahead.
+
+2
+00:00:02,950 --> 00:00:04,630
+They pick the first time.
+
+3
+00:00:06,750 --> 00:00:09,150
+Then choose how many weekly sessions.
+
+4
+00:00:10,950 --> 00:00:13,480
+Every session is checked and booked
+together.
+
+5
+00:00:15,900 --> 00:00:20,320
+Your time deserves better than a free
+trial. neatbookings.com.

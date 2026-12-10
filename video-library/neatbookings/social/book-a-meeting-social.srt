@@ -1,0 +1,27 @@
+1
+00:00:00,150 --> 00:00:02,900
+Guests open your link and pick a meeting
+type.
+
+2
+00:00:02,950 --> 00:00:05,670
+Then a day and a time, in their own
+timezone.
+
+3
+00:00:07,150 --> 00:00:09,090
+They add their name and email.
+
+4
+00:00:09,950 --> 00:00:11,650
+Press Book it. That's all.
+
+5
+00:00:13,550 --> 00:00:17,260
+A confirmation and calendar invite go to
+their inbox.
+
+6
+00:00:19,700 --> 00:00:24,120
+Your time deserves better than a free
+trial. neatbookings.com.

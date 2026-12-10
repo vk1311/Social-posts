@@ -1,0 +1,21 @@
+1
+00:00:00,150 --> 00:00:01,680
+Then share one link.
+
+2
+00:00:04,550 --> 00:00:07,230
+Guests pick a time, in their own timezone.
+
+3
+00:00:10,150 --> 00:00:12,600
+A name and an email, and they're booked.
+
+4
+00:00:15,950 --> 00:00:19,190
+It lands in your calendar, with a reminder
+on the way.
+
+5
+00:00:22,300 --> 00:00:26,720
+Your time deserves better than a free
+trial. neatbookings.com.
