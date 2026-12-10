@@ -4,7 +4,7 @@
 
 - File: `first-property-social.mp4` (1080 × 1920, 20.8 s, 0.7 MB, -16.5 LUFS)
 - From: `first-property` (public/videos/first-property.mp4), 00:00–00:16, then the end card
-- Voice: Kokoro v1.0 am_puck, speed 1.0 (Keegix voice: friendly and calm, different from the other brands; says "Keegicks") (AI). "AI voice" label on screen.
+- Voice: Kokoro v1.0 am_puck, speed 1.0 (Keegix voice: friendly and calm, different from the other brands; says "Keegicks") (AI).
 - Music: original synthesized pad, made with ffmpeg for this library (no licence needed), ducked under the voice
 - Captions: burnt in; `first-property-social.srt` for platforms that take a file
 

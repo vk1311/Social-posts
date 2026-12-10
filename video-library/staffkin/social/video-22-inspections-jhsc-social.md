@@ -4,7 +4,7 @@
 
 - File: `video-22-inspections-jhsc-social.mp4` (1080 × 1920, 23.8 s, 1.0 MB, -17.0 LUFS)
 - From: `video-22-inspections-jhsc` (deliverables/video-22-inspections-jhsc.mp4), 00:12–00:31, then the end card
-- Voice: Kokoro v1.0 af_heart, speed 0.95 (AI). "AI voice" label on screen.
+- Voice: Kokoro v1.0 af_heart, speed 0.95 (AI).
 - Music: original synthesized pad, made with ffmpeg for this library (no licence needed), ducked under the voice
 - Captions: burnt in; `video-22-inspections-jhsc-social.srt` for platforms that take a file
 

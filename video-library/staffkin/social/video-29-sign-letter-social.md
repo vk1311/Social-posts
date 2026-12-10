@@ -4,7 +4,7 @@
 
 - File: `video-29-sign-letter-social.mp4` (1080 × 1920, 24.9 s, 0.9 MB, -17.0 LUFS)
 - From: `video-29-sign-letter` (deliverables/video-29-sign-letter.mp4), 00:54–01:13, then the end card
-- Voice: Kokoro v1.0 af_heart, speed 0.95 (AI). "AI voice" label on screen.
+- Voice: Kokoro v1.0 af_heart, speed 0.95 (AI).
 - Music: original synthesized pad, made with ffmpeg for this library (no licence needed), ducked under the voice
 - Captions: burnt in; `video-29-sign-letter-social.srt` for platforms that take a file
 

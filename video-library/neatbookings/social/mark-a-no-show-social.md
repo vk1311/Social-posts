@@ -4,7 +4,7 @@
 
 - File: `mark-a-no-show-social.mp4` (1080 × 1920, 25.7 s, 0.8 MB, -17.0 LUFS)
 - From: `mark-a-no-show` (public/help/videos/mark-a-no-show.mp4), 00:00–00:21, then the end card
-- Voice: Kokoro v1.0 af_heart, speed 0.95 (same setting as Staffkin; see ../VOICE.md) (AI). "AI voice" label on screen.
+- Voice: Kokoro v1.0 af_heart, speed 0.95 (same setting as Staffkin; see ../VOICE.md) (AI).
 - Music: original synthesized pad, made with ffmpeg for this library (no licence needed), ducked under the voice
 - Captions: burnt in; `mark-a-no-show-social.srt` for platforms that take a file
 

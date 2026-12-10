@@ -4,7 +4,7 @@
 
 - File: `reorder-sections-social.mp4` (1080 × 1920, 26.2 s, 0.8 MB, -16.6 LUFS)
 - From: `reorder-sections` (public/videos/reorder-sections.mp4), 00:00–00:22, then the end card
-- Voice: Kokoro v1.0 am_puck, speed 1.0 (Keegix voice: friendly and calm, different from the other brands; says "Keegicks") (AI). "AI voice" label on screen.
+- Voice: Kokoro v1.0 am_puck, speed 1.0 (Keegix voice: friendly and calm, different from the other brands; says "Keegicks") (AI).
 - Music: original synthesized pad, made with ffmpeg for this library (no licence needed), ducked under the voice
 - Captions: burnt in; `reorder-sections-social.srt` for platforms that take a file
 

@@ -4,7 +4,7 @@
 
 - File: `team-calendar-social.mp4` (1080 × 1920, 25.3 s, 0.8 MB, -17.4 LUFS)
 - From: `team-calendar` (public/help/videos/team-calendar.mp4), 00:00–00:20, then the end card
-- Voice: Kokoro v1.0 af_heart, speed 0.95 (same setting as Staffkin; see ../VOICE.md) (AI). "AI voice" label on screen.
+- Voice: Kokoro v1.0 af_heart, speed 0.95 (same setting as Staffkin; see ../VOICE.md) (AI).
 - Music: original synthesized pad, made with ffmpeg for this library (no licence needed), ducked under the voice
 - Captions: burnt in; `team-calendar-social.srt` for platforms that take a file
 

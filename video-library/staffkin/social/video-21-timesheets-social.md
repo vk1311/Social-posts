@@ -4,7 +4,7 @@
 
 - File: `video-21-timesheets-social.mp4` (1080 × 1920, 23.3 s, 1.0 MB, -17.0 LUFS)
 - From: `video-21-timesheets` (deliverables/video-21-timesheets.mp4), 00:40–00:58, then the end card
-- Voice: Kokoro v1.0 af_heart, speed 0.95 (AI). "AI voice" label on screen.
+- Voice: Kokoro v1.0 af_heart, speed 0.95 (AI).
 - Music: original synthesized pad, made with ffmpeg for this library (no licence needed), ducked under the voice
 - Captions: burnt in; `video-21-timesheets-social.srt` for platforms that take a file
 

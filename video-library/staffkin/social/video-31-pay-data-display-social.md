@@ -4,7 +4,7 @@
 
 - File: `video-31-pay-data-display-social.mp4` (1080 × 1920, 23.2 s, 0.8 MB, -17.2 LUFS)
 - From: `video-31-pay-data-display` (deliverables/video-31-pay-data-display.mp4), 00:44–01:03, then the end card
-- Voice: Kokoro v1.0 af_heart, speed 0.95 (AI). "AI voice" label on screen.
+- Voice: Kokoro v1.0 af_heart, speed 0.95 (AI).
 - Music: original synthesized pad, made with ffmpeg for this library (no licence needed), ducked under the voice
 - Captions: burnt in; `video-31-pay-data-display-social.srt` for platforms that take a file
 

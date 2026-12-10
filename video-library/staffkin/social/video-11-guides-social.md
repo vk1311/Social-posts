@@ -4,7 +4,7 @@
 
 - File: `video-11-guides-social.mp4` (1080 × 1920, 20.6 s, 0.7 MB, -16.7 LUFS)
 - From: `video-11-guides` (deliverables/video-11-guides.mp4), 00:56–01:12, then the end card
-- Voice: Kokoro v1.0 af_heart, speed 0.95 (AI). "AI voice" label on screen.
+- Voice: Kokoro v1.0 af_heart, speed 0.95 (AI).
 - Music: original synthesized pad, made with ffmpeg for this library (no licence needed), ducked under the voice
 - Captions: burnt in; `video-11-guides-social.srt` for platforms that take a file
 

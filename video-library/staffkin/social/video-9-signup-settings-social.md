@@ -4,7 +4,7 @@
 
 - File: `video-9-signup-settings-social.mp4` (1080 × 1920, 23.1 s, 0.8 MB, -17.1 LUFS)
 - From: `video-9-signup-settings` (deliverables/video-9-signup-settings.mp4), 00:52–01:10, then the end card
-- Voice: Kokoro v1.0 af_heart, speed 0.95 (AI). "AI voice" label on screen.
+- Voice: Kokoro v1.0 af_heart, speed 0.95 (AI).
 - Music: original synthesized pad, made with ffmpeg for this library (no licence needed), ducked under the voice
 - Captions: burnt in; `video-9-signup-settings-social.srt` for platforms that take a file
 

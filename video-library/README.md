@@ -20,7 +20,7 @@ The index of every video across the repos is **[VIDEO-LIBRARY.md](VIDEO-LIBRARY.
 | Waypoint | Kokoro v1.0 af_bella, 1.0 | Third person, because the voice isn't Vatsal |
 | Keegix | Kokoro v1.0 am_puck, 1.0 | Says "Keegicks" |
 
-Kokoro v1.0 (82M) is Apache 2.0. No voice is cloned from a real person. Every voiced file is marked AI: social drafts carry an "AI voice" label on screen, and each caption draft reminds you to turn on Meta's AI label when posting.
+Kokoro v1.0 (82M) is Apache 2.0. No voice is cloned from a real person. There is no "AI voice" label on the videos themselves (Dec 10, 2026: the AI voiceover is disclosed in each site's Privacy and Terms instead). Each caption draft still reminds you to turn on Meta's AI label when posting.
 
 ## Making a voiced copy
 
@@ -32,5 +32,5 @@ Run these from this folder. The text-to-speech runs in a private Kaggle notebook
 4. `python3 tools/build.py fit <scripts> --wav <wav dir> --root <repo>` checks every line fits its time.
 5. `python3 tools/build.py mix <scripts> --wav <wav dir> --root <repo> --captions <product>/captions --report <product>/build-report.json` writes `<video>-vo.mp4` (picture copied, not re-encoded), `.srt` and `.vtt`.
 6. `python3 tools/qa.py <product>/build-report.json <product>/scripts <repo> <scripts>` transcribes the result and checks each line was said.
-7. For social: `python3 tools/social.py <product> <product>/social/picks.json --wav <wav dir> --root <repo> --out <product>/social` makes the cut-downs. `python3 tools/ailabel.py <file>` adds the "AI voice" label to a voiced reel.
+7. For social: `python3 tools/social.py <product> <product>/social/picks.json --wav <wav dir> --root <repo> --out <product>/social` makes the cut-downs.
 8. `python3 tools/library.py` rewrites VIDEO-LIBRARY.md.

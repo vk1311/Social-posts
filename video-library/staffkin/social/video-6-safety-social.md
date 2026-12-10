@@ -4,7 +4,7 @@
 
 - File: `video-6-safety-social.mp4` (1080 × 1920, 19.2 s, 0.9 MB, -16.8 LUFS)
 - From: `video-6-safety` (deliverables/video-6-safety.mp4), 00:54–01:08, then the end card
-- Voice: Kokoro v1.0 af_heart, speed 0.95 (AI). "AI voice" label on screen.
+- Voice: Kokoro v1.0 af_heart, speed 0.95 (AI).
 - Music: original synthesized pad, made with ffmpeg for this library (no licence needed), ducked under the voice
 - Captions: burnt in; `video-6-safety-social.srt` for platforms that take a file
 

@@ -4,7 +4,7 @@
 
 - File: `video-28-schedule-clock-leave-social.mp4` (1080 × 1920, 22.9 s, 0.8 MB, -17.0 LUFS)
 - From: `video-28-schedule-clock-leave` (deliverables/video-28-schedule-clock-leave.mp4), 00:29–00:47, then the end card
-- Voice: Kokoro v1.0 af_heart, speed 0.95 (AI). "AI voice" label on screen.
+- Voice: Kokoro v1.0 af_heart, speed 0.95 (AI).
 - Music: original synthesized pad, made with ffmpeg for this library (no licence needed), ducked under the voice
 - Captions: burnt in; `video-28-schedule-clock-leave-social.srt` for platforms that take a file
 

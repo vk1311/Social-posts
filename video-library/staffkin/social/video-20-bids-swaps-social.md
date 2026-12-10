@@ -4,7 +4,7 @@
 
 - File: `video-20-bids-swaps-social.mp4` (1080 × 1920, 26.7 s, 1.1 MB, -17.2 LUFS)
 - From: `video-20-bids-swaps` (deliverables/video-20-bids-swaps.mp4), 00:32–00:54, then the end card
-- Voice: Kokoro v1.0 af_heart, speed 0.95 (AI). "AI voice" label on screen.
+- Voice: Kokoro v1.0 af_heart, speed 0.95 (AI).
 - Music: original synthesized pad, made with ffmpeg for this library (no licence needed), ducked under the voice
 - Captions: burnt in; `video-20-bids-swaps-social.srt` for platforms that take a file
 

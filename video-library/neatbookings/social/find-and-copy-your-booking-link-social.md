@@ -4,7 +4,7 @@
 
 - File: `find-and-copy-your-booking-link-social.mp4` (1080 × 1920, 23.1 s, 0.8 MB, -16.8 LUFS)
 - From: `find-and-copy-your-booking-link` (public/help/videos/find-and-copy-your-booking-link.mp4), 00:01–00:18, then the end card
-- Voice: Kokoro v1.0 af_heart, speed 0.95 (same setting as Staffkin; see ../VOICE.md) (AI). "AI voice" label on screen.
+- Voice: Kokoro v1.0 af_heart, speed 0.95 (same setting as Staffkin; see ../VOICE.md) (AI).
 - Music: original synthesized pad, made with ffmpeg for this library (no licence needed), ducked under the voice
 - Captions: burnt in; `find-and-copy-your-booking-link-social.srt` for platforms that take a file
 

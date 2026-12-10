@@ -5,7 +5,7 @@ usage: social.py <product> <picks.json> --wav DIR --root REPO --out DIR [slug ..
 
 picks.json: {"<script slug>": {"rows": [first, last], "headline": "...", "post": "...", "end": "row number or text"}}
 The clip runs from the first row's start to the last row's end, then the brand end card (about 4–5 s)
-with the tutorial's own end-card line, spoken. Burnt-in captions, a small "AI voice" label,
+with the tutorial's own end-card line, spoken. Burnt-in captions (no on-screen "AI voice" label; disclosed in Privacy and Terms),
 music: an original synthesized pad (no licence needed), ducked under the voice. About -16 LUFS.
 """
 import json, os, re, subprocess, sys, tempfile, html as H
@@ -68,8 +68,6 @@ def page(b, body, transparent=False):
 def base_card(b, headline):
     # top 220 px, bottom 420 px and right 120 px stay clear of added text (platform buttons sit there)
     return page(b, f"""
-<div style="position:absolute;left:64px;top:236px;font:600 26px '{b['body_font']}';color:{b['fg']};opacity:.85;
-  border:2px solid {b['accent']};border-radius:999px;padding:6px 16px">AI voice</div>
 <div style="position:absolute;left:64px;right:184px;top:320px;font:{b.get('head_weight', 700)} 70px/1.08 '{b['head_font']}';letter-spacing:-.5px">{H.escape(headline)}</div>
 <div style="position:absolute;left:30px;top:640px;width:1020px;height:583px;border-radius:28px;background:{b['frame']}"></div>""")
 
@@ -87,8 +85,7 @@ def end_card(b, big):
 <div style="margin-top:70px;background:{b['accent']};color:{b.get('button_fg', '#fff')};font:600 44px '{b['body_font']}';padding:24px 56px;border-radius:999px">{b['button']}</div>
 <div style="font:600 46px '{b['body_font']}';margin-top:44px">{b['site']}</div>
 <div style="font:400 32px '{b['body_font']}';margin-top:22px;color:{b['soft']}">{b['small']}</div>
-</div>
-<div style="position:absolute;left:64px;top:236px;font:600 26px '{b['body_font']}';opacity:.85;border:2px solid {b['accent']};border-radius:999px;padding:6px 16px">AI voice</div>""")
+</div>""")
 
 
 def render(cards):
@@ -183,7 +180,7 @@ def make(product, slug, pick, wav, root, out_dir, scripts_dir):
 
 - File: `{os.path.basename(out)}` (1080 × 1920, {total:.1f} s, {os.path.getsize(out) / 1e6:.1f} MB, {float(fin['input_i']):.1f} LUFS)
 - From: `{slug}` ({meta.get('video')}), {build.fmt(t0, '.')[3:8]}–{build.fmt(t1, '.')[3:8]}, then the end card
-- Voice: {meta.get('voice')} (AI). "AI voice" label on screen.
+- Voice: {meta.get('voice')} (AI).
 - Music: original synthesized pad, made with ffmpeg for this library (no licence needed), ducked under the voice
 - Captions: burnt in; `{os.path.basename(out)[:-4]}.srt` for platforms that take a file
 

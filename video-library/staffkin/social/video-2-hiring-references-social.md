@@ -4,7 +4,7 @@
 
 - File: `video-2-hiring-references-social.mp4` (1080 × 1920, 24.4 s, 0.9 MB, -17.4 LUFS)
 - From: `video-2-hiring-references` (deliverables/video-2-hiring-references.mp4), 01:33–01:53, then the end card
-- Voice: Kokoro v1.0 af_heart, speed 0.95 (AI). "AI voice" label on screen.
+- Voice: Kokoro v1.0 af_heart, speed 0.95 (AI).
 - Music: original synthesized pad, made with ffmpeg for this library (no licence needed), ducked under the voice
 - Captions: burnt in; `video-2-hiring-references-social.srt` for platforms that take a file
 

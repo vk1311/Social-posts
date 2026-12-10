@@ -4,7 +4,7 @@
 
 - File: `round-robin-with-weighting-social.mp4` (1080 × 1920, 25.7 s, 1.0 MB, -16.9 LUFS)
 - From: `round-robin-with-weighting` (public/help/videos/round-robin-with-weighting.mp4), 00:07–00:27, then the end card
-- Voice: Kokoro v1.0 af_heart, speed 0.95 (same setting as Staffkin; see ../VOICE.md) (AI). "AI voice" label on screen.
+- Voice: Kokoro v1.0 af_heart, speed 0.95 (same setting as Staffkin; see ../VOICE.md) (AI).
 - Music: original synthesized pad, made with ffmpeg for this library (no licence needed), ducked under the voice
 - Captions: burnt in; `round-robin-with-weighting-social.srt` for platforms that take a file
 

@@ -4,7 +4,7 @@
 
 - File: `video-15-onboarding-social.mp4` (1080 × 1920, 20.4 s, 0.7 MB, -16.8 LUFS)
 - From: `video-15-onboarding` (deliverables/video-15-onboarding.mp4), 00:16–00:31, then the end card
-- Voice: Kokoro v1.0 af_heart, speed 0.95 (AI). "AI voice" label on screen.
+- Voice: Kokoro v1.0 af_heart, speed 0.95 (AI).
 - Music: original synthesized pad, made with ffmpeg for this library (no licence needed), ducked under the voice
 - Captions: burnt in; `video-15-onboarding-social.srt` for platforms that take a file
 

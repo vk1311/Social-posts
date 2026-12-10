@@ -4,7 +4,7 @@
 
 - File: `video-13-score-compare-social.mp4` (1080 × 1920, 23.4 s, 1.0 MB, -17.6 LUFS)
 - From: `video-13-score-compare` (deliverables/video-13-score-compare.mp4), 00:29–00:47, then the end card
-- Voice: Kokoro v1.0 af_heart, speed 0.95 (AI). "AI voice" label on screen.
+- Voice: Kokoro v1.0 af_heart, speed 0.95 (AI).
 - Music: original synthesized pad, made with ffmpeg for this library (no licence needed), ducked under the voice
 - Captions: burnt in; `video-13-score-compare-social.srt` for platforms that take a file
 
