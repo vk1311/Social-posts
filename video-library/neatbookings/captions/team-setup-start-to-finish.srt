@@ -1,0 +1,31 @@
+1
+00:00:00,950 --> 00:00:02,710
+Open Team & branding.
+
+2
+00:00:04,150 --> 00:00:06,250
+Invite each person by email.
+
+3
+00:00:09,750 --> 00:00:11,490
+Give each person a role.
+
+4
+00:00:13,550 --> 00:00:15,580
+Your team page lists everyone.
+
+5
+00:00:17,350 --> 00:00:19,560
+Add your name, colour and logo.
+
+6
+00:00:20,950 --> 00:00:23,300
+Share meetings fairly with round robin.
+
+7
+00:00:24,750 --> 00:00:26,190
+Pick who takes them.
+
+8
+00:00:28,750 --> 00:00:31,170
+Everyone's bookings, in one calendar.

@@ -1,0 +1,19 @@
+1
+00:00:00,950 --> 00:00:02,260
+Open Calendar.
+
+2
+00:00:04,550 --> 00:00:06,220
+Mine shows your own week.
+
+3
+00:00:07,950 --> 00:00:09,860
+Everyone shows the whole team.
+
+4
+00:00:11,950 --> 00:00:13,450
+Or pick one person.
+
+5
+00:00:16,150 --> 00:00:18,080
+Next week is one tap away.

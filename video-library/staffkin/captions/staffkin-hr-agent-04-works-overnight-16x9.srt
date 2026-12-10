@@ -1,0 +1,15 @@
+1
+00:00:00,150 --> 00:00:02,250
+6:00 pm You go home.
+
+2
+00:00:04,350 --> 00:00:06,150
+Your agent keeps working.
+
+3
+00:00:11,150 --> 00:00:13,930
+7:00 am Ready for your approval.
+
+4
+00:00:15,150 --> 00:00:17,420
+Book a demo at staffkin.com.

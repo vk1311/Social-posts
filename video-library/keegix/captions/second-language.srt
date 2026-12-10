@@ -1,0 +1,16 @@
+1
+00:00:00,150 --> 00:00:02,040
+This page has a French version.
+
+2
+00:00:04,750 --> 00:00:07,020
+Guests pick their language with one tap.
+
+3
+00:00:09,350 --> 00:00:10,530
+Tap Français.
+
+4
+00:00:13,750 --> 00:00:17,430
+Wi-Fi and photos stay the same. Only the
+words change.

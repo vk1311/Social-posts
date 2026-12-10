@@ -1,0 +1,21 @@
+1
+00:00:00,950 --> 00:00:03,750
+Every email has a Change or cancel button.
+
+2
+00:00:03,750 --> 00:00:05,890
+To move it, press Change the time.
+
+3
+00:00:06,950 --> 00:00:09,130
+Pick a new time and press Move here.
+
+4
+00:00:10,750 --> 00:00:13,850
+To cancel, open the same link and press
+Cancel.
+
+5
+00:00:13,950 --> 00:00:17,760
+Add a reason if they like. The time frees
+up for someone else.

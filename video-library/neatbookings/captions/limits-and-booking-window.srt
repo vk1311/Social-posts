@@ -1,0 +1,23 @@
+1
+00:00:00,950 --> 00:00:02,540
+Open a meeting type.
+
+2
+00:00:03,950 --> 00:00:06,920
+How far ahead: keep a rolling window open.
+
+3
+00:00:07,350 --> 00:00:09,810
+Or only take bookings between two dates.
+
+4
+00:00:10,550 --> 00:00:12,970
+Cap bookings per day, week or month.
+
+5
+00:00:13,750 --> 00:00:15,530
+Or cap the hours you're booked.
+
+6
+00:00:16,950 --> 00:00:19,540
+Save. Full days simply show no times.

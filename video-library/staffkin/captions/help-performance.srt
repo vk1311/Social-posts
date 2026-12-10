@@ -1,0 +1,28 @@
+1
+00:00:00,150 --> 00:00:03,570
+Here's a performance review in Staffkin,
+start to finish.
+
+2
+00:00:04,150 --> 00:00:12,710
+HR starts a review cycle once: a name, the period, and when
+self-reviews are due. Everyone gets a review, with the dates on it.
+
+3
+00:00:23,150 --> 00:00:32,120
+Dylan sees his review is due. He writes what went well, what was hard, and what
+he wants to work on, rates himself, and sends it to his manager.
+
+4
+00:00:46,150 --> 00:00:58,470
+Sarah opens Dylan's review from her team list. She adds strengths, areas to develop and a summary, and
+gives an overall rating. When it's ready she shares it with Dylan, and from then on it's locked.
+
+5
+00:01:17,150 --> 00:01:23,710
+Here's a finished one: both sides, the goals and the
+ratings, acknowledged by the employee and on file.
+
+6
+00:01:31,150 --> 00:01:34,590
+Reviews done. No chasing. staffkin.com.

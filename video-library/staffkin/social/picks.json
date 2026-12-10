@@ -1,0 +1,250 @@
+{
+ "video-1-find-your-way": {
+  "rows": [
+   3,
+   4
+  ],
+  "headline": "Only what your job needs.",
+  "post": "Sign in once. Home shows what needs you today, and everything else is one tap away."
+ },
+ "video-2-hiring-references": {
+  "rows": [
+   8,
+   8
+  ],
+  "headline": "References, back on their own.",
+  "post": "No phone tag, no voicemail. Every reference lands in one place, ready to read or save as a PDF."
+ },
+ "video-3-employee-day": {
+  "rows": [
+   6,
+   6
+  ],
+  "headline": "Proof of work, without calling HR.",
+  "post": "Need a letter for a landlord or the bank? Staff make their own, on company letterhead, with a code anyone can check."
+ },
+ "video-4-supervisor": {
+  "rows": [
+   5,
+   5
+  ],
+  "headline": "Someone called in sick?",
+  "post": "Post the open shift once. Your team asks for it, and you pick who fits. No phone tree."
+ },
+ "video-5-hr-onboarding": {
+  "rows": [
+   5,
+   5
+  ],
+  "headline": "New policy. Everyone signs.",
+  "post": "Pick the document, select everyone, send. The tracker shows who's done. No chasing signatures down the hall."
+ },
+ "video-6-safety": {
+  "rows": [
+   4,
+   4
+  ],
+  "headline": "Everyone sees the same risk.",
+  "post": "The reporter's rating and the reviewer's, side by side. One final band the whole team can see."
+ },
+ "video-7-payroll": {
+  "rows": [
+   3,
+   4
+  ],
+  "headline": "Payday, without the late night.",
+  "post": "Hours come in from the team. Approve them in one tap. Pay is set up once per person."
+ },
+ "video-8-forms": {
+  "rows": [
+   5,
+   6
+  ],
+  "headline": "See who signed, and who's next.",
+  "post": "Every form you've sent, in one list. When it's done, one click gives you the signed PDF."
+ },
+ "video-9-signup-settings": {
+  "rows": [
+   5,
+   6
+  ],
+  "headline": "Your logo on it. Your team in it.",
+  "post": "Add your logo once. Bring in a teammate with just their email. Hiring stops being a one-person job."
+ },
+ "video-10-job-description": {
+  "rows": [
+   4,
+   5
+  ],
+  "headline": "A fair job ad. Nothing made up.",
+  "post": "AI drafts the job ad from your notes and marks any blank it can't fill. You edit every line."
+ },
+ "video-11-guides": {
+  "rows": [
+   4,
+   5
+  ],
+  "headline": "A better interview question.",
+  "post": "Ask AI to redraft a question so it fits the job. You decide what stays."
+ },
+ "video-12-prescreen": {
+  "rows": [
+   2,
+   2
+  ],
+  "headline": "Know who to call back.",
+  "post": "Send the prescreen in one click. You get an email when the answers are in."
+ },
+ "video-13-score-compare": {
+  "rows": [
+   4,
+   4
+  ],
+  "headline": "Every answer, scored the same way.",
+  "post": "One tap per answer, against a guide that spells out weak, solid and strong. Staffkin never scores for you."
+ },
+ "video-14-reference-check": {
+  "rows": [
+   4,
+   4
+  ],
+  "headline": "No more chasing referees.",
+  "post": "Consent on record, the same questions for every referee, and the answers right on the page."
+ },
+ "video-15-onboarding": {
+  "rows": [
+   3,
+   3
+  ],
+  "headline": "Nothing forgotten on day one.",
+  "post": "One click starts the onboarding checklist, with tax forms, direct deposit and safety orientation already on it."
+ },
+ "video-16-disability": {
+  "rows": [
+   4,
+   4
+  ],
+  "headline": "What they can do. Never a diagnosis.",
+  "post": "Return-to-work cases record abilities and limits, never a diagnosis. The medical section stays locked, and every look is logged."
+ },
+ "video-17-performance": {
+  "rows": [
+   3,
+   3
+  ],
+  "headline": "Reviews people actually finish.",
+  "post": "Staff write their own self-review and send it to their manager. Then the manager adds theirs."
+ },
+ "video-18-discipline-grievances": {
+  "rows": [
+   2,
+   2
+  ],
+  "headline": "The hard stuff, on the record.",
+  "post": "Only owners and HR can open the discipline log, and every look is recorded."
+ },
+ "video-19-hire-recruiting": {
+  "rows": [
+   5,
+   5
+  ],
+  "headline": "From yes to start date.",
+  "post": "The offer shows pay, hours and start date. Download the letter. Mark it accepted when they say yes."
+ },
+ "video-20-bids-swaps": {
+  "rows": [
+   4,
+   4
+  ],
+  "headline": "Can't make Friday?",
+  "post": "Swap the shift or give it away, right from the schedule. Your supervisor approves it."
+ },
+ "video-21-timesheets": {
+  "rows": [
+   5,
+   5
+  ],
+  "headline": "Friday night, timesheets done.",
+  "post": "Supervisors see timesheets waiting, send back what's off, and approve the rest straight to payroll."
+ },
+ "video-22-inspections-jhsc": {
+  "rows": [
+   3,
+   3
+  ],
+  "headline": "A failed item becomes a fix.",
+  "post": "Walk through the inspection item by item. Anything that fails becomes a corrective action."
+ },
+ "video-23-form-builder": {
+  "rows": [
+   4,
+   4
+  ],
+  "headline": "Your paper form, gone digital.",
+  "post": "Give it a title and one line of instructions. Staff fill it in, and their manager approves."
+ },
+ "video-24-branding-rules": {
+  "rows": [
+   4,
+   4
+  ],
+  "headline": "Every legal number, checked by you.",
+  "post": "Each rule links to its official source. Mark it verified once someone at your company has checked it."
+ },
+ "video-25-ask-mydata": {
+  "rows": [
+   2,
+   2
+  ],
+  "headline": "Answers without the HR inbox.",
+  "post": "Staff ask in plain words. Hollis, your HR deskmate, answers from your own policies, any time."
+ },
+ "video-26-get-the-app": {
+  "rows": [
+   3,
+   3
+  ],
+  "headline": "No app store needed.",
+  "post": "Staff put Staffkin on their home screen in three taps, on iPhone or Android."
+ },
+ "video-27-first-login": {
+  "rows": [
+   3,
+   5
+  ],
+  "headline": "Your job, in your pocket.",
+  "post": "Home shows what needs you. Schedule, clock in, time off and timesheets are one tap away."
+ },
+ "video-28-schedule-clock-leave": {
+  "rows": [
+   3,
+   3
+  ],
+  "headline": "Clock in from your phone.",
+  "post": "Punch in when you start, punch out when you finish. Punches match the posted shift."
+ },
+ "video-29-sign-letter": {
+  "rows": [
+   4,
+   4
+  ],
+  "headline": "Proof of work, from your phone.",
+  "post": "Need a letter for a landlord or a bank? Pick it, say who it's for, and it's made on company letterhead."
+ },
+ "video-30-report-phone": {
+  "rows": [
+   6,
+   7
+  ],
+  "headline": "See it. Report it. Right there.",
+  "post": "Spot a hazard? Rate the risk, add a photo and send. Safety sees it right away."
+ },
+ "video-31-pay-data-display": {
+  "rows": [
+   5,
+   6
+  ],
+  "headline": "Easier on the eyes on a night shift.",
+  "post": "Dark mode and bigger text, saved on every device your staff use."
+ }
+}

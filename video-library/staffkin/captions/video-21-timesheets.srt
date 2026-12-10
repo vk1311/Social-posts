@@ -1,0 +1,33 @@
+1
+00:00:00,150 --> 00:00:02,440
+Here's how timesheets work in Staffkin.
+
+2
+00:00:04,150 --> 00:00:10,750
+Dylan's timesheet covers two weeks. His shifts are already
+filled in, and past periods are one tap away.
+
+3
+00:00:21,150 --> 00:00:25,680
+If a day is missing, he adds it: worked
+hours, paid leave or a holiday.
+
+4
+00:00:32,150 --> 00:00:38,280
+Totals add up by week, with overtime worked out for
+him. One tap sends it to his supervisor.
+
+5
+00:00:40,150 --> 00:00:49,690
+Sarah sees it waiting. She never approves her own. If something's off, she says what and
+sends it back. If it looks right, she approves it and it goes to payroll.
+
+6
+00:00:58,150 --> 00:01:01,270
+Want to check first? Every line is one
+click away.
+
+7
+00:01:07,150 --> 00:01:11,250
+No more chasing timesheets on Friday
+night. staffkin.com.

@@ -1,0 +1,24 @@
+1
+00:00:00,150 --> 00:00:03,270
+Here's how Staffkin handles discipline and
+grievances.
+
+2
+00:00:04,150 --> 00:00:12,900
+Only owners and HR can see the discipline log, and every time it's
+opened, that's recorded. Pick the employee and see what's active.
+
+3
+00:00:14,150 --> 00:00:28,410
+Choose the kind of issue and the step, from coaching up to termination. Write what happened in a line, then the details,
+the employee's side, and the plan. Link the policy and set a follow-up date. Save it, and it's on their history.
+
+4
+00:00:45,150 --> 00:00:58,360
+When a grievance comes in, log the subject and the employee, or leave it blank for a group grievance. Add the
+union local and the articles cited, and set when the next response is due. You'll never miss a deadline.
+
+5
+00:01:11,150 --> 00:01:15,020
+Fair, written down, easy to find.
+staffkin.com.

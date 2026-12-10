@@ -1,0 +1,8 @@
+1
+00:00:00,150 --> 00:00:06,860
+The offer shows the pay, hours and start date. Download the
+letter, and mark it accepted when they say yes.
+
+2
+00:00:11,500 --> 00:00:14,830
+Hiring, all in one place. staffkin.com.

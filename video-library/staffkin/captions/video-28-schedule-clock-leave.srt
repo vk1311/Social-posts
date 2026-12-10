@@ -1,0 +1,24 @@
+1
+00:00:00,150 --> 00:00:03,510
+Their week, clocking in and time off, all
+from their phone.
+
+2
+00:00:04,150 --> 00:00:10,960
+My schedule shows every shift for the week. Swipe sideways to see
+the whole week, and tap Next to see what's coming.
+
+3
+00:00:29,150 --> 00:00:37,690
+Clock in / out works from the phone too. Tap Punch in when you start and
+Punch out when you finish. Punches are matched to the posted shift.
+
+4
+00:00:47,150 --> 00:01:00,700
+Need a day off? Tap Time off, pick the type, and the rule for it is right there. Pick the first and last day, add
+a note, and send the request. Balances are always up to date: swipe to see how many days are left.
+
+5
+00:01:24,150 --> 00:01:27,850
+No more calling in to check a shift.
+staffkin.com.

@@ -1,0 +1,25 @@
+1
+00:00:01,150 --> 00:00:03,210
+Open Hours and find Travel.
+
+2
+00:00:05,350 --> 00:00:07,360
+Set your first and last day there.
+
+3
+00:00:08,750 --> 00:00:10,380
+Pick the timezone there.
+
+4
+00:00:11,950 --> 00:00:13,260
+Press Add trip.
+
+5
+00:00:15,150 --> 00:00:18,020
+Your 9 to 5 follows the clock where you
+are.
+
+6
+00:00:19,550 --> 00:00:22,200
+Guests still see times in their own
+timezone.

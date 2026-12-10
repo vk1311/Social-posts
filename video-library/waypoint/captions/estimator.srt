@@ -1,0 +1,18 @@
+1
+00:00:00,150 --> 00:00:03,930
+A quick cost estimator, on a moving
+company's own website.
+
+2
+00:00:04,150 --> 00:00:07,190
+Slide the home size, and the ballpark
+follows.
+
+3
+00:00:08,150 --> 00:00:10,650
+Farther away? Distance is part of it.
+
+4
+00:00:11,150 --> 00:00:15,360
+Junk removal works the same way. Then, get
+an exact quote.

@@ -1,0 +1,21 @@
+1
+00:00:00,150 --> 00:00:03,290
+Find the Wi-Fi section and type the
+network name.
+
+2
+00:00:04,350 --> 00:00:06,560
+Then the password, exactly as it is.
+
+3
+00:00:08,550 --> 00:00:10,120
+Click Save changes.
+
+4
+00:00:13,750 --> 00:00:16,510
+On the guest page, Wi-Fi has its own card,
+
+5
+00:00:18,350 --> 00:00:22,240
+with Copy buttons, and a QR code that
+joins in one scan.
