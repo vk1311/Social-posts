@@ -14,7 +14,7 @@ SCENES (minutes:seconds)
 0:00.0 to 0:03.0
   On screen: You're in aisle five. / Your list is on the fridge.
   Spoken:    You're in aisle five. Your list is on the fridge.
-  Picture and sound: A squeaky cart rolls down an aisle.
+  Picture and sound: A cart rolls down an aisle, wheels rattling quietly.
 
 0:03.0 to 0:05.5
   On screen: It was a beautiful list, too.
@@ -39,7 +39,7 @@ SCENES (minutes:seconds)
 0:13.0 to 0:16.7
   On screen: You got everything. / Except the eggs.
   Spoken:    You got everything. Except the eggs.
-  Picture and sound: TWIST. Someone stares into the fridge. The music stops.
+  Picture and sound: TWIST. The fridge door opens. Someone stares in.
 
 0:16.7 to 0:21.8
   On screen: Good list. Wrong place. / Waypoint / Your quotes, jobs and invoices in one place, on your phone. / Start free: app.waypointns.ca

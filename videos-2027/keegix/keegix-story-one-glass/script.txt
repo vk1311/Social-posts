@@ -14,7 +14,7 @@ SCENES (minutes:seconds)
 0:00.0 to 0:02.5
   On screen: You vs. someone else's kitchen
   Spoken:    You, versus someone else's kitchen.
-  Picture and sound: A hand opens a kitchen cupboard. Door creak, then a thud.
+  Picture and sound: A hand opens a kitchen cupboard. The cupboard clicks open.
 
 0:02.6 to 0:04.9
   On screen: You want one glass. / You find lentils.

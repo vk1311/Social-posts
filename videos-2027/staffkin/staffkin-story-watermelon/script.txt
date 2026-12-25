@@ -29,7 +29,7 @@ SCENES (minutes:seconds)
 0:07.7 to 0:10.8
   On screen: You only find out at home.
   Spoken:    You only find out at home.
-  Picture and sound: SECOND HOOK. A knife goes in. The melon splits.
+  Picture and sound: SECOND HOOK. A knife goes in. One chop.
 
 0:10.8 to 0:13.0
   On screen: Sometimes you get lucky.
@@ -39,7 +39,7 @@ SCENES (minutes:seconds)
 0:13.0 to 0:16.8
   On screen: We hire people the same way. / "I've got a good feeling."
   Spoken:    We hire people the same way. "I've got a good feeling."
-  Picture and sound: TWIST. A smiling person at a desk. The same knock again.
+  Picture and sound: TWIST. A smiling person at a desk.
 
 0:16.8 to 0:21.6
   On screen: Ask better than a knock. / Staffkin / The same good questions for every person. The choice stays yours. / Start free at staffkin.com

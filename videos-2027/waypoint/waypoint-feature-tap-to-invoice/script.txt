@@ -14,7 +14,7 @@ SCENES (minutes:seconds)
 0:00.0 to 0:03.0
   On screen: Love the work? / Hate the paperwork?
   Spoken:    Love the work? Hate the paperwork?
-  Picture and sound: A brush paints a wood deck. Paper notes start landing on it.
+  Picture and sound: A brush paints a wood deck. Paper notes start landing on it. One paper rustle.
 
 0:03.2 to 0:05.2
   On screen: Which one is the quote?
@@ -39,7 +39,7 @@ SCENES (minutes:seconds)
 0:12.1 to 0:13.2
   On screen: Now tap this.
   Spoken:    Now tap this.
-  Picture and sound: A tap on Turn into invoice.
+  Picture and sound: A tap on Turn into invoice. One soft tap.
 
 0:13.3 to 0:14.6
   On screen: It's an invoice.

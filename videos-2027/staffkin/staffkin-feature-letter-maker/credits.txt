@@ -2,8 +2,18 @@ PEXELS
 None used in this video.
 Pexels licence: free for business use, credit not required. https://www.pexels.com/license/
 
-SOUND
-All music and sound effects were made from scratch in code for this video. No samples or recordings were used, so there is nothing to license.
+MUSIC
+"Time Gap" from the album Relaxing Ukulele, by Monplaisir. A real ukulele recording.
+https://freemusicarchive.org/music/Monplaisir/Relaxing_Ukulele
+
+SOUND EFFECTS (from Freesound)
+- Keyboard typing, by Trollarch2
+  https://freesound.org/s/331656/
+- Button tap, by NenadSimic
+  https://freesound.org/s/268108/
+
+Music and effects are all CC0 (public domain): free for business use, credit not required.
+https://creativecommons.org/publicdomain/zero/1.0/
 
 SCREENS
 Real screens from the free letter maker at staffkin.com/tools/hr-letter-maker. Business, people and pay are made up.

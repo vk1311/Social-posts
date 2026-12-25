@@ -15,7 +15,7 @@ SCENES (minutes:seconds)
 0:00.0 to 0:02.8
   On screen: Same appointment. Two ways to book. / One calls. / One taps.
   Spoken:    Same appointment. Two ways to book. One calls. One taps.
-  Picture and sound: Top: a person on the phone. Bottom: green space.
+  Picture and sound: Top: a person on the phone. Bottom: green space. One short phone tone.
 
 0:03.1 to 0:05.3
   On screen: Top: Ring. Ring. Ring. / Bottom: Pick a visit.
@@ -35,7 +35,7 @@ SCENES (minutes:seconds)
 0:09.8 to 0:13.3
   On screen: Top: Still on hold. / Bottom: Name. Email. Book it.
   Spoken:    Still on hold. Name, email, book it.
-  Picture and sound: SECOND HOOK. One side finishes, one side waits.
+  Picture and sound: SECOND HOOK. One side finishes with a soft tap, one side waits.
 
 0:13.7 to 0:16.7
   On screen: The day before, this sends itself.

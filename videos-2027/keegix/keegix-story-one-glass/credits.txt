@@ -13,5 +13,15 @@ PEXELS
   https://www.pexels.com/video/8554345/
 Pexels licence: free for business use, credit not required. https://www.pexels.com/license/
 
-SOUND
-All music and sound effects were made from scratch in code for this video. No samples or recordings were used, so there is nothing to license.
+MUSIC
+"Time Gap" from the album Relaxing Ukulele, by Monplaisir. A real ukulele recording.
+https://freemusicarchive.org/music/Monplaisir/Relaxing_Ukulele
+
+SOUND EFFECTS (from Freesound)
+- Cupboard opening, by jakobhandersen
+  https://freesound.org/s/133823/
+- Cat meow, by skymary
+  https://freesound.org/s/412017/
+
+Music and effects are all CC0 (public domain): free for business use, credit not required.
+https://creativecommons.org/publicdomain/zero/1.0/

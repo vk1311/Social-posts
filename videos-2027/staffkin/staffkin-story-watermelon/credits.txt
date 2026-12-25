@@ -11,5 +11,15 @@ PEXELS
   https://www.pexels.com/video/6565541/
 Pexels licence: free for business use, credit not required. https://www.pexels.com/license/
 
-SOUND
-All music and sound effects were made from scratch in code for this video. No samples or recordings were used, so there is nothing to license.
+MUSIC
+"Red Hair, Blue Sky" from the album Relaxing Ukulele, by Monplaisir. A real ukulele recording.
+https://freemusicarchive.org/music/Monplaisir/Relaxing_Ukulele
+
+SOUND EFFECTS (from Freesound)
+- Knock, by SubwaySandwitch420
+  https://freesound.org/s/540770/
+- Watermelon slicing, by Yin_Yang_Jake007
+  https://freesound.org/s/443468/
+
+Music and effects are all CC0 (public domain): free for business use, credit not required.
+https://creativecommons.org/publicdomain/zero/1.0/

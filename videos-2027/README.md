@@ -2,7 +2,7 @@
 
 Eight vertical reels, 1080x1920. **Drafts.** Nothing here is posted or scheduled.
 
-Each folder holds the finished MP4 (music and sound effects, no voice), `script.txt` (five picks, on-screen words, spoken lines and times, so a voice can be added later), `caption.txt` and `credits.txt`.
+Each folder holds the finished MP4 (calm ukulele music and two or three soft sound effects, no voice), `script.txt` (five picks, on-screen words, spoken lines and times, so a voice can be added later), `caption.txt` and `credits.txt`.
 
 | Brand | Reel | Type | Length |
 |---|---|---|---|
