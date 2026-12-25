@@ -56,7 +56,7 @@ Send one link. They see the times you have open, pick one, and get a reminder by
 **Headline:** Skip the six messages
 **Button:** Sign up (neatbookings.com)
 
-**Alt text:** Two columns. Then: a back and forth of messages trying to pick a time. Now: a sample booking page with three services and a Book button beside each.
+**Alt text:** Two columns. Then: a back and forth of messages trying to pick a time. Now: a sample booking page with two services and a Book button under each.
 
 ---
 
@@ -72,7 +72,7 @@ Files: `ads/nb-ad3-beginners_4x5.png`, `ads/nb-ad3-beginners_9x16.png`
 
 **Caption**
 
-You learned to cut hair, or fix backs, or teach the piano. You didn't sign up to learn software.
+You learned to cut hair, or fix bikes, or teach the piano. You didn't sign up to learn software.
 
 Your clients choose a service, pick a time and confirm. No account needed.
 
@@ -81,6 +81,6 @@ $0 CAD for one person. No card, no end date. A team of up to 3 is $9 CAD a month
 **Headline:** Online booking for beginners
 **Button:** Sign up (neatbookings.com)
 
-**Alt text:** Four questions: Cut hair? Fix backs? Teach piano? Walk dogs? Below, a sample screen shows booking in three steps: choose a service, pick a time, confirm.
+**Alt text:** Four questions: Cut hair? Fix bikes? Teach piano? Walk dogs? Below, a sample screen shows booking in three steps: choose a service, pick a time, confirm.
 
 ---

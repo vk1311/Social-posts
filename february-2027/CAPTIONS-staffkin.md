@@ -78,13 +78,11 @@ It goes off for a fire. It also goes off for toast.
 
 So when something bugs you in an interview, don't argue with it and don't obey it. Ask one more question, and write down what they said.
 
-What has your gut got wrong? I'll go first in the comments.
+What has your gut got wrong?
 
 #hiring #smallbusiness #managers
 
 **Alt text:** Five slides comparing gut feeling to a smoke alarm: good at saying look over here, bad at saying what's burning. The last slide asks what your gut has got wrong.
-
-"I'll go first" needs a real answer from you in the first comment. Cut that line if you'd rather not.
 
 ---
 

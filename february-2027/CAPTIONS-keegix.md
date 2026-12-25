@@ -24,7 +24,7 @@ Somewhere there's a guest sitting in a car, looking at a tree, reading "you can'
 
 They missed it. So would I.
 
-Go out to the road and look at your place like you've never seen it. What's in the way? A tree, a hedge, a neighbour with the same blue door? Say that. "Turn in right after the big maple" beats an address every time.
+Go out to the road and look at your place like you've never seen it. What's in the way? A tree, a hedge, a neighbour with the same blue door? Say that. "Turn at the red mailbox, not the big tree" beats an address every time.
 
 Put it where they'll look when they're lost: on the page they open from the car.
 
@@ -32,7 +32,7 @@ Follow for more small fixes like this one.
 
 #airbnbhost #vacationrental #bedandbreakfast
 
-**Alt text:** Hand-drawn sketch of a small house hidden behind a very large tree, with a car stopped on the road. Text says the reason guests can't find your place might be the big tree.
+**Alt text:** Hand-drawn map of a road with two turns. The first, at the big tree, is marked not this way. The second, at the red mailbox, has an arrow to a house. Text says guests might not be bad with directions, it might be the big tree.
 
 ---
 
@@ -48,7 +48,7 @@ Files: `kg-0206_1.png`
 
 **Caption**
 
-Track 6 has been stuck in my head since summer.
+Track 6 has been stuck in every host's head since summer.
 
 Every host has this playlist. Nobody asked for it. It plays at dinner, it plays during the good part of the movie, and it always plays "One More Towel."
 
@@ -110,7 +110,7 @@ Send this to a host who still sleeps with the ringer on.
 
 #airbnbhost #vacationrental #bedandbreakfast
 
-**Alt text:** Parody newspaper front page called The Quiet Phone. The headline says a couple lit the fireplace on the first try while the host slept. Photo of a couple by a fireplace.
+**Alt text:** Parody newspaper front page called The Quiet Phone. The headline says a couple lit the fireplace on the first try while the host slept. Photo of two people's feet in socks by a fireplace.
 
 Photo: Pexels 6530548, Mikhail Nilov. Stock models. The story is a parody.
 
@@ -197,7 +197,7 @@ Free for 1 property. Pro is $9 CAD per property a month.
 **Headline:** Like a front desk, for a place without one
 **Button:** Sign up (keegix.com/start)
 
-**Alt text:** A phone showing a sample Keegix guest page with check-in and parking sections. Text: like a front desk, for a place without one.
+**Alt text:** A phone showing the Keegix demo page, a made-up cottage, with check-in, parking and local picks. Text: like a front desk, for a place without one.
 
 ---
 

@@ -104,7 +104,7 @@ You mean it when you send it.
 
 "Just two quotes" is never two quotes. It's one more, and they're in a rush, and then it's five past eight and dinner's got a plate over it.
 
-I don't have a clever line for this one. If you can, close the laptop today. The quotes will still be there on Monday.
+I don't have a clever line for this one. If you can, close the laptop today. The quotes can wait.
 
 Happy Valentine's. Go eat.
 
