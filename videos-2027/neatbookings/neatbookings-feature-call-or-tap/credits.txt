@@ -17,4 +17,4 @@ Music and effects are all CC0 (public domain): free for business use, credit not
 https://creativecommons.org/publicdomain/zero/1.0/
 
 SCREENS
-Real screens from the public example page at neatbookings.com/demo-physio and the sample reminder email on neatbookings.com. No booking was made.
+Real screens from the public example page at neatbookings.com/demo-salon (a sample hair salon) and the sample reminder email on neatbookings.com, with its details changed to match this booking. No booking was made.

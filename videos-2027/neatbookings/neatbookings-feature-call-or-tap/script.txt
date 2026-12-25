@@ -18,9 +18,9 @@ SCENES (minutes:seconds)
   Picture and sound: Top: a person on the phone. Bottom: green space. One short phone tone.
 
 0:03.1 to 0:05.3
-  On screen: Top: Ring. Ring. Ring. / Bottom: Pick a visit.
-  Spoken:    Ring, ring, ring. Or, pick a visit.
-  Picture and sound: A tap on Book, on the real booking page.
+  On screen: Top: Ring. Ring. Ring. / Bottom: Pick a service.
+  Spoken:    Ring, ring, ring. Or, pick a service.
+  Picture and sound: A tap on Book beside Colour consult, on a sample hair salon page.
 
 0:05.5 to 0:07.6
   On screen: Top: "Please hold." / Bottom: Pick a day.
