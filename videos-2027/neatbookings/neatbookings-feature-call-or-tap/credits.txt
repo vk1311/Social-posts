@@ -1,0 +1,10 @@
+PEXELS
+- Video 9058050: person on a phone call (used twice)
+  https://www.pexels.com/video/9058050/
+Pexels licence: free for business use, credit not required. https://www.pexels.com/license/
+
+SOUND
+All music and sound effects were made from scratch in code for this video. No samples or recordings were used, so there is nothing to license.
+
+SCREENS
+Real screens from the public example page at neatbookings.com/demo-physio and the sample reminder email on neatbookings.com. No booking was made.
