@@ -69,7 +69,7 @@ How to end "when are you free?" in one message. Free on our site, link in bio. #
 **Alt text**
 
 1. Everyone says “just send your times”. Here’s how, in 3 steps. When are you free? Most days! You? Thursday? Not Thursday, sorry 😬.
-2. Step 1: offer two windows. Not your whole week. Slow: I’m pretty open next week, what works for you? Quick: Tuesday 10 to 12, or Thursday 2 to 4:30. Two is easy to answer. Ten looks like homework.
+2. Step 1: offer two windows, not a week. Slow: I’m pretty open next week, what works for you? Quick: Tuesday 10 to 12, or Thursday 2 to 4:30. Two is easy to answer. Ten looks like homework.
 3. Steps 2 and 3. 2: Say how long it takes. “45 minutes” stops the next question. 3: Say your time zone, even if you think they know it. Then say what happens next: “Reply with the one that works and I’ll send an invite.”
 4. All of it in one message. Hi Jordan,. Happy to find a time. I’m free for 45 minutes on: • Tuesday 10am to 12pm. • Thursday 2pm to 4:30pm. (That’s Halifax time.) Just reply with the one that works and I’ll send an invite.
 5. Pick your times. Copy the message. Free, no sign-up. What’s the most messages it ever took you to set one time? Screen of the finished message, ready to copy. Address: neatbookings.com/tools.
@@ -145,7 +145,7 @@ One line that turns a no-show into a Friday booking. Free on our site, link in b
 1. The difference between a no-show and a moved appointment comes down to one line. 2:00. Sam. Didn’t come. 2:00. Sam. Moved to Friday.
 2. Here’s the line. “Can’t make it? No problem. Tap here to move it.” Some people feel bad about cancelling, so they say nothing. Give them an easy way out.
 3. Where to put it. 1: In the message that confirms the booking. 2: In the reminder, the day before. That is when plans break. 3: On the booking page, next to your cancellation rule. Make moving easier than disappearing.
-4. What empty spots add up to. 2 no-shows a week. 2: 46 weeks. 92 spots. at $70 each. $6,440. Made-up example. CAD. Two a week might be high for you, or low.
+4. What empty spots add up to. No-shows a week. 2: Weeks you work. × 46. Empty spots. 92. at $70 each. $6,440. Made-up example. CAD. Two a week might be high for you, or low.
 5. Try it with your last month. Free, no sign-up. What’s the best excuse you’ve ever been given? Screen of the no-show calculator, showing $6,440 a year. Address: neatbookings.com/tools.
 
 Story: 2:00 came. Sam didn’t. See what empty spots add up to in a year, with your own numbers. Made-up example. CAD. Screen of the no-show calculator, showing $6,440 a year.

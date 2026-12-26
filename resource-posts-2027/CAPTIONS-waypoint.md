@@ -98,7 +98,7 @@ The rest was quotes, driving, chasing parts and one very long phone call.
 
 So the sum goes like this. What you want to earn, plus what the business costs, divided by the hours you can really bill.
 
-$60,000 plus $22,000, over 1,150 hours, is $71.30. Add 10% profit and it's $79.23. Drop to 20 billable hours a week and it's $99.03.
+$60,000 plus $22,000, over 1,150 hours, is $71.30. With a 10% profit margin it's $79.23. Drop to 20 billable hours a week and it's $99.03.
 
 Same person. Same truck.
 
@@ -129,7 +129,7 @@ Most hourly rates are a guess that got repeated.
 The sum is short:
 (what you want to earn + what the business costs) ÷ hours you can bill
 
-In our made-up example that's ($60,000 + $22,000) ÷ 1,150 hours = $71.30 to break even, or $79.23 with 10% profit.
+In our made-up example that's ($60,000 + $22,000) ÷ 1,150 hours = $71.30 to break even, or $79.23 with a 10% profit margin.
 
 Now change one thing. Bill 20 hours a week instead of 25 and the rate has to be $99.03. Bill 30 and it's $66.02.
 
@@ -150,7 +150,7 @@ Working 45 hours, billing for 25? Here's the sum. Free on our site, link in bio.
 **Alt text**
 
 1. If you can’t get ahead, it might not be because you’re slow. You might be charging for 25 hours and working 45. Photo of gloved hands grinding metal, with tools around.
-2. The sum, start to finish. What you want to earn. $60,000. What the business costs. + $22,000. Hours you can really bill. ÷ 1,150. Break even at. $71.30. With 10% profit. $79.23. Made-up example. 46 weeks, 25 billable hours a week. CAD, before HST.
+2. The sum, start to finish. What you want to earn. $60,000. What the business costs. + $22,000. Hours you can really bill. ÷ 1,150. Break even at. $71.30. With a 10% profit margin. $79.23. Made-up example. 46 weeks, 25 billable hours a week. CAD, before HST.
 3. The number most people guess wrong is the hours. 30 billable hours a week. $66.02. 25 hours. $79.23. 20 hours. $99.03. Same pay, same costs. Quotes, driving and invoices are work, but nobody pays you for them.
 4. Costs people forget. Insurance and licences. The van: fuel, tires, repairs. Phone, internet and software. Tools that wear out. The accountant. Holidays and sick days.
 5. Your numbers. Your rate. The hourly rate calculator is free, and nothing you type leaves your phone. How many hours do you really bill in a week? Screen of the hourly rate calculator, showing $79.23 an hour. Address: waypointns.ca/free-tools.
@@ -232,12 +232,12 @@ Save this before your next quote. Number 5 stops the most arguments. Free on our
 **Alt text**
 
 1. Never send a quote before you’ve checked these 10 things. Save it for the next one. Photo of a tradesperson holding a cordless drill.
-2. Who and what. You: name, phone, email, and HST number if you have one. Them: name, job address, date. The work, in their words, not part numbers. Labour and materials on separate lines. What’s not included.
-3. When and how much. What you assumed, such as “wiring is to code” When you can start, and how long it takes. Payment: deposit, stages, due dates. An end date for the price. How to say yes: reply, sign or tap.
-4. Number 5 saves the most arguments. Before: Remove and replace fence. $3,200. After: Price includes taking down the old fence. Dump fees are extra, at cost. Say it now and it is a detail. Say it later and it is a fight. Made-up price. CAD.
+2. Who and what. 1: You: name, phone, email, and HST number if you have one. 2: Them: name, job address, date. 3: The work, in their words, not part numbers. 4: Labour and materials on separate lines. 5: What’s not included.
+3. When and how much. 6: What you assumed, such as “wiring is to code” 7: When you can start, and how long it takes. 8: Payment: deposit, stages, due dates. 9: An end date for the price. 10: How to say yes: reply, sign or tap.
+4. Number 5 stops the most arguments. Before: Remove and replace fence. $3,200. After: Price includes taking down the old fence. Dump fees are extra, at cost. Say it now and it is a detail. Say it later and it is a fight. Made-up price. CAD.
 5. Read it once as the customer. The full guide is free: options, tax, deposits and a last check. What’s the line you always forget? Screen of the list of parts every quote needs. Address: waypointns.ca/guides.
 
-Story: Sending a quote today? Ten things to check first. Number 5 saves the most arguments. Screen of the list of parts every quote needs.
+Story: Sending a quote today? Ten things to check first. Number 5 stops the most arguments. Screen of the list of parts every quote needs.
 
 **Photo:** Pexels 5767926, Ksenia Chernaya
 

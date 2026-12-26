@@ -22,7 +22,7 @@ Strip the beds. Start a wash. Vacuum. Take the bins to the road.
 
 They paid for a holiday, and the last morning was a shift.
 
-Ask for things that take a second. Towels in the tub. Dishes in the sink. Lights off, windows locked, key back, a quick text when they leave. Your cleaner does the rest anyway.
+Ask for things that take a second. Towels in the tub. Dishes in the sink. Lights off, windows locked, key back in the lockbox. Your cleaner does the rest anyway.
 
 Swipe for the whole list. Then tick your own and print it.
 
@@ -48,7 +48,7 @@ The checkout list is the last thing a guest reads from you, usually while holdin
 
 A short one gets done. A long one gets photographed.
 
-What we'd keep: used dishes in the sink, towels in the tub, garbage in the indoor bins, lights off, heat back to normal, windows locked, a text when they leave.
+What we'd keep: used dishes in the sink, towels in the tub, garbage in the indoor bins, lights off, heat back to normal, windows locked, keys back in the lockbox.
 
 What we'd drop: beds, laundry, vacuuming and a walk to the road with the bins.
 
@@ -365,7 +365,7 @@ Steam from the heat pump: normal or broken? Guess, then swipe. Free on our site,
 
 1. The difference between a broken heat pump and a normal one is mostly what you told the guest. The heat thing outside is STEAMING. Is it on fire?? 1:07 am.
 2. Normal or broken? A: Steam from the outdoor unit. B: It stops blowing for a few minutes. C: A flashing light and no air. Cold night. Guess all three, then swipe.
-3. Two are fine. One needs you. A: Steam: normal. It is melting its own frost. B: A short stop: normal. Same reason. C: Flashing light: check it. For C, try the remote batteries first. Then switch the unit off for 5 minutes and back on.
+3. Two are fine. One needs you. A: Steam: normal. It is melting its own frost. B: A short stop: normal. Same reason. C: Flashing light: check it. For C, try new remote batteries. Then switch the unit off for 5 minutes.
 4. Put these 4 lines beside the remote. 1: Pick a temperature and leave it. Higher is not faster. 2: It can take a few minutes to start after you change the mode. 3: Steam outside on a cold day is normal. 4: No air or a flashing light? Check the batteries, then text us.
 5. Your remote, explained once. Free to copy, with blanks for your own buttons. Which thing in your place do guests always ask about? Screen of the heat pump page, with blanks to fill in. Address: keegix.com/house-manual/heat-pump.
 

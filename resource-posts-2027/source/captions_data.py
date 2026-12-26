@@ -315,7 +315,7 @@ post('kg','kg-0108-checkout','Fri Jan 8','the last-morning chore list','the chec
 
 They paid for a holiday, and the last morning was a shift.
 
-Ask for things that take a second. Towels in the tub. Dishes in the sink. Lights off, windows locked, key back, a quick text when they leave. Your cleaner does the rest anyway.
+Ask for things that take a second. Towels in the tub. Dishes in the sink. Lights off, windows locked, key back in the lockbox. Your cleaner does the rest anyway.
 
 Swipe for the whole list. Then tick your own and print it.
 
@@ -335,7 +335,7 @@ keegix.com/tools/checkout-checklist""",
 
 A short one gets done. A long one gets photographed.
 
-What we'd keep: used dishes in the sink, towels in the tub, garbage in the indoor bins, lights off, heat back to normal, windows locked, a text when they leave.
+What we'd keep: used dishes in the sink, towels in the tub, garbage in the indoor bins, lights off, heat back to normal, windows locked, keys back in the lockbox.
 
 What we'd drop: beds, laundry, vacuuming and a walk to the road with the bins.
 
@@ -589,7 +589,7 @@ The rest was quotes, driving, chasing parts and one very long phone call.
 
 So the sum goes like this. What you want to earn, plus what the business costs, divided by the hours you can really bill.
 
-$60,000 plus $22,000, over 1,150 hours, is $71.30. Add 10% profit and it's $79.23. Drop to 20 billable hours a week and it's $99.03.
+$60,000 plus $22,000, over 1,150 hours, is $71.30. With a 10% profit margin it's $79.23. Drop to 20 billable hours a week and it's $99.03.
 
 Same person. Same truck.
 
@@ -614,7 +614,7 @@ CAD. Check your costs with your accountant.""",
 The sum is short:
 (what you want to earn + what the business costs) ÷ hours you can bill
 
-In our made-up example that's ($60,000 + $22,000) ÷ 1,150 hours = $71.30 to break even, or $79.23 with 10% profit.
+In our made-up example that's ($60,000 + $22,000) ÷ 1,150 hours = $71.30 to break even, or $79.23 with a 10% profit margin.
 
 Now change one thing. Bill 20 hours a week instead of 25 and the rate has to be $99.03. Bill 30 and it's $66.02.
 
