@@ -2,7 +2,7 @@
 
 DRAFT. Nothing here is posted or scheduled. Dates are proposals.
 
-Posts are 1080 x 1350. Stories are 1080 x 1920. Names, messages and screens are made up and marked as examples. There are no stock photos: everything is drawn for the post unless its photo line says otherwise.
+Posts are 1080 x 1350. Stories are 1080 x 1920. Names, messages and screens are made up and marked as examples. Everything is drawn for the post unless its photo line says otherwise. Photos are from Pexels, with the number and photographer.
 
 # March
 
@@ -201,5 +201,211 @@ Send this to someone who's applying this week.
 #JobSearch #References #FirstJob
 
 **Alt text:** An example text message. Hi Mrs. Adeyemi, it’s Tariq from the Saturday crew. I’m applying to a garden centre. Would you be comfortable being my reference? They may ask how I was with customers. If now’s not a good time, that’s completely fine. Text above: Asking for a reference, made simple for complete beginners. Staffkin logo.
+
+**Photo:** none, drawn for this post
+
+# April
+
+## Fri Apr 2: breaking news from the dentist
+
+Files: `staffkin/april/sk-0402_1.png`, `staffkin/april/sk-0402_1_story.png`
+
+- Hook: 11 (comparison)
+- Story type: Struggle
+- Format: 23, Breaking news
+- Next step: Send it to someone who books interviews
+- Feeling: Nobody had to lie about a tooth.
+- Useful with the brand covered: yes, one small change
+
+**Caption**
+
+"I have a dentist appointment." It's the third one this month. Their teeth are perfect.
+
+Lots of people look for a job while they still have one. If every interview you offer is at 11 on a weekday, they have to invent something, take unpaid time, or say no.
+
+So offer two times that don't need a story. One before 9. One after 5. A video call at lunch works too.
+
+You can say it out loud in the invitation: "If you're working right now, I can do 8:15 or 5:30." People remember who made it easy.
+
+The news report is a joke. The tip isn't.
+
+Staffkin helps you run the rest: the job ad, the questions and the notes, all in one place. Free for one open job. staffkin.com
+
+What's the best excuse you've ever used?
+
+#Hiring #JobInterview #SmallBusiness
+
+**Alt text:** A news presenter in a head wrap and patterned shirt looks to the side. A made-up news banner reads: Breaking news. Town’s dentist “busiest ever” as job interviews begin. Below: The difference between a yes and a no-show can come down to the time you offer. Give one before 9 and one after 5. A joke. The tip is real. Staffkin logo.
+
+**Photo:** Pexels 6878716, cottonbro studio
+
+## Wed Apr 7: one asks, one writes
+
+Files: `staffkin/april/sk-0407_1.png`
+
+- Hook: 7 (false statement)
+- Story type: Objection
+- Format: 26, Whiteboard
+- Next step: Send it to the other interviewer
+- Feeling: One conversation, not a panel.
+- Useful with the brand covered: yes, a rule for two
+
+**Caption**
+
+Six people on one side of the table. One person on the other, trying to remember six names.
+
+You don't need the whole team. You need two people with a job each.
+
+One asks. One writes.
+
+Halfway through, swap. The person writing gets to look up, and the person asking gets a rest.
+
+Then the part most people skip. After the candidate leaves, both of you read the notes before anyone says "so, what did you think?" Once somebody says it first, everyone else tends to lean that way.
+
+If the rest of the team wants to meet them, that's a coffee, and it can come later.
+
+In Staffkin, everyone works from the same questions, so you're both reading notes about the same thing. A person always decides. Free for one open job. staffkin.com
+
+#Interviewing #Hiring #TeamWork
+
+**Alt text:** A whiteboard with two simple figures. One has a speech bubble: One asks. The other has a page: One writes. Below: Halfway through, swap. Talk about it after they’ve left. Read the notes first. Then talk. Text above: If you don’t bring the whole team, you’ll never get a fair read. Wrong. Staffkin logo.
+
+**Photo:** none, drawn for this post
+
+## Mon Apr 12: your own maybe pile
+
+Files: `staffkin/april/sk-0412_1.png`
+
+- Hook: 24 (callout)
+- Story type: Customer
+- Format: 24, Sourcing label
+- Next step: Copy the message
+- Feeling: You already know someone good.
+- Useful with the brand covered: yes, a message to copy
+
+**Caption**
+
+You had two great people for one job. You picked one. The other one said, "keep me in mind."
+
+Did you?
+
+Before you pay for another ad, open the folder from last time. Look for the person who almost got it. Then send something short:
+
+"Hi Marta, you applied here in the fall and said we could stay in touch. We have a baker's job open again, days this time. Would you like to hear about it?"
+
+Two rules. Only write to people who said you could, and don't keep anyone's details longer than you told them you would. Privacy rules differ by place, so check yours.
+
+If you didn't ask last time, start now. One line at the end of the interview: "If something else opens up, may I call you?"
+
+In Staffkin, every job keeps its own candidates in one place, so the maybe pile isn't a drawer. staffkin.com
+
+#Hiring #Recruiting #SmallBusiness
+
+**Alt text:** A paper note over crates of fresh vegetables at a market. The note says: Locally sourced, from your own maybe pile. “Hi Marta, you applied here in the fall and said we could stay in touch. We have a baker’s job open again, days this time. Would you like to hear about it?” Text above: Want to find your next hire without spending a cent? Start here. Staffkin logo.
+
+**Photo:** Pexels 15279907, Annaëlle Quionquion
+
+## Fri Apr 16: set the table
+
+Files: `staffkin/april/sk-0416_1.png`
+
+- Hook: 30 (bold)
+- Story type: Behind the scenes
+- Format: 20, Recipe
+- Next step: Save it for your next interview
+- Feeling: Calm, on both sides of the table.
+- Useful with the brand covered: yes, a checklist in a picture
+
+**Caption**
+
+Someone walks in for an interview. There's a stapler on the chair and your lunch on the desk.
+
+Set the table first. Serves 2.
+
+Two waters, already poured, so nobody has to ask.
+The same five questions you're asking everyone.
+A pen that works.
+Your phone, face down.
+
+It takes four minutes. It tells the other person you knew they were coming, and most people talk better once they've had a sip of water and a place to put their coat.
+
+If you're on a video call, it still works. Water, questions, pen, phone face down in another room.
+
+Stuck on the five questions? Staffkin has 517 of them, sorted by role. You pick, you ask, you decide. staffkin.com
+
+#Interviewing #Hiring #NewManager
+
+**Alt text:** A table seen from above, set for an interview like a dinner for two. Two waters, a sheet titled Same 5 questions, a pen, and a phone face down. Text above: I believe anyone can run a good interview if they learn how to set the table. Serves 2. Staffkin logo.
+
+**Photo:** none, drawn for this post
+
+## Wed Apr 21: say the pay first
+
+Files: `staffkin/april/sk-0421_1.png`, `staffkin/april/sk-0421_1_story.png`
+
+- Hook: 25 (callout)
+- Story type: Mistake
+- Format: 8, Let's talk numbers
+- Next step: Fill in the blanks
+- Feeling: Nobody has to work up the courage.
+- Useful with the brand covered: yes, three blanks to fill in
+
+**Caption**
+
+Forty minutes in. It's going well. Then a small cough: "Can I ask what it pays?"
+
+You both knew it was coming. Now it feels like they've done something wrong, and they haven't.
+
+Say it before question one. Fill in the blanks:
+
+"The pay is $__ to $__ an hour. It's __ hours a week, mostly __. Your first payday would be __."
+
+Three lines. Then ask, "Does that work for you?" If it doesn't, you've both saved an hour. If it does, they can stop thinking about it and talk to you.
+
+In some places the pay range has to be in the job ad too. Ontario and British Columbia both have rules on this. Check yours, and if it's in the ad already, saying it again still helps.
+
+Staffkin's free job ad writer asks you for the pay up front, so it's in the ad from the start. staffkin.com
+
+#Hiring #PayTransparency #Interviewing
+
+**Alt text:** Three lines to fill in. The pay: blank to blank dollars an hour. The hours: blank a week, mostly blank. The first payday: blank. Text above: You want to talk about the job. You hate the pay part. Say it first. Read it out before question 1. Staffkin logo.
+
+**Photo:** none, drawn for this post
+
+## Mon Apr 26: where are your notes?
+
+Files: `staffkin/april/sk-0426_1.png`
+
+- Hook: 19 (warning)
+- Story type: Origin
+- Format: 6, Tap your goals
+- Next step: Count your boxes in the comments
+- Feeling: You open one folder, and it’s all there.
+- Useful with the brand covered: yes, a small self-check
+
+**Caption**
+
+"She was great. What did she say about weekends?"
+
+You wrote it down. You're sure you wrote it down. It's on the back of a receipt, in the coat you wore on Thursday.
+
+Tap all that apply:
+
+The back of a receipt.
+My phone, somewhere.
+Someone else's notebook.
+My head.
+A sticky note that fell off.
+One folder per person.
+
+If you only change one thing this week, make it that last one. One folder for each person, with the date and who was in the room. When two people are close, you'll want to read what they said, not what you remember.
+
+Paper folders are fine. If you'd rather not own a filing cabinet, Staffkin does this too. Free for one open job and five candidates, no card. staffkin.com
+
+How many did you tick?
+
+#Hiring #SmallBusiness #Interviewing
+
+**Alt text:** A tap-to-choose list with six boxes. The back of a receipt. My phone, somewhere. Someone else’s notebook. My head. A sticky note that fell off. One folder per person, which is ticked. Text above: If you’re still keeping interview notes here, don’t ignore the signs. Free for 1 open job. Staffkin logo.
 
 **Photo:** none, drawn for this post
