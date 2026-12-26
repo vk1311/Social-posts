@@ -28,7 +28,7 @@ svg{display:block;overflow:visible}
 /* NeatBookings */
 .nb{font-family:Manrope;color:#1A1D1A;background:#fff}
 .nb h1{font-size:86px;line-height:1.08;letter-spacing:-.04em;font-weight:700}.nb h1 em{font-style:normal;color:#206D1A}
-.nb .sub,.nb .f{color:#565B54}.nb.paper{background:#F5F4F0}.nb.leaf{background:#E6EFE4}.nb.ind{background:#1c1a14;color:#fff}.nb.ind .logo{background:#fff;padding:11px 22px 11px 14px;border-radius:18px}
+.nb .sub,.nb .f{color:#565B54}.nb.paper{background:#F5F4F0}.nb.leaf{background:#E6EFE4}.nb.ind{background:#24120b;color:#fff}.nb.ind .logo{background:#fff;padding:11px 22px 11px 14px;border-radius:18px}
 .nb .logo{font-weight:600;font-size:37px;letter-spacing:-.03em;color:#141A2A}
 /* JJ Pumps greeting: photo on top, white panel below */
 .jj{position:relative;width:1080px;height:1350px;background:#fff;font-family:Poppins;color:#0C2631;overflow:hidden;display:flex;flex-direction:column}

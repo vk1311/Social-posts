@@ -85,9 +85,9 @@ Free for one person. neatbookings.com
 
 #Eid #Henna #SmallBusiness
 
-**Alt text (both sizes):** Two open hands covered in henna patterns. A card below shows days that are different: Monday, March 8 and Tuesday, March 9, both 5 PM to 10 PM. Marked example. Headline: The night before Eid, everyone wants henna. Open both nights. The date can move by a day. Your evenings can too. NeatBookings logo.
+**Alt text (both sizes):** A henna artist draws a dark flower pattern on the back of a hand with a cone. A card below shows days that are different: Monday, March 8 and Tuesday, March 9, both 5 PM to 10 PM. Marked example. Headline: The night before Eid, everyone wants henna. Open both nights. The date can move by a day. Your evenings can too. NeatBookings logo.
 
-**Photo:** Pexels 35490996, Aalap Creation
+**Photo:** Pexels 11717790, Nasir Javed
 
 **Checked at:** https://fiqhcouncil.org/calendar/, https://neatbookings.com/help/calendar/date-overrides
 
