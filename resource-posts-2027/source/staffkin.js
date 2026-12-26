@@ -3,8 +3,7 @@ const page=(f,w,x,y,r,z=1)=>`<div class="paper" data-bleed style="position:absol
 const fan=st=>st?`<div data-bleed>${page('cal-british-columbia-1.png',640,-40,150,-9)}${page('cal-ontario-1.png',640,330,110,8,2)}${page('cal-nova-scotia-1.png',800,60,60,-1.5,3)}</div>`
  :`<div data-bleed>${page('cal-british-columbia-1.png',620,-60,110,-10)}${page('cal-ontario-1.png',620,390,90,9,2)}${page('cal-nova-scotia-1.png',800,56,40,-1.5,3)}</div>`;
 const foot=b=>`<div data-bleed style="position:absolute;left:0;right:0;bottom:0;height:${b}px;background:#EEF0FD;z-index:5"></div>`;
-// one date, big, like a leaf from a wall calendar
-const leaf=(mon,day,wd,w=330)=>`<div style="width:${w}px;border-radius:30px;overflow:hidden;background:#fff;box-shadow:0 18px 44px #2e2a6b26;text-align:center;flex:none"><div style="background:#2E2A6B;color:#fff;font-size:${w<300?34:40}px;font-weight:600;padding:14px 0">${mon}</div><div style="font-size:${w*.58}px;line-height:1;font-weight:600;color:#2E2A6B;padding:20px 0 6px;letter-spacing:-.04em">${day}</div><div style="font-size:${w<300?32:36}px;color:#5F5C85;padding-bottom:20px">${wd}</div></div>`;
+const {leaf}=require('./lib.js');
 const date=(k,l,t,body)=>card('sk',k%2?'':'soft',`<div style="display:flex;gap:46px;align-items:center">${l}<h1 style="font-size:76px">${t}</h1></div>`,body,dots(5,k));
 module.exports={
 // ---------- the 2027 calendar: one picture, one story, one carousel
