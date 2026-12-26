@@ -8,7 +8,7 @@ for(const [id,p] of Object.entries(posts)){if(only&&!id.match(only))continue;
  p.slides.forEach((s,i)=>{jobs.push([id,`${id}_${i+1}`,s,0]);if(p.story===true||(p.story&&p.story.includes(i+1)))jobs.push([id,`${id}_${i+1}_story`,s,1])})}
 const work=async()=>{const pg=await b.newPage({viewport:{width:1080,height:1350}});let j;
  while(j=jobs.shift()){const [id,n,s,st]=j;await pg.setViewportSize({width:1080,height:st?1920:1350});
- const tmp=`/tmp/w/${n}.html`;fs.writeFileSync(tmp,`<!doctype html><meta charset=utf8><style>${css}</style><body>${s(st)}`);
+ const tmp=`/tmp/w/${n}.html`;fs.writeFileSync(tmp,`<!doctype html><meta charset=utf8><style>${css}</style><body>${s(st).replace(/([A-Za-z0-9])'([a-z])/g,'$1’$2')}`);
  await pg.goto('file://'+tmp);await pg.evaluate(()=>document.fonts.ready);
  // measured checks: overflow, clipped main, small text
  const w=await pg.evaluate((st)=>{const o=[];const H=innerHeight;const m=document.querySelector('.m');
