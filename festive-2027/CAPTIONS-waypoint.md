@@ -67,3 +67,63 @@ If you'd like those four lines to fill themselves in and land in one list, that'
 **Photo:** none, drawn for this post
 
 **Checked at:** https://fiqhcouncil.org/calendar/
+
+## Wed Apr 28: the last day to order
+
+**For:** Mother's Day, Sunday, May 9 (Canada and the US)
+
+**Pictures:** `waypoint/apr/wp-0428_1.png`, `waypoint/apr/wp-0428_1_story.png`
+
+**Caption**
+
+Saturday, 4 PM. The buckets are nearly empty. A man in a football shirt asks if you can still do something for tomorrow. Something nice.
+
+He's not late on purpose. Nobody told him when late was.
+
+Pick the last day and say it in one sentence:
+
+"Mother's Day orders close Thursday, May 6, at noon. After that, come in Saturday and choose from the buckets."
+
+The second half is the kind part. It gives late people somewhere to go, and it isn't your order book.
+
+Now put that same sentence in four places: your page, your voicemail, your messages and a card on the counter. Same words each time.
+
+If you'd like the order form to close by itself at noon on the 6th, that's a small thing I can build. Waypoint, waypointns.ca
+
+#MothersDay #Florist #SmallBusiness
+
+**Alt text (both sizes):** A florist ties a bouquet of pink flowers on a wooden table. A handwritten card says: Mother’s Day orders close Thursday, May 6, at noon. After that, come in Saturday and choose from the buckets. Headline: “Can I still order for Sunday?” Say the last day once. Example. Waypoint logo.
+
+**Photo:** Pexels 5894085, Anna Shvets
+
+**Checked at:** https://www.law.cornell.edu/uscode/text/36/117
+
+## Fri Jun 18: the bill before the barbecue
+
+**For:** Canada Day, Thursday, July 1
+
+**Pictures:** `waypoint/jun/wp-0618_1.png`, `waypoint/jun/wp-0618_1_story.png`
+
+**Caption**
+
+You're at the lake. The burgers are on. And you're thinking about the bathroom you finished two weeks ago and haven't billed for.
+
+Give it five minutes on Tuesday, June 29, before everyone disappears:
+
+1. Open the list of jobs you've finished.
+2. Send the bills you haven't sent.
+3. Put the due date in the first line, not the last. "Due July 14. Thank you, the tiles look great."
+
+Tuesday, because a bill that lands on a holiday sits under four days of other email.
+
+If there's one you've been avoiding because the amount is awkward, send that one first. The burgers taste better.
+
+And if you'd like bills to go out on their own when a job's marked done, that's what I build. Waypoint, waypointns.ca
+
+#CanadaDay #SelfEmployed #GetPaid
+
+**Alt text (both sizes):** A striped hammock between two trees beside the water. A card says: Tuesday, June 29. Five minutes. 1, open the jobs you’ve finished. 2, send the bills you haven’t sent. 3, put the due date in the first line. Headline: Send the bill before the barbecue. Then you can stop thinking about it. Canada Day is a Thursday. Waypoint logo.
+
+**Photo:** Pexels 12469581, Natalie Dmay
+
+**Checked at:** https://canada-holidays.ca/api/v1/holidays?year=2027
