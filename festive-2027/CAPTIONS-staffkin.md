@@ -23,7 +23,7 @@ Say it to the whole team, not to one person: "If you're fasting this month and a
 
 The rules on time off and breaks for religion are different in each place. Your labour or human rights office can tell you what applies.
 
-From Staffkin, for people who hire and look after small teams. staffkin.com
+From Staffkin, for people who hire and look after a team. staffkin.com
 
 #Ramadan #SmallBusiness #Managers
 
@@ -57,7 +57,7 @@ Two things to sort out this week:
 
 Your province's labour standards page has the rule, and your payroll person can check the numbers. This isn't legal advice.
 
-From Staffkin, hiring and HR help for small teams. staffkin.com
+From Staffkin, hiring and HR help for teams of any size. staffkin.com
 
 #FamilyDay #HeritageDay #SmallBusinessCanada
 
@@ -87,7 +87,7 @@ You can still plan for it:
 
 The rules on time off for faith are different in each place. Your labour or human rights office can tell you what applies.
 
-From Staffkin, for people who look after small teams. staffkin.com
+From Staffkin, for people who look after a team. staffkin.com
 
 #Eid #SmallBusiness #Managers
 
@@ -118,7 +118,7 @@ So send one line this week, before anyone books a train: "We're closed Friday th
 
 Some jobs have their own rules, so check your labour standards page, or ask your payroll person.
 
-From Staffkin, for people who hire and look after small teams. staffkin.com
+From Staffkin, for people who hire and look after a team. staffkin.com
 
 What are you doing with the Monday?
 
@@ -228,7 +228,7 @@ If two people still want the same day, let them sort it out between them first. 
 
 If you're closing on Friday, say whether it's paid, unpaid or a vacation day, before people book the cottage. Your labour standards page or payroll person can tell you what the rules are where you are.
 
-From Staffkin, for people who look after small teams. staffkin.com
+From Staffkin, for people who look after a team. staffkin.com
 
 How do you decide?
 
