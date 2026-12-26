@@ -12,8 +12,8 @@ None. The message is made up.
 
 MEMES
 the-boss-is-a-cow.mp4 uses one real meme picture for about 2 seconds:
-- File: memes/templates/loading-cat.jpg in the private Snortlo repo
-- Its own source there: backup/meme-templates-hd/Loading Cat _ Buffering Cat Template - Buffering, Loading Icon, Searching, Reboot - Chat.jpg
-- Note: that picture was marked as approved for Snortlo only, and the first photographer is not known. If that worries you, use the other version.
+- File: loading-cat.jpg, from the Snortlo meme folder (memes/templates)
+- Source: the "Loading Cat" or "Buffering Cat" meme template
+- Note: the first photographer is not known, so there is no clear permission. If that worries you, use the other version.
 
 the-boss-is-a-cow-no-meme.mp4 uses no meme. The loading circle is our own drawing.
