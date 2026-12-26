@@ -30,7 +30,7 @@ Try this:
 2. Say how long it takes.
 3. Say your time zone.
 
-Slide 4 has the whole message, ready to copy. Or tap your own times and it writes it for you. Free on our site, link in bio.
+Slide 4 has the whole message, ready to copy. Or tap your own times and it writes it for you. Free at neatbookings.com/tools
 
 What's the most messages it ever took you to set one time?
 
@@ -64,7 +64,7 @@ What's your record for back and forth?
 
 **TikTok caption**
 
-How to end "when are you free?" in one message. Free on our site, link in bio. #smallbusinesstips #freelancer
+How to end "when are you free?" in one message. Free at neatbookings.com/tools #smallbusinesstips #freelancer
 
 **Alt text**
 
@@ -100,7 +100,7 @@ Give Sam a way out: "Can't make it? No problem. Tap here to move it."
 
 Put that line in the confirmation, in the reminder the day before, and on your booking page. A moved appointment still pays. An empty one doesn't.
 
-See what your empty spots add up to in a year. Free on our site, link in bio.
+See what your empty spots add up to in a year. Free at neatbookings.com/tools
 
 What's the best excuse you've ever been given?
 
@@ -138,7 +138,7 @@ CAD.
 
 **TikTok caption**
 
-One line that turns a no-show into a Friday booking. Free on our site, link in bio. #smallbusinesstips #appointments
+One line that turns a no-show into a Friday booking. Free at neatbookings.com/tools #smallbusinesstips #appointments
 
 **Alt text**
 
@@ -179,7 +179,7 @@ Leave a gap after each one, because hair doesn't sweep itself.
 
 Then ask three things: name and breed, size, and anything about health or temper. Now "he's a bit nervous" reaches you before he does.
 
-It's all written out in the template. Free on our site, link in bio.
+It's all written out in the template. Free at neatbookings.com/templates
 
 Which breed takes twice as long as people think?
 
@@ -211,7 +211,7 @@ Groomers: what would you add?
 
 **TikTok caption**
 
-Groomers: four visit types, three questions, no wet phone. Free on our site, link in bio. #doggroomer #groomerlife
+Groomers: four visit types, three questions, no wet phone. Free at neatbookings.com/templates #doggroomer #groomerlife
 
 **Alt text**
 
@@ -249,7 +249,7 @@ Three booking mistakes that eat a lesson:
 2. Finding out the subject at the table.
 3. Saying "no worries!" to every late cancel, until you do have worries.
 
-The fixes are on the slides, word for word. The page that asks the questions for you is already written. Free on our site, link in bio.
+The fixes are on the slides, word for word. The page that asks the questions for you is already written. Free at neatbookings.com/templates
 
 What do students always forget to bring?
 
@@ -283,7 +283,7 @@ What do you ask before a first lesson?
 
 **TikTok caption**
 
-3 booking mistakes tutors make, and the exact words to fix them. Free on our site, link in bio. #tutor #tutoringtips
+3 booking mistakes tutors make, and the exact words to fix them. Free at neatbookings.com/templates #tutor #tutoringtips
 
 **Alt text**
 
@@ -325,7 +325,7 @@ Put the link here:
 
 Each one has a line to go with it on the slides. Only have ten minutes? Do 3, 4 and 5.
 
-Works with any booking link. Free on our site, link in bio.
+Works with any booking link. Free at neatbookings.com/tools
 
 Where do most of your bookings come from?
 
@@ -363,7 +363,7 @@ Which one do you already do?
 
 **TikTok caption**
 
-6 places your booking link should be, and what to say in each. Free on our site, link in bio. #smallbusinesstips #bookings
+6 places your booking link should be, and what to say in each. Free at neatbookings.com/tools #smallbusinesstips #bookings
 
 **Alt text**
 
@@ -403,7 +403,7 @@ It's B, and your customers know it too.
 
 Your name or the shop's? If people ask for you, use your name. If they ask for the shop, use the shop. It still fits when you hire someone.
 
-See if yours is free. Free on our site, link in bio.
+See if yours is free. Free at neatbookings.com/tools
 
 What would yours be?
 
@@ -438,7 +438,7 @@ Would you go with your name or the shop's?
 
 **TikTok caption**
 
-Can you say your booking link over a hair dryer? Quick quiz. Free on our site, link in bio. #smallbusinesstips #salonowner
+Can you say your booking link over a hair dryer? Quick quiz. Free at neatbookings.com/tools #smallbusinesstips #salonowner
 
 **Alt text**
 

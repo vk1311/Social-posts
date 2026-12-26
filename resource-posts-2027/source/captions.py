@@ -6,6 +6,8 @@ LINK='Free on our site, link in bio.'
 P=[]  # brand,id,date,title,resource,url,hook,story,format,next,feeling,ig,fb,li,tt,sources,photo
 def post(*a):P.append(a)
 exec(open('captions_data.py').read())
+# NeatBookings posts go out on Waypoint's pages, whose bio link is Waypoint's: name the address instead.
+P=[p[:11]+tuple(t.replace(LINK,'Free at neatbookings.com/'+('templates' if 'neatbookings.com/templates' in p[5] else 'tools')) for t in p[11:15])+p[15:] if p[0]=='nb' else p for p in P]
 NUM=set('ABC123456789')
 def say(x,n):
     h=' '.join(t if t[-1] in '.?!:”"' else t+'.' for t in x['h']);m=[];q=None
@@ -33,6 +35,6 @@ for k,(N,f) in NAME.items():
     body='\n'.join(block(p) for p in P if p[0]==k)
     path=f'../CAPTIONS-{f}.md'
     if k=='sk':
-        old=open(path).read();i=old.find('\n## Tue Jan 12');old=old[:i+1] if i>0 else old.rstrip()+'\n\n'
+        old=open(path).read();i=old.find('\n## Sat Jan 16');old=old[:i+1] if i>0 else old.rstrip()+'\n\n'
     else: old=f'# {N}: resource posts 2027\n\nDRAFT. Nothing here is posted, scheduled or approved. Dates are suggestions.\n\nFeed pictures are 1080 x 1350 (4:5). Story pictures are 1080 x 1920 (9:16) and end in `_story`.\n\n'
     open(path,'w').write(old+body)

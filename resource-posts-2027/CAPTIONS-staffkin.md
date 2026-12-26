@@ -89,7 +89,7 @@ General information, not legal advice. Check with the CRA, your workers' comp bo
 
 **Photos:** none. The pages in the pictures are the real PDFs.
 
-## Tue Jan 12: the first-day paper pile
+## Sat Jan 16: the first-day paper pile
 
 **Resource:** the new employee paperwork checklist, staffkin.com/guides/new-employee-paperwork (free, no sign-up)
 

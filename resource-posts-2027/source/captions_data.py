@@ -1,7 +1,7 @@
 NP='none. The pages in the pictures are real screens.'
 LAW='General information, not legal advice.'
 E1='evenings back, and the people decisions stay yours'
-post('sk','sk-0112-paperwork','Tue Jan 12','the first-day paper pile','the new employee paperwork checklist','staffkin.com/guides/new-employee-paperwork','28 (bold)','Problem and fix','Checklist to save, 5 slides','Print the checklist',E1,
+post('sk','sk-0112-paperwork','Sat Jan 16','the first-day paper pile','the new employee paperwork checklist','staffkin.com/guides/new-employee-paperwork','28 (bold)','Problem and fix','Checklist to save, 5 slides','Print the checklist',E1,
 """New hire starts Monday. You're good at the welcome part. The paper part is in three drawers.
 
 Before the first day: a signed offer, anything your province wants in writing, and an email that says when to come and who to ask for.

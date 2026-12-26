@@ -9,7 +9,7 @@ The suggested dates match the list file behind each brand's /links page. If you 
 | Brand | Suggested date | Post | Free resource |
 | --- | --- | --- | --- |
 | Staffkin | Mon Jan 4 | the free 2027 HR calendar | staffkin.com/compliance-calendar |
-| Staffkin | Tue Jan 12 | the first-day paper pile | staffkin.com/guides/new-employee-paperwork |
+| Staffkin | Sat Jan 16 | the first-day paper pile | staffkin.com/guides/new-employee-paperwork |
 | Staffkin | Mon Jan 25 | a letter for the landlord | staffkin.com/tools/hr-letter-maker |
 | Staffkin | Wed Feb 10 | the workers' comp report | staffkin.com/wcb-premium-calculator |
 | Staffkin | Mon Feb 22 | “We’ll manage” | staffkin.com/tools/hiring-delay-cost |
@@ -36,6 +36,8 @@ The suggested dates match the list file behind each brand's /links page. If you 
 | NeatBookings | Tue Mar 9 | your name or the shop’s name | neatbookings.com/tools/booking-link-name-checker |
 
 **HOLD** means: do not post until the "Days your team may be marking" section is live on staffkin.com/compliance-calendar.
+
+NeatBookings has no social pages of its own. Its posts go out on Waypoint’s pages, so its captions name neatbookings.com instead of “link in bio”.
 
 Captions: `CAPTIONS-staffkin.md`, `CAPTIONS-keegix.md`, `CAPTIONS-waypoint.md`, `CAPTIONS-neatbookings.md`.
 
