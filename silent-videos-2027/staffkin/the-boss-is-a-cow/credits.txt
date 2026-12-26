@@ -1,0 +1,19 @@
+PEXELS VIDEOS
+Free to use under the Pexels licence (pexels.com/license)
+- 33421728: a brown and white cow in a field, by David Pickup |  Advertising & Marketing  🇬🇧
+  https://www.pexels.com/video/brown-and-white-cows-grazing-in-pasture-33421728/
+- 41829461: a light brown cow in a green field, by Olha Lytvynenko
+  https://www.pexels.com/video/close-up-of-cows-in-green-field-41829461/
+- 14875421: a brown calf by a fence, by David C Murray
+  https://www.pexels.com/video/a-curious-brown-calf-near-the-barbed-wire-fence-14875421/
+
+SCREENS
+None. The message is made up.
+
+MEMES
+the-boss-is-a-cow.mp4 uses one real meme picture for about 2 seconds:
+- File: memes/templates/loading-cat.jpg in the private Snortlo repo
+- Its own source there: backup/meme-templates-hd/Loading Cat _ Buffering Cat Template - Buffering, Loading Icon, Searching, Reboot - Chat.jpg
+- Note: that picture was marked as approved for Snortlo only, and the first photographer is not known. If that worries you, use the other version.
+
+the-boss-is-a-cow-no-meme.mp4 uses no meme. The loading circle is our own drawing.
