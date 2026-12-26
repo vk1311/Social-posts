@@ -165,7 +165,7 @@ Three things to do before then:
 
 Some jobs have their own overtime rules, so check yours with Nova Scotia Labour Standards or your payroll person. This isn't legal advice.
 
-From Staffkin, made in Nova Scotia for small teams. staffkin.com
+From Staffkin, made in Nova Scotia. staffkin.com
 
 #NovaScotia #Overtime #SmallBusiness
 
