@@ -17,5 +17,5 @@ module.exports={
 'kg-0208':{slides:[card('kg','glass',`<h1>Don’t pack it.<br><em>We have it.</em></h1>${sub('One message, and there’s room for the dog.')}`,pack,'Example list')]},
 'kg-0226':{slides:[card('kg','',`<h1>It’s raining, <em>and it’s only Tuesday.</em></h1>`,wetd,'Example. Write your own four.')]},
 'wp-0226':{slides:[card('wp','cloud',`<h1>The Eid orders are in five different chats. <em>Four lines fix that.</em></h1>`,eid,'Example')]},
-...(fs.existsSync(P+'/field-crop.jpg')?{'jj-0211':{slides:[jj(P+'/field-crop.jpg','30% 30%','Happy <em>Vasant Panchami</em>','વસંત પંચમીની હાર્દિક શુભેચ્છાઓ','Wishing you a bright spring and green fields.')]}}:{}),
+...(fs.existsSync(P+'/mustard.jpg')?{'jj-0211':{slides:[jj(P+'/mustard.jpg','center 60%','Happy <em>Vasant Panchami</em>','વસંત પંચમીની હાર્દિક શુભેચ્છાઓ','Wishing you a bright spring and green fields.')]}}:{}),
 };

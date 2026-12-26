@@ -66,4 +66,5 @@ const card=(b,look,head,main,foot,extra='')=>st=>{const r=x=>typeof x=='function
  return `<div class="c ${b} ${look} ${st?'st':''}">${extra?r(extra):''}<div class="h">${r(head)}</div><div class="m">${r(main)}</div><div class="f">${logo(b,['navy','ind','ink'].includes(look))}<div>${r(foot)}</div></div></div>`};
 // JJ Pumps greeting: jj(photo file, focus, small line, title html, Gujarati line, wish)
 const jj=(photo,pos,title,guj,wish)=>st=>`<div class="jj ${st?'st':''}"><div class="ph" style="background-image:url(file://${photo});background-position:${pos}"></div><div class="h tx"><h1>${title}</h1><p class="g" lang="gu">${guj}</p><p class="w">${wish}</p></div><div class="f ft" style="height:auto"><div>Call or WhatsApp<b>+91 92271 06108</b></div><img src="file://${A}/jj.png" height="150"></div></div>`;
+const JJBAL='.jj p{text-wrap:balance}';
 module.exports={jj,nmark,css,card,dots,logo,kmark,A};
