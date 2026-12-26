@@ -1,7 +1,7 @@
 NP='none. The pages in the pictures are real screens.'
 LAW='General information, not legal advice.'
 E1='evenings back, and the people decisions stay yours'
-post('sk','sk-0112-paperwork','Sat Jan 16','the first-day paper pile','the new employee paperwork checklist','staffkin.com/guides/new-employee-paperwork','28 (bold)','Problem and fix','Checklist to save, 5 slides','Print the checklist',E1,
+post('sk','sk-0112-paperwork','Fri Jan 22','the first-day paper pile','the new employee paperwork checklist','staffkin.com/guides/new-employee-paperwork','28 (bold)','Problem and fix','Checklist to save, 5 slides','Print the checklist',E1,
 """New hire starts Monday. You're good at the welcome part. The paper part is in three drawers.
 
 Before the first day: a signed offer, anything your province wants in writing, and an email that says when to come and who to ask for.
@@ -85,7 +85,7 @@ Which letter do you get asked for the most?
 """+LAW,
 """Your employee needs a letter for the landlord. It takes four facts. Here's one filled in. """+LINK+""" #smallbusinesscanada #hrtips""",
 [],NP+' Maple & Main Bakery and Priya Sampson are made up.')
-post('sk','sk-0210-payroll-report','Wed Feb 10',"the workers' comp report","the workers' comp premium calculator",'staffkin.com/wcb-premium-calculator','18 (warning)','Teach one thing','Quick quiz, 5 slides','Work out your own premium',E1,
+post('sk','sk-0210-payroll-report','Fri Feb 19',"the workers' comp report","the workers' comp premium calculator",'staffkin.com/wcb-premium-calculator','18 (warning)','Teach one thing','Quick quiz, 5 slides','Work out your own premium',E1,
 """Quick quiz. Someone in Nova Scotia earned $95,000 in 2026. How much of it do you pay workers' comp premiums on?
 
 A) All of it
@@ -272,7 +272,7 @@ CAD. Check your province's minimum wage before you set pay.""",
 post('sk','sk-hold-team-days','HOLD, no date','days your team may be marking','the inclusion days on the 2027 HR calendar','staffkin.com/compliance-calendar','20 (warning)','Product','Checklist to save, 5 slides','Open the calendar','No awkward clash on the schedule',
 """You booked the big meeting for October 11. It's Thanksgiving. It's also Yom Kippur.
 
-Easy to miss. Easy to fix, if you see it in January.
+Easy to miss. Easy to fix, if you see it early.
 
 Our free 2027 HR calendar now has a second part: days your team may be marking. Religious and cultural days, International Women's Day, Pride, the National Day for Truth and Reconciliation and more. One useful line beside each.
 
@@ -310,7 +310,7 @@ staffkin.com/compliance-calendar""",
 ['International Women’s Day and the National Day for Truth and Reconciliation: https://www.canada.ca/en/canadian-heritage/services/important-commemorative-days.html','Eid al-Fitr: https://fiqhcouncil.org/calendar/','Yom Kippur: https://www.hebcal.com/holidays/2027','Diwali and Bandi Chhor Divas: https://www.torontomu.ca/humanrights/religious-indigenous-and-spiritual-observances/2027-calendar/'],NP)
 
 K1='guests get answers while the host sleeps'
-post('kg','kg-0108-checkout','Fri Jan 8','the last-morning chore list','the checkout checklist maker','keegix.com/tools/checkout-checklist','17 (warning)','Before and after','Before and after, 5 slides','Make your list',K1,
+post('kg','kg-0108-checkout','Sun Jan 24','the last-morning chore list','the checkout checklist maker','keegix.com/tools/checkout-checklist','17 (warning)','Before and after','Before and after, 5 slides','Make your list',K1,
 """Strip the beds. Start a wash. Vacuum. Take the bins to the road.
 
 They paid for a holiday, and the last morning was a shift.
@@ -543,8 +543,8 @@ What's the kindest thing you've written while annoyed?""",
 """Two stars. Breathe. Then post this one instead. """+LINK+""" #vacationrental #hosttips""",[],'none. The review and the reply are made up.')
 
 W1='a quiet phone, everything in one place'
-post('wp','wp-0105-who-owes-you','Tue Jan 5','who still owes you','the free Excel templates (invoice tracker)','waypointns.ca/free-tools/excel-templates','24 (callout)','Problem and fix','A screen of the tool doing its job, 5 slides','Download the sheet',W1,
-"""First week back. Somewhere in your truck, your inbox and one coat pocket is the money people owe you.
+post('wp','wp-0105-who-owes-you','Mon Jan 18','who still owes you','the free Excel templates (invoice tracker)','waypointns.ca/free-tools/excel-templates','24 (callout)','Problem and fix','A screen of the tool doing its job, 5 slides','Download the sheet',W1,
+"""Somewhere in your truck, your inbox and one coat pocket is the money people owe you.
 
 Four piles:
 Not due yet. Leave it.
@@ -570,7 +570,7 @@ No sign-up. It's one of 30.
 waypointns.ca/free-tools/excel-templates""",
 """Getting paid late is often a sorting problem before it's a money problem.
 
-How we'd sort it, the first week of January:
+How we'd sort it before the month ends:
 - Not due yet: leave it alone.
 - 1 to 30 days late: a short, friendly email with one question in it.
 - 31 to 60 days: a phone call.
@@ -582,7 +582,7 @@ waypointns.ca/free-tools/excel-templates
 
 When do you pick up the phone?""",
 """Four piles. One free Excel sheet. No Sunday night. """+LINK+""" #smallbusinesscanada #excel""",[],NP+' The numbers are the sample data in the sheet.')
-post('wp','wp-0115-hourly-rate','Fri Jan 15','working 45, charging for 25','the hourly rate calculator','waypointns.ca/free-tools/hourly-rate-calculator','21 (callout)','Counting it out','One worked example, 5 slides','Work out your rate',W1,
+post('wp','wp-0115-hourly-rate','Thu Jan 28','working 45, charging for 25','the hourly rate calculator','waypointns.ca/free-tools/hourly-rate-calculator','21 (callout)','Counting it out','One worked example, 5 slides','Work out your rate',W1,
 """You worked 45 hours this week. You can bill for 25 of them.
 
 The rest was quotes, driving, chasing parts and one very long phone call.
@@ -720,7 +720,7 @@ What do you do now, and does it work?
 
 CAD. For the exact wording of your terms, check with a lawyer.""",
 """$30 fee after, or $30 deposit before? One of them keeps your day full. """+LINK+""" #smallbusinesscanada #appointments""",[],NP)
-post('wp','wp-0217-late-interest','Wed Feb 17','“2% a month”','the deposit and late fee calculator','waypointns.ca/free-tools/deposit-and-late-fee-calculator','9 (false statement)','Teach one thing','A mistake and its fix, 5 slides','Copy your line',W1,
+post('wp','wp-0217-late-interest','Mon Feb 22','“2% a month”','the deposit and late fee calculator','waypointns.ca/free-tools/deposit-and-late-fee-calculator','9 (false statement)','Teach one thing','A mistake and its fix, 5 slides','Copy your line',W1,
 """Look at the bottom of your last invoice. Does it say "Late payments: 2% a month"?
 
 The rate is fine. Half of it is missing.
@@ -802,7 +802,7 @@ waypointns.ca/time-check
 What would be at the top of your list?""",
 """5 days to get your evenings back. Day 1 is just counting. """+LINK+""" #smallbusinesscanada #trades""",[],NP)
 
-post('nb','nb-0106-free-times','Wed Jan 6','“When are you free?”','the availability message maker','neatbookings.com/tools/availability-message-generator','23 (callout)','Before and after','Before and after, 5 slides','Copy your message',W1,
+post('nb','nb-0106-free-times','Tue Jan 19','“When are you free?”','the availability message maker','neatbookings.com/tools/availability-message-generator','23 (callout)','Before and after','Before and after, 5 slides','Copy your message',W1,
 """"When are you free?"
 "Most days! You?"
 "Thursday?"
@@ -841,7 +841,7 @@ neatbookings.com/tools/availability-message-generator
 
 What's your record for back and forth?""",
 """How to end "when are you free?" in one message. """+LINK+""" #smallbusinesstips #freelancer""",[],NP)
-post('nb','nb-0114-no-show','Thu Jan 14','the line that moves a no-show','the no-show cost calculator','neatbookings.com/tools/no-show-cost-calculator','11 (comparison)','Teach one thing','One line to copy, 5 slides','Try your numbers',W1,
+post('nb','nb-0114-no-show','Fri Jan 29','the line that moves a no-show','the no-show cost calculator','neatbookings.com/tools/no-show-cost-calculator','11 (comparison)','Teach one thing','One line to copy, 5 slides','Try your numbers',W1,
 """2:00 came. Sam didn't.
 
 Maybe Sam forgot. Maybe Sam remembered at 1:50, felt bad, and hid.
@@ -918,7 +918,7 @@ neatbookings.com/templates/dog-groomers
 
 Groomers: what would you add?""",
 """Groomers: four visit types, three questions, no wet phone. """+LINK+""" #doggroomer #groomerlife""",[],'Pexels 19145899, Goochie Poochie Grooming')
-post('nb','nb-0202-tutor','Tue Feb 2','3 booking mistakes for tutors','the tutor booking page template','neatbookings.com/templates/tutors','20 (warning)','A mistake and its fix','3 mistakes and their fixes, 5 slides','See the template',W1,
+post('nb','nb-0202-tutor','Wed Mar 3','3 booking mistakes for tutors','the tutor booking page template','neatbookings.com/templates/tutors','20 (warning)','A mistake and its fix','3 mistakes and their fixes, 5 slides','See the template',W1,
 """"Oh, was it algebra today?"
 
 You prepared fractions.
@@ -1000,7 +1000,7 @@ neatbookings.com/tools/best-time-to-share-your-booking-link
 
 Which one do you already do?""",
 """6 places your booking link should be, and what to say in each. """+LINK+""" #smallbusinesstips #bookings""",[],NP)
-post('nb','nb-0309-link-name','Tue Mar 9','your name or the shop’s name','the booking link name checker','neatbookings.com/tools/booking-link-name-checker','14 (comparison)','Teach one thing','Quick quiz, 5 slides','Check your name',W1,
+post('nb','nb-0309-link-name','Thu Mar 11','your name or the shop’s name','the booking link name checker','neatbookings.com/tools/booking-link-name-checker','14 (comparison)','Teach one thing','Quick quiz, 5 slides','Check your name',W1,
 """Say your booking link out loud. Now imagine saying it over a hair dryer.
 
 Quick quiz. Which one works on the phone?

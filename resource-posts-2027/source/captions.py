@@ -35,6 +35,6 @@ for k,(N,f) in NAME.items():
     body='\n'.join(block(p) for p in P if p[0]==k)
     path=f'../CAPTIONS-{f}.md'
     if k=='sk':
-        old=open(path).read();i=old.find('\n## Sat Jan 16');old=old[:i+1] if i>0 else old.rstrip()+'\n\n'
+        old=open(path).read();i=old.find('\n## Fri Jan 22');old=old[:i+1] if i>0 else old.rstrip()+'\n\n'
     else: old=f'# {N}: resource posts 2027\n\nDRAFT. Nothing here is posted, scheduled or approved. Dates are suggestions.\n\nFeed pictures are 1080 x 1350 (4:5). Story pictures are 1080 x 1920 (9:16) and end in `_story`.\n\n'
     open(path,'w').write(old+body)

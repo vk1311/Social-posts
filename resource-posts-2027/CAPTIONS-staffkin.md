@@ -4,7 +4,7 @@ DRAFT. Nothing here is posted, scheduled or approved. Dates are suggestions.
 
 Feed pictures are 1080 x 1350 (4:5). Story pictures are 1080 x 1920 (9:16) and end in `_story`.
 
-## Mon Jan 4: the free 2027 HR calendar
+## Mon Jan 18: the free 2027 HR calendar
 
 **Resource:** the 2027 HR calendar, staffkin.com/compliance-calendar/ (free, no sign-up, one PDF for federal employers and one for each province and territory)
 
@@ -21,11 +21,11 @@ Feed pictures are 1080 x 1350 (4:5). Story pictures are 1080 x 1920 (9:16) and e
 
 **Instagram caption**
 
-It's the first Monday of the year. Somebody has already asked about February.
+January's half gone. Somebody has already asked about February.
 
 Here are the first four dates:
 
-Jan 1: new EI and CPP rates. Check your payroll before the first pay run.
+Jan 1: new EI and CPP rates. Check that your payroll is using them.
 Feb 15: a paid holiday in eight provinces.
 Feb 28: the yearly payroll report for workers' comp in Alberta, B.C., Saskatchewan, N.W.T. and Nunavut. Elsewhere, check your board.
 Mar 1: T4 slips and summary.
@@ -89,7 +89,7 @@ General information, not legal advice. Check with the CRA, your workers' comp bo
 
 **Photos:** none. The pages in the pictures are the real PDFs.
 
-## Sat Jan 16: the first-day paper pile
+## Fri Jan 22: the first-day paper pile
 
 **Resource:** the new employee paperwork checklist, staffkin.com/guides/new-employee-paperwork (free, no sign-up)
 
@@ -245,7 +245,7 @@ Story: “Can you write me a letter for the landlord?” Yes. In about four line
 
 **Photo:** none. The pages in the pictures are real screens. Maple & Main Bakery and Priya Sampson are made up.
 
-## Wed Feb 10: the workers' comp report
+## Fri Feb 19: the workers' comp report
 
 **Resource:** the workers' comp premium calculator, staffkin.com/wcb-premium-calculator (free, no sign-up)
 
@@ -596,7 +596,7 @@ Story: “When do I get a raise?” Turn your budget into steps you can show peo
 
 You booked the big meeting for October 11. It's Thanksgiving. It's also Yom Kippur.
 
-Easy to miss. Easy to fix, if you see it in January.
+Easy to miss. Easy to fix, if you see it early.
 
 Our free 2027 HR calendar now has a second part: days your team may be marking. Religious and cultural days, International Women's Day, Pride, the National Day for Truth and Reconciliation and more. One useful line beside each.
 

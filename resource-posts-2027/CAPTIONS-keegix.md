@@ -4,76 +4,6 @@ DRAFT. Nothing here is posted, scheduled or approved. Dates are suggestions.
 
 Feed pictures are 1080 x 1350 (4:5). Story pictures are 1080 x 1920 (9:16) and end in `_story`.
 
-## Fri Jan 8: the last-morning chore list
-
-**Resource:** the checkout checklist maker, keegix.com/tools/checkout-checklist (free, no sign-up)
-
-**Pictures:** `keegix/kg-0108-checkout_1.png` to `_5.png`. Story: `keegix/kg-0108-checkout_1_story.png`
-
-- Hook: 17 (warning)
-- Story type: Before and after
-- Format: Before and after, 5 slides
-- Next step: Make your list
-- Feeling: guests get answers while the host sleeps
-
-**Instagram caption**
-
-Strip the beds. Start a wash. Vacuum. Take the bins to the road.
-
-They paid for a holiday, and the last morning was a shift.
-
-Ask for things that take a second. Towels in the tub. Dishes in the sink. Lights off, windows locked, key back in the lockbox. Your cleaner does the rest anyway.
-
-Swipe for the whole list. Then tick your own and print it.
-
-Free on our site, link in bio.
-
-What's on your list that shouldn't be?
-
-#VacationRental #HostTips #ShortTermRental
-
-**Facebook caption**
-
-Hosts, look at your checkout list for a minute. How many of those jobs would you do on the last morning of your own holiday?
-
-Keep the ones that take a second: towels in the tub, dishes in the sink, windows locked.
-
-Tick the steps you want and print the list. Free, no sign-up.
-
-keegix.com/tools/checkout-checklist
-
-**LinkedIn caption**
-
-The checkout list is the last thing a guest reads from you, usually while holding a suitcase and somebody's shoes.
-
-A short one gets done. A long one gets photographed.
-
-What we'd keep: used dishes in the sink, towels in the tub, garbage in the indoor bins, lights off, heat back to normal, windows locked, keys back in the lockbox.
-
-What we'd drop: beds, laundry, vacuuming and a walk to the road with the bins.
-
-The checklist maker is free. Tick the steps, print the page.
-
-keegix.com/tools/checkout-checklist
-
-If you host: what's the one thing you really need done before they go?
-
-**TikTok caption**
-
-Would you do laundry on the last day of your holiday? Seven small things to ask for. Free on our site, link in bio. #vacationrental #hosttips
-
-**Alt text**
-
-1. Stop asking guests to strip the beds if you want them to come back. Strip the beds. Start the laundry. Vacuum. Take the bins to the road. They paid for a holiday. Then you gave them a shift.
-2. Ask for things that take a second. Before: Strip the beds and start a wash. After: Leave used towels in the bathtub. Before: Take the garbage to the road. After: Put garbage in the indoor bins.
-3. Seven small things. That is the whole list. Screen of the checkout list, with boxes to tick.
-4. Three ways to get it done. 1: Say the time first. It is the one thing they look for. 2: Put it where they stand: by the door, or on their phone. 3: Say thanks at the end. People do more for a host who is nice about it.
-5. Tick the steps. Print the list. Free, no sign-up. What’s on your list that shouldn’t be? Screen of the checkout list, with boxes to tick. Address: keegix.com/tools/checkout-checklist.
-
-Story: Nobody wants to do laundry on the last day. Make a checkout list guests will really do. Screen of the checkout list, with boxes to tick.
-
-**Photo:** none. The pages in the pictures are real screens.
-
 ## Mon Jan 18: 7 house rules to copy
 
 **Resource:** the house rules maker, keegix.com/tools/house-rules-generator (free, no sign-up)
@@ -222,6 +152,76 @@ Snow tonight. Guests too. Send them this first. Free on our site, link in bio. #
 Story: Guests arrive tonight. So does the snow. Copy the winter arrival instructions and fill in the blanks. Screen of the winter arrival page, with blanks to fill in.
 
 **Photo:** Pexels 17651159, Daniel Guti
+
+## Sun Jan 24: the last-morning chore list
+
+**Resource:** the checkout checklist maker, keegix.com/tools/checkout-checklist (free, no sign-up)
+
+**Pictures:** `keegix/kg-0108-checkout_1.png` to `_5.png`. Story: `keegix/kg-0108-checkout_1_story.png`
+
+- Hook: 17 (warning)
+- Story type: Before and after
+- Format: Before and after, 5 slides
+- Next step: Make your list
+- Feeling: guests get answers while the host sleeps
+
+**Instagram caption**
+
+Strip the beds. Start a wash. Vacuum. Take the bins to the road.
+
+They paid for a holiday, and the last morning was a shift.
+
+Ask for things that take a second. Towels in the tub. Dishes in the sink. Lights off, windows locked, key back in the lockbox. Your cleaner does the rest anyway.
+
+Swipe for the whole list. Then tick your own and print it.
+
+Free on our site, link in bio.
+
+What's on your list that shouldn't be?
+
+#VacationRental #HostTips #ShortTermRental
+
+**Facebook caption**
+
+Hosts, look at your checkout list for a minute. How many of those jobs would you do on the last morning of your own holiday?
+
+Keep the ones that take a second: towels in the tub, dishes in the sink, windows locked.
+
+Tick the steps you want and print the list. Free, no sign-up.
+
+keegix.com/tools/checkout-checklist
+
+**LinkedIn caption**
+
+The checkout list is the last thing a guest reads from you, usually while holding a suitcase and somebody's shoes.
+
+A short one gets done. A long one gets photographed.
+
+What we'd keep: used dishes in the sink, towels in the tub, garbage in the indoor bins, lights off, heat back to normal, windows locked, keys back in the lockbox.
+
+What we'd drop: beds, laundry, vacuuming and a walk to the road with the bins.
+
+The checklist maker is free. Tick the steps, print the page.
+
+keegix.com/tools/checkout-checklist
+
+If you host: what's the one thing you really need done before they go?
+
+**TikTok caption**
+
+Would you do laundry on the last day of your holiday? Seven small things to ask for. Free on our site, link in bio. #vacationrental #hosttips
+
+**Alt text**
+
+1. Stop asking guests to strip the beds if you want them to come back. Strip the beds. Start the laundry. Vacuum. Take the bins to the road. They paid for a holiday. Then you gave them a shift.
+2. Ask for things that take a second. Before: Strip the beds and start a wash. After: Leave used towels in the bathtub. Before: Take the garbage to the road. After: Put garbage in the indoor bins.
+3. Seven small things. That is the whole list. Screen of the checkout list, with boxes to tick.
+4. Three ways to get it done. 1: Say the time first. It is the one thing they look for. 2: Put it where they stand: by the door, or on their phone. 3: Say thanks at the end. People do more for a host who is nice about it.
+5. Tick the steps. Print the list. Free, no sign-up. What’s on your list that shouldn’t be? Screen of the checkout list, with boxes to tick. Address: keegix.com/tools/checkout-checklist.
+
+Story: Nobody wants to do laundry on the last day. Make a checkout list guests will really do. Screen of the checkout list, with boxes to tick.
+
+**Photo:** none. The pages in the pictures are real screens.
 
 ## Mon Feb 1: “Could we stay until 2?”
 

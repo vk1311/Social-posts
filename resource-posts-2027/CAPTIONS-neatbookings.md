@@ -4,7 +4,7 @@ DRAFT. Nothing here is posted, scheduled or approved. Dates are suggestions.
 
 Feed pictures are 1080 x 1350 (4:5). Story pictures are 1080 x 1920 (9:16) and end in `_story`.
 
-## Wed Jan 6: “When are you free?”
+## Tue Jan 19: “When are you free?”
 
 **Resource:** the availability message maker, neatbookings.com/tools/availability-message-generator (free, no sign-up)
 
@@ -75,80 +75,6 @@ How to end "when are you free?" in one message. Free at neatbookings.com/tools #
 5. Pick your times. Copy the message. Free, no sign-up. What’s the most messages it ever took you to set one time? Screen of the finished message, ready to copy. Address: neatbookings.com/tools.
 
 Story: “When are you free?” Tap your times and copy a message that ends the back and forth. Screen of the finished message, ready to copy.
-
-**Photo:** none. The pages in the pictures are real screens.
-
-## Thu Jan 14: the line that moves a no-show
-
-**Resource:** the no-show cost calculator, neatbookings.com/tools/no-show-cost-calculator (free, no sign-up)
-
-**Pictures:** `neatbookings/nb-0114-no-show_1.png` to `_5.png`. Story: `neatbookings/nb-0114-no-show_1_story.png`
-
-- Hook: 11 (comparison)
-- Story type: Teach one thing
-- Format: One line to copy, 5 slides
-- Next step: Try your numbers
-- Feeling: a quiet phone, everything in one place
-
-**Instagram caption**
-
-2:00 came. Sam didn't.
-
-Maybe Sam forgot. Maybe Sam remembered at 1:50, felt bad, and hid.
-
-Give Sam a way out: "Can't make it? No problem. Tap here to move it."
-
-Put that line in the confirmation, in the reminder the day before, and on your booking page. A moved appointment still pays. An empty one doesn't.
-
-See what your empty spots add up to in a year. Free at neatbookings.com/tools
-
-What's the best excuse you've ever been given?
-
-#SmallBusinessTips #Appointments #NoShow
-
-**Facebook caption**
-
-Here's a line to add to your next reminder:
-
-"Can't make it? No problem. Tap here to move it."
-
-Some people don't cancel because they feel bad about it. Make it easy, and you get the spot back in time to fill it.
-
-Curious what empty spots come to in a year? Free calculator, no sign-up.
-
-neatbookings.com/tools/no-show-cost-calculator
-
-**LinkedIn caption**
-
-We talk about no-shows as if they're rude. Sometimes they're just embarrassed.
-
-Someone's day falls apart, they feel bad about cancelling, and the easiest thing is to say nothing. So give them something easier.
-
-"Can't make it? No problem. Tap here to move it."
-
-Three places for it: the confirmation, the reminder the day before, and next to your cancellation rule.
-
-If you want to know what's at stake, our made-up example is two no-shows a week at $70. Over 46 weeks that's $6,440. Yours may be much smaller. The calculator is free.
-
-neatbookings.com/tools/no-show-cost-calculator
-
-What do your reminders say now?
-
-CAD.
-
-**TikTok caption**
-
-One line that turns a no-show into a Friday booking. Free at neatbookings.com/tools #smallbusinesstips #appointments
-
-**Alt text**
-
-1. The difference between a no-show and a moved appointment comes down to one line. 2:00. Sam. Didn’t come. 2:00. Sam. Moved to Friday.
-2. Here’s the line. “Can’t make it? No problem. Tap here to move it.” Some people feel bad about cancelling, so they say nothing. Give them an easy way out.
-3. Where to put it. 1: In the message that confirms the booking. 2: In the reminder, the day before. That is when plans break. 3: On the booking page, next to your cancellation rule. Make moving easier than disappearing.
-4. What empty spots add up to. No-shows a week. 2: Weeks you work. × 46. Empty spots. 92. at $70 each. $6,440. Made-up example. CAD. Two a week might be high for you, or low.
-5. Try it with your last month. Free, no sign-up. What’s the best excuse you’ve ever been given? Screen of the no-show calculator, showing $6,440 a year. Address: neatbookings.com/tools.
-
-Story: 2:00 came. Sam didn’t. See what empty spots add up to in a year, with your own numbers. Made-up example. CAD. Screen of the no-show calculator, showing $6,440 a year.
 
 **Photo:** none. The pages in the pictures are real screens.
 
@@ -225,77 +151,79 @@ Story: Wet dog. Ringing phone. A booking page for groomers, with the visit types
 
 **Photo:** Pexels 19145899, Goochie Poochie Grooming
 
-## Tue Feb 2: 3 booking mistakes for tutors
+## Fri Jan 29: the line that moves a no-show
 
-**Resource:** the tutor booking page template, neatbookings.com/templates/tutors (free, no sign-up)
+**Resource:** the no-show cost calculator, neatbookings.com/tools/no-show-cost-calculator (free, no sign-up)
 
-**Pictures:** `neatbookings/nb-0202-tutor_1.png` to `_5.png`. Story: `neatbookings/nb-0202-tutor_1_story.png`
+**Pictures:** `neatbookings/nb-0114-no-show_1.png` to `_5.png`. Story: `neatbookings/nb-0114-no-show_1_story.png`
 
-- Hook: 20 (warning)
-- Story type: A mistake and its fix
-- Format: 3 mistakes and their fixes, 5 slides
-- Next step: See the template
+- Hook: 11 (comparison)
+- Story type: Teach one thing
+- Format: One line to copy, 5 slides
+- Next step: Try your numbers
 - Feeling: a quiet phone, everything in one place
 
 **Instagram caption**
 
-"Oh, was it algebra today?"
+2:00 came. Sam didn't.
 
-You prepared fractions.
+Maybe Sam forgot. Maybe Sam remembered at 1:50, felt bad, and hid.
 
-Three booking mistakes that eat a lesson:
+Give Sam a way out: "Can't make it? No problem. Tap here to move it."
 
-1. "See you Tuesday!" with no word about what to bring.
-2. Finding out the subject at the table.
-3. Saying "no worries!" to every late cancel, until you do have worries.
+Put that line in the confirmation, in the reminder the day before, and on your booking page. A moved appointment still pays. An empty one doesn't.
 
-The fixes are on the slides, word for word. The page that asks the questions for you is already written. Free at neatbookings.com/templates
+See what your empty spots add up to in a year. Free at neatbookings.com/tools
 
-What do students always forget to bring?
+What's the best excuse you've ever been given?
 
-#Tutor #TutoringTips #SmallBusinessTips
+#SmallBusinessTips #Appointments #NoShow
 
 **Facebook caption**
 
-Taking on more students this term?
+Here's a line to add to your next reminder:
 
-Before you add one, set up two questions: what subject and grade, and what do you want to work on? Then one rule: please cancel at least 12 hours before.
+"Can't make it? No problem. Tap here to move it."
 
-It's all in our tutor template. Look for free, and use it free if you work on your own.
+Some people don't cancel because they feel bad about it. Make it easy, and you get the spot back in time to fill it.
 
-neatbookings.com/templates/tutors
+Curious what empty spots come to in a year? Free calculator, no sign-up.
+
+neatbookings.com/tools/no-show-cost-calculator
 
 **LinkedIn caption**
 
-Tutors lose a surprising amount of teaching to small booking gaps.
+We talk about no-shows as if they're rude. Sometimes they're just embarrassed.
 
-- "Bring what you need" becomes ten minutes of looking for a worksheet.
-- The subject arrives with the student.
-- The first cancelled lesson is fine. The fifth one is a habit.
+Someone's day falls apart, they feel bad about cancelling, and the easiest thing is to say nothing. So give them something easier.
 
-Two questions and one rule fix most of it. Ask for the subject and grade, and what they'd like to work on. Say up front that changes need 12 hours' notice, so someone else can have the time.
+"Can't make it? No problem. Tap here to move it."
 
-Our tutor booking page has both, already worded. You can copy them without signing up, and it's free for one person.
+Three places for it: the confirmation, the reminder the day before, and next to your cancellation rule.
 
-neatbookings.com/templates/tutors
+If you want to know what's at stake, our made-up example is two no-shows a week at $70. Over 46 weeks that's $6,440. Yours may be much smaller. The calculator is free.
 
-What do you ask before a first lesson?
+neatbookings.com/tools/no-show-cost-calculator
+
+What do your reminders say now?
+
+CAD.
 
 **TikTok caption**
 
-3 booking mistakes tutors make, and the exact words to fix them. Free at neatbookings.com/templates #tutor #tutoringtips
+One line that turns a no-show into a Friday booking. Free at neatbookings.com/tools #smallbusinesstips #appointments
 
 **Alt text**
 
-1. Before you take on more students, avoid these 3 booking mistakes. Photo of a tutor sitting beside a child who is writing.
-2. 1. “Bring what you need.” Mistake: See you Tuesday! Fix: See you Tuesday at 4. Bring homework, notes or past tests you’d like help with. Ten minutes of looking for the worksheet is ten minutes of not learning.
-3. 2. You find out the subject at the table. Ask two things when they book: 1: Subject and grade. 2: What would you like to work on? Now you can plan on Sunday, not in the driveway.
-4. 3. No rule for cancelling. Mistake: “No worries!” (Again.). Fix: “Please cancel or move at least 12 hours before, so someone else can have the time.” Say it before the first lesson. After that it feels personal.
-5. The questions and the rule, already written. A booking page for tutors, free for one person. What do students always forget to bring? Screen of the tutor template, with the booking questions. Address: neatbookings.com/templates.
+1. The difference between a no-show and a moved appointment comes down to one line. 2:00. Sam. Didn’t come. 2:00. Sam. Moved to Friday.
+2. Here’s the line. “Can’t make it? No problem. Tap here to move it.” Some people feel bad about cancelling, so they say nothing. Give them an easy way out.
+3. Where to put it. 1: In the message that confirms the booking. 2: In the reminder, the day before. That is when plans break. 3: On the booking page, next to your cancellation rule. Make moving easier than disappearing.
+4. What empty spots add up to. No-shows a week. 2: Weeks you work. × 46. Empty spots. 92. at $70 each. $6,440. Made-up example. CAD. Two a week might be high for you, or low.
+5. Try it with your last month. Free, no sign-up. What’s the best excuse you’ve ever been given? Screen of the no-show calculator, showing $6,440 a year. Address: neatbookings.com/tools.
 
-Story: “Oh, was it algebra today?” A booking page for tutors that asks first. Screen of the tutor template, with the booking questions.
+Story: 2:00 came. Sam didn’t. See what empty spots add up to in a year, with your own numbers. Made-up example. CAD. Screen of the no-show calculator, showing $6,440 a year.
 
-**Photo:** Pexels 7970134, Antoni Shkraba
+**Photo:** none. The pages in the pictures are real screens.
 
 ## Tue Feb 16: six places for your booking link
 
@@ -377,7 +305,79 @@ Story: Where is your booking link right now? Six places it should be, and what t
 
 **Photo:** none. The pages in the pictures are real screens.
 
-## Tue Mar 9: your name or the shop’s name
+## Wed Mar 3: 3 booking mistakes for tutors
+
+**Resource:** the tutor booking page template, neatbookings.com/templates/tutors (free, no sign-up)
+
+**Pictures:** `neatbookings/nb-0202-tutor_1.png` to `_5.png`. Story: `neatbookings/nb-0202-tutor_1_story.png`
+
+- Hook: 20 (warning)
+- Story type: A mistake and its fix
+- Format: 3 mistakes and their fixes, 5 slides
+- Next step: See the template
+- Feeling: a quiet phone, everything in one place
+
+**Instagram caption**
+
+"Oh, was it algebra today?"
+
+You prepared fractions.
+
+Three booking mistakes that eat a lesson:
+
+1. "See you Tuesday!" with no word about what to bring.
+2. Finding out the subject at the table.
+3. Saying "no worries!" to every late cancel, until you do have worries.
+
+The fixes are on the slides, word for word. The page that asks the questions for you is already written. Free at neatbookings.com/templates
+
+What do students always forget to bring?
+
+#Tutor #TutoringTips #SmallBusinessTips
+
+**Facebook caption**
+
+Taking on more students this term?
+
+Before you add one, set up two questions: what subject and grade, and what do you want to work on? Then one rule: please cancel at least 12 hours before.
+
+It's all in our tutor template. Look for free, and use it free if you work on your own.
+
+neatbookings.com/templates/tutors
+
+**LinkedIn caption**
+
+Tutors lose a surprising amount of teaching to small booking gaps.
+
+- "Bring what you need" becomes ten minutes of looking for a worksheet.
+- The subject arrives with the student.
+- The first cancelled lesson is fine. The fifth one is a habit.
+
+Two questions and one rule fix most of it. Ask for the subject and grade, and what they'd like to work on. Say up front that changes need 12 hours' notice, so someone else can have the time.
+
+Our tutor booking page has both, already worded. You can copy them without signing up, and it's free for one person.
+
+neatbookings.com/templates/tutors
+
+What do you ask before a first lesson?
+
+**TikTok caption**
+
+3 booking mistakes tutors make, and the exact words to fix them. Free at neatbookings.com/templates #tutor #tutoringtips
+
+**Alt text**
+
+1. Before you take on more students, avoid these 3 booking mistakes. Photo of a tutor sitting beside a child who is writing.
+2. 1. “Bring what you need.” Mistake: See you Tuesday! Fix: See you Tuesday at 4. Bring homework, notes or past tests you’d like help with. Ten minutes of looking for the worksheet is ten minutes of not learning.
+3. 2. You find out the subject at the table. Ask two things when they book: 1: Subject and grade. 2: What would you like to work on? Now you can plan on Sunday, not in the driveway.
+4. 3. No rule for cancelling. Mistake: “No worries!” (Again.). Fix: “Please cancel or move at least 12 hours before, so someone else can have the time.” Say it before the first lesson. After that it feels personal.
+5. The questions and the rule, already written. A booking page for tutors, free for one person. What do students always forget to bring? Screen of the tutor template, with the booking questions. Address: neatbookings.com/templates.
+
+Story: “Oh, was it algebra today?” A booking page for tutors that asks first. Screen of the tutor template, with the booking questions.
+
+**Photo:** Pexels 7970134, Antoni Shkraba
+
+## Thu Mar 11: your name or the shop’s name
 
 **Resource:** the booking link name checker, neatbookings.com/tools/booking-link-name-checker (free, no sign-up)
 

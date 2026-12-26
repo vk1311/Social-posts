@@ -4,7 +4,7 @@ DRAFT. Nothing here is posted, scheduled or approved. Dates are suggestions.
 
 Feed pictures are 1080 x 1350 (4:5). Story pictures are 1080 x 1920 (9:16) and end in `_story`.
 
-## Tue Jan 5: who still owes you
+## Mon Jan 18: who still owes you
 
 **Resource:** the free Excel templates (invoice tracker), waypointns.ca/free-tools/excel-templates (free, no sign-up)
 
@@ -18,7 +18,7 @@ Feed pictures are 1080 x 1350 (4:5). Story pictures are 1080 x 1920 (9:16) and e
 
 **Instagram caption**
 
-First week back. Somewhere in your truck, your inbox and one coat pocket is the money people owe you.
+Somewhere in your truck, your inbox and one coat pocket is the money people owe you.
 
 Four piles:
 Not due yet. Leave it.
@@ -50,7 +50,7 @@ waypointns.ca/free-tools/excel-templates
 
 Getting paid late is often a sorting problem before it's a money problem.
 
-How we'd sort it, the first week of January:
+How we'd sort it before the month ends:
 - Not due yet: leave it alone.
 - 1 to 30 days late: a short, friendly email with one question in it.
 - 31 to 60 days: a phone call.
@@ -77,87 +77,6 @@ Four piles. One free Excel sheet. No Sunday night. Free on our site, link in bio
 Story: Who still owes you from November? A free Excel sheet that sorts the late ones for you. Sample data, made up. CAD. Screen of the free Excel sheet, with unpaid invoices sorted by how late they are.
 
 **Photo:** none. The pages in the pictures are real screens. The numbers are the sample data in the sheet.
-
-## Fri Jan 15: working 45, charging for 25
-
-**Resource:** the hourly rate calculator, waypointns.ca/free-tools/hourly-rate-calculator (free, no sign-up)
-
-**Pictures:** `waypoint/wp-0115-hourly-rate_1.png` to `_5.png`. Story: `waypoint/wp-0115-hourly-rate_1_story.png`
-
-- Hook: 21 (callout)
-- Story type: Counting it out
-- Format: One worked example, 5 slides
-- Next step: Work out your rate
-- Feeling: a quiet phone, everything in one place
-
-**Instagram caption**
-
-You worked 45 hours this week. You can bill for 25 of them.
-
-The rest was quotes, driving, chasing parts and one very long phone call.
-
-So the sum goes like this. What you want to earn, plus what the business costs, divided by the hours you can really bill.
-
-$60,000 plus $22,000, over 1,150 hours, is $71.30. With a 10% profit margin it's $79.23. Drop to 20 billable hours a week and it's $99.03.
-
-Same person. Same truck.
-
-Put in your own numbers. Free on our site, link in bio.
-
-How many hours do you really bill in a week?
-
-Made-up example. CAD, before HST. Check your own costs with your accountant.
-
-#Trades #NovaScotiaBusiness #SmallBusinessCanada
-
-**Facebook caption**
-
-When did you last work out your hourly rate? Working it out counts. Adding five bucks doesn't.
-
-You need three things: what you want to earn, what the business costs you, and how many hours a week you can really bill. The last one is where most of us kid ourselves.
-
-It's free and nothing you type leaves your phone.
-
-waypointns.ca/free-tools/hourly-rate-calculator
-
-CAD. Check your costs with your accountant.
-
-**LinkedIn caption**
-
-Most hourly rates are a guess that got repeated.
-
-The sum is short:
-(what you want to earn + what the business costs) ÷ hours you can bill
-
-In our made-up example that's ($60,000 + $22,000) ÷ 1,150 hours = $71.30 to break even, or $79.23 with a 10% profit margin.
-
-Now change one thing. Bill 20 hours a week instead of 25 and the rate has to be $99.03. Bill 30 and it's $66.02.
-
-Quotes, driving and invoices are real work. The rate has to carry them.
-
-The calculator is free, and it runs in your browser.
-
-waypointns.ca/free-tools/hourly-rate-calculator
-
-What share of your week can you bill?
-
-CAD, before HST. Check your own costs with your accountant.
-
-**TikTok caption**
-
-Working 45 hours, billing for 25? Here's the sum. Free on our site, link in bio. Made-up example, CAD. #trades #smallbusinesscanada
-
-**Alt text**
-
-1. If you can’t get ahead, it might not be because you’re slow. You might be charging for 25 hours and working 45. Photo of gloved hands grinding metal, with tools around.
-2. The sum, start to finish. What you want to earn. $60,000. What the business costs. + $22,000. Hours you can really bill. ÷ 1,150. Break even at. $71.30. With a 10% profit margin. $79.23. Made-up example. 46 weeks, 25 billable hours a week. CAD, before HST.
-3. The number most people guess wrong is the hours. 30 billable hours a week. $66.02. 25 hours. $79.23. 20 hours. $99.03. Same pay, same costs. Quotes, driving and invoices are work, but nobody pays you for them.
-4. Costs people forget. Insurance and licences. The van: fuel, tires, repairs. Phone, internet and software. Tools that wear out. The accountant. Holidays and sick days.
-5. Your numbers. Your rate. The hourly rate calculator is free, and nothing you type leaves your phone. How many hours do you really bill in a week? Screen of the hourly rate calculator, showing $79.23 an hour. Address: waypointns.ca/free-tools.
-
-Story: When did you last work out your rate? Not raise it. Work it out. Made-up example. CAD. Screen of the hourly rate calculator, showing $79.23 an hour.
-
-**Photo:** Pexels 38709542, ByBulatt
 
 ## Wed Jan 20: ten things on a quote
 
@@ -241,6 +160,87 @@ Story: Sending a quote today? Ten things to check first. Number 5 stops the most
 
 **Photo:** Pexels 5767926, Ksenia Chernaya
 
+## Thu Jan 28: working 45, charging for 25
+
+**Resource:** the hourly rate calculator, waypointns.ca/free-tools/hourly-rate-calculator (free, no sign-up)
+
+**Pictures:** `waypoint/wp-0115-hourly-rate_1.png` to `_5.png`. Story: `waypoint/wp-0115-hourly-rate_1_story.png`
+
+- Hook: 21 (callout)
+- Story type: Counting it out
+- Format: One worked example, 5 slides
+- Next step: Work out your rate
+- Feeling: a quiet phone, everything in one place
+
+**Instagram caption**
+
+You worked 45 hours this week. You can bill for 25 of them.
+
+The rest was quotes, driving, chasing parts and one very long phone call.
+
+So the sum goes like this. What you want to earn, plus what the business costs, divided by the hours you can really bill.
+
+$60,000 plus $22,000, over 1,150 hours, is $71.30. With a 10% profit margin it's $79.23. Drop to 20 billable hours a week and it's $99.03.
+
+Same person. Same truck.
+
+Put in your own numbers. Free on our site, link in bio.
+
+How many hours do you really bill in a week?
+
+Made-up example. CAD, before HST. Check your own costs with your accountant.
+
+#Trades #NovaScotiaBusiness #SmallBusinessCanada
+
+**Facebook caption**
+
+When did you last work out your hourly rate? Working it out counts. Adding five bucks doesn't.
+
+You need three things: what you want to earn, what the business costs you, and how many hours a week you can really bill. The last one is where most of us kid ourselves.
+
+It's free and nothing you type leaves your phone.
+
+waypointns.ca/free-tools/hourly-rate-calculator
+
+CAD. Check your costs with your accountant.
+
+**LinkedIn caption**
+
+Most hourly rates are a guess that got repeated.
+
+The sum is short:
+(what you want to earn + what the business costs) ÷ hours you can bill
+
+In our made-up example that's ($60,000 + $22,000) ÷ 1,150 hours = $71.30 to break even, or $79.23 with a 10% profit margin.
+
+Now change one thing. Bill 20 hours a week instead of 25 and the rate has to be $99.03. Bill 30 and it's $66.02.
+
+Quotes, driving and invoices are real work. The rate has to carry them.
+
+The calculator is free, and it runs in your browser.
+
+waypointns.ca/free-tools/hourly-rate-calculator
+
+What share of your week can you bill?
+
+CAD, before HST. Check your own costs with your accountant.
+
+**TikTok caption**
+
+Working 45 hours, billing for 25? Here's the sum. Free on our site, link in bio. Made-up example, CAD. #trades #smallbusinesscanada
+
+**Alt text**
+
+1. If you can’t get ahead, it might not be because you’re slow. You might be charging for 25 hours and working 45. Photo of gloved hands grinding metal, with tools around.
+2. The sum, start to finish. What you want to earn. $60,000. What the business costs. + $22,000. Hours you can really bill. ÷ 1,150. Break even at. $71.30. With a 10% profit margin. $79.23. Made-up example. 46 weeks, 25 billable hours a week. CAD, before HST.
+3. The number most people guess wrong is the hours. 30 billable hours a week. $66.02. 25 hours. $79.23. 20 hours. $99.03. Same pay, same costs. Quotes, driving and invoices are work, but nobody pays you for them.
+4. Costs people forget. Insurance and licences. The van: fuel, tires, repairs. Phone, internet and software. Tools that wear out. The accountant. Holidays and sick days.
+5. Your numbers. Your rate. The hourly rate calculator is free, and nothing you type leaves your phone. How many hours do you really bill in a week? Screen of the hourly rate calculator, showing $79.23 an hour. Address: waypointns.ca/free-tools.
+
+Story: When did you last work out your rate? Not raise it. Work it out. Made-up example. CAD. Screen of the hourly rate calculator, showing $79.23 an hour.
+
+**Photo:** Pexels 38709542, ByBulatt
+
 ## Mon Feb 8: fee or deposit
 
 **Resource:** the no-show cost calculator, waypointns.ca/free-tools/no-show-cost-calculator (free, no sign-up)
@@ -321,7 +321,7 @@ Story: One empty slot a week. What does it add up to? Put in your own numbers. M
 
 **Photo:** none. The pages in the pictures are real screens.
 
-## Wed Feb 17: “2% a month”
+## Mon Feb 22: “2% a month”
 
 **Resource:** the deposit and late fee calculator, waypointns.ca/free-tools/deposit-and-late-fee-calculator (free, no sign-up)
 
