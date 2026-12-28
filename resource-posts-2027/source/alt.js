@@ -1,0 +1,15 @@
+// Writes the alt text from the slides themselves, so it always matches the picture.
+const {chromium}=require('playwright');
+const about={'sk-paper':'the paperwork checklist on staffkin.com','sk-letter':'a filled-in employment letter for a made-up bakery','sk-wcb':'the premium calculator, showing $5,111.85 a year for three workers','sk-delay':'the calculator result, $3,150 for 30 working days','sk-trial':'the paid trial shift agreement','sk-step':'a table with four pay steps, from $21.96 to $24.00 an hour','cal-team-days':'the calendar page "Days your team may be marking"',
+'kg-checkout':'the checkout list, with boxes to tick','kg-rules':'the finished house rules list','kg-snow':'the winter arrival page, with blanks to fill in','kg-late':'the late checkout message, with blanks to fill in','kg-heat':'the heat pump page, with blanks to fill in','kg-review':'the review reply, with blanks to fill in',
+'wp-owed':'the free Excel sheet, with unpaid invoices sorted by how late they are','wp-rate':'the hourly rate calculator, showing $79.23 an hour','wp-quote':'the list of parts every quote needs','wp-noshow':'the no-show calculator, showing $4,080 a year','wp-dep-line':'the calculator, with the late interest line ready to copy','wp-time':'the time check, showing 4.3 hours a week',
+'nb-avail':'the finished message, ready to copy','nb-noshow':'the no-show calculator, showing $6,440 a year','nb-groom':'the groomer template, with visit types and lengths','nb-tutor':'the tutor template, with the booking questions','nb-best':'the guide, with a line to copy for each place','nb-name':'the name checker, saying cedar-cuts is free'};
+const photo={'photo-cook':'Photo of a cook leaning over a plate','photo-snow':'Photo of a stone house in deep snow with a long driveway','photo-groomer':'Photo of a groomer trimming a curly black dog on a table','photo-tutor':'Photo of a tutor sitting beside a child who is writing','photo-trade':'Photo of a tradesperson holding a cordless drill','photo-rate':'Photo of gloved hands grinding metal, with tools around'};
+(async()=>{const b=await chromium.launch(),pg=await b.newPage();const out={};
+for(const f of ['staffkin2','keegix','waypoint','neatbookings']){const posts=require('./'+f+'.js');
+ for(const id in posts){out[id]=[];const all=[...posts[id].slides,posts[id].storySlide];for(let n=0;n<all.length;n++){const html=all[n](n==5?1:0);
+  const imgs=[...new Set([...html.matchAll(/\/((?:sk|kg|wp|nb|cal|photo)-[a-z-]+)\.(?:png|jpg)/g)].map(m=>m[1]))];
+  await pg.setContent(html.replace(/<img[^>]*>/g,''));
+  const t=await pg.evaluate(()=>{const g=s=>(document.querySelector(s).innerText||'').split('\n').map(x=>x.replace(/\s+/g,' ').trim()).filter(Boolean);document.querySelectorAll('.n').forEach(e=>e.textContent+=': ');document.querySelectorAll('svg,.dots,.logo').forEach(e=>e.remove());return {h:g('.h'),m:g('.m'),f:g('.f')}});
+  t.pics=imgs.map(i=>photo[i]||(about[i]?'Screen of '+about[i]:'?? '+i));out[id].push(t)}}}
+console.log(JSON.stringify(out,null,0));await b.close()})();
